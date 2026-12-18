@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="no">
+<html lang="{{ .Params.sprak | default "no" }}">
 <head>
 <meta charset="utf-8">
+{{ if eq .Kind "404" }}<base href="&#47;">{{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if eq .Kind "404" }}Siden finnes ikke – {{ site.Title }}{{ else if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.beskrivelse }}{{ end }}">
@@ -22,7 +23,8 @@ a { color: var(--lenke); }
 .liste { list-style: none; padding: 0; }
 .liste li { margin: 0 0 1rem; }
 .liste time, .metadata { color: var(--dempet); font-size: .95rem; }
-.plassholder { background: var(--merke); border-left: 4px solid #c9a227; padding: .6rem .9rem; margin: 1rem 0; font-family: system-ui, sans-serif; font-size: .95rem; }
+.liste .ingress, .ingress { color: var(--dempet); font-style: italic; margin: .1rem 0; }
+blockquote { margin: 1rem 0; padding: 0 1rem; border-left: 3px solid var(--linje); color: var(--dempet); }
 footer { border-top: 1px solid var(--linje); padding: 1rem 0 2rem; color: var(--dempet); font-size: .95rem; }
 footer p { margin: .25rem 0; }
 </style>
