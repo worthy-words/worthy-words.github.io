@@ -35,6 +35,18 @@ def refs(path):
     return sorted(re.findall(r"\d+:\d+(?:–\d+)?", open(path, encoding="utf-8").read()))
 ```
 
+## Choose the route: Git first, browser only as a fallback
+
+The Claude GitHub App is installed on the `worthy-words` organization. A session that has this repository attached as a source can push directly. Then publish with Git (route A in `PUBLISHING.md`):
+
+```sh
+git switch -c <branch> && git add -A && git commit -m "<what>" && git push -u origin <branch>
+gh pr create --base main --head <branch> --title "<what>" --body "<summary>"
+gh pr merge <branch> --merge --delete-branch
+```
+
+Test first with `git push --dry-run origin HEAD:refs/heads/test`. If the proxy answers that the repository is not in the session's authorized set, use the browser route below. If merging is refused, merge in the browser (one click) instead.
+
 ## Publishing without Git access (browser automation on github.com)
 
 Create a branch first (`/branches` → New branch). Then open each file in the web editor:
@@ -79,3 +91,6 @@ Things that went wrong before:
 - Typing text with simulated keystrokes changes it.
 - Clicking by coordinates near the header opened Copilot instead of the commit dialog.
 - File upload through browser automation was refused.
+- `raw/refs/heads/main/<path>` can serve an older, cached file for several minutes after a commit. When a script reads a file from the repository, fetch it by commit id (`raw/<commit-sha>/<path>`) and compare a SHA-256 with your local copy before pasting.
+- On the compare page, the first "Create pull request" button only opens the form. Click the submit button with the same text after it.
+- Some settings pages (installed apps, deleting a repository) ask for the owner's passkey. Stop there and leave that step to the owner.
