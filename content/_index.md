@@ -2,7 +2,6 @@
 title: "Worthy Words"
 ---
 
-**Plassholder: denne velkomstteksten skal byttes ut.**
-{.plassholder}
+Bibelske tekster, lest på sine egne språk: hebraisk, arameisk og gresk.
 
-Her kommer artikler og åpne brev. Teksten over er midlertidig.
+*Biblical texts, read in their own languages: Hebrew, Aramaic and Greek.*
