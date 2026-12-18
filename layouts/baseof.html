@@ -1,19 +1,27 @@
 <!doctype html>
-<html lang="{{ .Params.sprak | default "no" }}">
+<html lang="{{ site.Language.LanguageCode }}">
 <head>
 <meta charset="utf-8">
-{{ if eq .Kind "404" }}<base href="&#47;">{{ end }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if eq .Kind "404" }}Siden finnes ikke – {{ site.Title }}{{ else if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
+<title>{{ if eq .Kind "404" }}{{ i18n "notFoundTitle" }} – {{ site.Title }}{{ else if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.beskrivelse }}{{ end }}">
-<style>
-:root { color-scheme: light dark; --tekst: #1d1d1b; --dempet: #5e5e58; --bakgrunn: #fbfaf6; --linje: #d9d6cc; --lenke: #1f4e8c; --merke: #fff3c4; }
-@media (prefers-color-scheme: dark) { :root { --tekst: #e8e6df; --dempet: #a5a39b; --bakgrunn: #1a1a18; --linje: #3a3a35; --lenke: #9bbcf0; --merke: #4a3f12; } }
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .RelPermalink }}">
+{{ end }}<style>
+:root { color-scheme: light dark; --tekst: #1d1d1b; --dempet: #5e5e58; --bakgrunn: #fbfaf6; --linje: #d9d6cc; --lenke: #1f4e8c; }
+@media (prefers-color-scheme: dark) { :root { --tekst: #e8e6df; --dempet: #a5a39b; --bakgrunn: #1a1a18; --linje: #3a3a35; --lenke: #9bbcf0; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bakgrunn); color: var(--tekst); font: 1.125rem/1.65 Georgia, "Times New Roman", serif; }
 .ramme { max-width: 40rem; margin: 0 auto; padding: 0 1rem; }
 header { border-bottom: 1px solid var(--linje); padding: 1.25rem 0 1rem; }
+.topp { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
 header .navn { font-size: 1.5rem; font-weight: bold; color: var(--tekst); text-decoration: none; }
+.sprak { position: relative; font-family: system-ui, sans-serif; font-size: .9rem; }
+.sprak summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .7rem; border: 1px solid var(--linje); border-radius: 999px; color: var(--tekst); }
+.sprak summary::-webkit-details-marker { display: none; }
+.sprak summary:hover, .sprak[open] summary { border-color: var(--lenke); color: var(--lenke); }
+.sprak ul { position: absolute; right: 0; z-index: 10; min-width: 9rem; margin: .4rem 0 0; padding: .3rem 0; list-style: none; background: var(--bakgrunn); border: 1px solid var(--linje); border-radius: .5rem; box-shadow: 0 4px 16px rgba(0,0,0,.12); }
+.sprak li a, .sprak li span { display: block; padding: .35rem .9rem; text-decoration: none; }
+.sprak li span { font-weight: 600; color: var(--tekst); }
 nav ul { list-style: none; margin: .5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1.25rem; }
 nav a { color: var(--lenke); }
 main { padding: 1.5rem 0 2rem; }
@@ -23,7 +31,7 @@ a { color: var(--lenke); }
 .liste { list-style: none; padding: 0; }
 .liste li { margin: 0 0 1rem; }
 .liste time, .metadata { color: var(--dempet); font-size: .95rem; }
-.liste .ingress, .ingress { color: var(--dempet); font-style: italic; margin: .1rem 0; }
+.ingress { color: var(--dempet); font-style: italic; margin: .1rem 0; }
 blockquote { margin: 1rem 0; padding: 0 1rem; border-left: 3px solid var(--linje); color: var(--dempet); }
 footer { border-top: 1px solid var(--linje); padding: 1rem 0 2rem; color: var(--dempet); font-size: .95rem; }
 footer p { margin: .25rem 0; }
@@ -32,8 +40,11 @@ footer p { margin: .25rem 0; }
 <body>
 <div class="ramme">
 <header>
-  <a class="navn" href="{{ "/" | relURL }}">{{ site.Title }}</a>
-  <nav aria-label="Hovedmeny"><ul>
+  <div class="topp">
+    <a class="navn" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+    {{ partial "sprakvalg.html" . }}
+  </div>
+  <nav aria-label="{{ i18n "mainMenu" }}"><ul>
   {{ range site.Menus.main }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
   </ul></nav>
 </header>
