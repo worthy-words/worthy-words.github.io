@@ -4,8 +4,8 @@
 {{ with .Pages }}
 <ul class="liste">
 {{ range .ByDate.Reverse }}
-  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><br><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></li>
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<br><span class="ingress">{{ . }}</span>{{ end }}<br><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></li>
 {{ end }}
 </ul>
-{{ else }}<p>Ingenting her ennå.</p>{{ end }}
+{{ else }}<p>{{ i18n "nothingHere" }}</p>{{ end }}
 {{ end }}

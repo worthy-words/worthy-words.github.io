@@ -3,7 +3,8 @@ title: "Why Would a Loving God Permit Evil?"
 description: "A reader's answer from the biblical texts themselves"
 date: 2026-12-18
 versjon: "1"
-sprak: "en"
+translationKey: "hvorfor-tillater-gud-ondskap"
+aliases: ["/artikler/why-would-a-loving-god-permit-evil/"]
 ---
 
 I have been a student of the Bible all my life, and I keep returning to one question: if a loving and just God exists, why does he allow evil and suffering to go on?

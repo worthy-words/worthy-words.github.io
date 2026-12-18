@@ -1,0 +1,153 @@
+# Publishing on Worthy Words
+
+This guide is for anyone who publishes on the site: a person using GitHub in a browser, a person with Git on their own machine, or an AI agent. The owner does not publish. The owner asks for something to be published and checks the result.
+
+## What the site is
+
+- Address: https://worthy-words.github.io/
+- Built with Hugo 0.152.2 (needs 0.146 or later; the templates use the newer template layout).
+- Every push to `main` builds and publishes the site through GitHub Actions (`.github/workflows/hugo.yml`). A build takes about half a minute.
+- The site is multilingual. Each language has its own folder and its own address, with the same structure in every language:
+
+| Language | Content folder | Address | Articles section | About page |
+| --- | --- | --- | --- | --- |
+| English (default) | `content/en/` | `/en/` | `content/en/articles/` | `content/en/about/index.md` |
+| Norwegian | `content/no/` | `/no/` | `content/no/artikler/` | `content/no/om/index.md` |
+
+- The root address `/` sends readers to the default language.
+- Every page has one language button in the top right (a globe and the current language). It opens a list of the languages. Each one goes to the same page in that language when a translation exists, and to that language's front page when it does not. The button is plain HTML (`<details>`), so it works without JavaScript, and it lists new languages automatically.
+- No JavaScript, no external fonts, no tracking. Keep it that way.
+
+## The rule that matters most: anonymity
+
+The site is published under the pseudonym **Worthy Words**. Nothing public may point to the owner.
+
+Before anything is published, check all of these:
+
+- No personal names of the owner or his family in text, front matter, file names, commit messages or pull requests. Remove bylines and signatures such as "By …" or "— …".
+- No personal email addresses or phone numbers anywhere.
+- Commits must be authored with a noreply address, never a personal one. Web commits by the owning GitHub account use `353391670+vedhogger-dev@users.noreply.github.com` automatically. An AI agent's own noreply address is also fine.
+- Names of other private persons only with their written consent.
+- Images: strip EXIF data (location, camera, name) before adding them.
+- No links from the site to accounts that carry a real name.
+
+If you find any of these in a text, remove it. If removing it would change the meaning, stop and ask the owner.
+
+## Two stages: prepare, then publish
+
+1. **Prepare.** Get the text, remove names, convert it to Markdown, and translate it into every site language. Translation is part of preparing, not publishing. A text is ready only when every language version exists and has been checked.
+2. **Publish.** All language versions of a text go out together, in one pull request. Never publish one language on its own.
+
+## Preparing an article (all languages)
+
+An article is one Markdown file per language. The language versions are linked by a shared `translationKey`.
+
+1. **Get the newest version of the text.** The owner keeps drafts in OneDrive, Google Drive or Claude Docs. If two versions differ in content (not just formatting), ask which one to use.
+2. **Do not change the wording.** Only convert the formatting (see "Markdown rules" below) and remove names.
+3. **Create one file per language**, with a file name (slug) in that language:
+   - `content/en/articles/<english-slug>.md`
+   - `content/no/artikler/<norwegian-slug>.md`
+   - Slugs are lowercase ASCII with hyphens. Write æ as `ae`, ø as `o`, å as `a`.
+4. **Front matter** (the same keys in every language):
+
+```yaml
+---
+title: "Why Would a Loving God Permit Evil?"
+description: "A reader's answer from the biblical texts themselves"   # shown under the title
+date: 2026-12-18          # publication date, YYYY-MM-DD
+versjon: "1"              # raise by 1 for each published revision
+translationKey: "hvorfor-tillater-gud-ondskap"   # identical in all language versions
+---
+```
+
+   Optional keys: `lastmod: YYYY-MM-DD` when a published text is revised, and `aliases: ["/old/address/"]` when an address changes. Do not set `kategori`; the section sets it.
+5. **Translations.** If the owner has written only one language, translate faithfully into the other. Keep the structure identical: the same headings, lists, quotes and verse references, in the same order. Bible references use that language's book names (Norwegian: «1. Mosebok», «Klagesangene», «Åpenbaringen» …). Quote from the article's own renderings, not from a copyrighted Bible edition. Hebrew and Greek stay as they are.
+6. **Build and check** (see below). Then **publish all language versions together** (see the routes below).
+
+### Markdown rules
+
+- Section titles in capitals become `## Sentence case`; sub-sections become `###`.
+- Bullet characters (`•`) become `- `.
+- A quoted passage on its own becomes a block quote (`> `).
+- Norwegian text uses «» for quotes and ‘’ inside them.
+- A paragraph must never start with a number followed by a full stop, as in «1. Mosebok …». Markdown would turn it into a numbered list. Rephrase, for example «I 1. Mosebok …».
+
+## Adding open letters (first time)
+
+Letters work like articles but live in their own section. The first time:
+
+1. Create `content/en/letters/_index.md` and `content/no/brev/_index.md`:
+
+```yaml
+---
+title: "Open letters"        # Norwegian: "Åpne brev"
+translationKey: "brev"
+cascade:
+  kategori: "brev"
+---
+```
+
+2. Add a menu entry for each language in `hugo.toml` (`/letters` and `/brev`).
+
+The front page shows letters automatically once one exists.
+
+## Adding a language
+
+1. Add a `[languages.xx]` block in `hugo.toml` with `languageCode`, `languageName`, `contentDir = "content/xx"`, `weight`, `params.beskrivelse` and the menus.
+2. Copy `i18n/en.toml` to `i18n/xx.toml` and translate every value.
+3. Create `content/xx/` with `_index.md`, the articles section `_index.md` (same `translationKey` and `cascade` as the others) and the About page.
+4. Give each translated article the same `translationKey` as its originals.
+5. Add a paragraph in that language to `static/404.html`.
+
+## Build and check before publishing
+
+```sh
+hugo --gc --minify --panicOnWarning
+```
+
+Then check:
+
+- The build has no errors or warnings.
+- `grep -rliE "placeholder|plassholder|lorem" public/` finds nothing, and neither does a search for the owner's names and email.
+- Every new page exists in every language, and the language button on it points to its translation.
+- Look at the pages in a browser (`hugo server`, or a screenshot).
+
+## Publishing routes
+
+All routes end the same way: changes reach `main`, GitHub Actions builds the site, and the result is checked live. One pull request carries every language version of the text.
+
+### A. With Git (a person, or an agent with push access)
+
+```sh
+git switch -c <short-branch-name>
+# add or change files
+hugo --gc --minify --panicOnWarning
+git add -A && git commit -m "<what was published>"
+git push -u origin <short-branch-name>
+```
+
+Open a pull request into `main`, merge it, and delete the branch. Direct pushes to `main` also work, but a pull request leaves a clear record.
+
+### B. In a browser on github.com (a person)
+
+1. Sign in as the account that owns the `worthy-words` organization.
+2. New file: open the folder, choose **Add file → Create new file**, enter the file name, paste the content, **Commit changes**.
+3. Changed file: open it, click the pencil, replace the content, **Commit changes**.
+4. Deleted file: open it, **⋯ → Delete file**, **Commit changes**.
+5. For several files, commit to a new branch first, then open one pull request and merge it.
+
+### C. An AI agent without Git access (browser automation)
+
+Follow route B through browser automation, with these differences:
+
+- Confirm the signed-in GitHub account before anything else. If it is not the owning account, stop and tell the owner.
+- Never type file contents with simulated keystrokes. The editor adds indentation and closes brackets. Instead, focus the editor, select all, and paste the exact text with a script. `AGENTS.md` has a script that does this.
+- Do not click by screen coordinates near the top of github.com. The Copilot button in the header can sit where "Commit changes…" is expected. Find buttons by their text.
+- File uploads through automation may be blocked. Use the editor method instead.
+
+## After publishing
+
+1. Wait for the **Bygg og publiser** run under Actions to turn green.
+2. Open the new pages in every language and use the language button on each.
+3. Report to the owner with links to every language version and one screenshot. That is the only thing the owner needs to look at.
+4. If the owner wants changes, make them, raise `versjon`, set `lastmod`, and publish again.

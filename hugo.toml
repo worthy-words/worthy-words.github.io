@@ -3,10 +3,13 @@
 # virker fra roten på hvilken som helst vert eller speil.
 baseURL = "/"
 relativeURLs = true
-languageCode = "no"
-defaultContentLanguage = "no"
 title = "Worthy Words"
 disableHugoGeneratorInject = true
+
+# Flerspråklig: hvert språk har sin egen mappe under content/ og sin egen
+# adresse (/en/, /no/). Roten sender leseren videre til standardspråket.
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true
 
 # Ingen RSS, sitemap eller taksonomier: de krever absolutte adresser
 # eller gir sider vi ikke trenger ennå.
@@ -15,20 +18,41 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
 [params]
   # Versjon for sider som ikke har egen «versjon» i forsiden av filen.
   versjon = "1"
-  beskrivelse = "Bibelske tekster, lest på sine egne språk."
 
 [markup.goldmark.renderer]
   unsafe = false
 
-[menus]
-  [[menus.main]]
-    name = "Artikler"
-    pageRef = "/artikler"
-    weight = 10
-  [[menus.main]]
-    name = "Om"
-    pageRef = "/om"
-    weight = 30
-
 [markup.goldmark.parser.attribute]
   block = true
+
+[languages]
+  [languages.en]
+    languageCode = "en"
+    languageName = "English"
+    contentDir = "content/en"
+    weight = 1
+    [languages.en.params]
+      beskrivelse = "Biblical texts, read in their own languages."
+    [[languages.en.menus.main]]
+      name = "Articles"
+      pageRef = "/articles"
+      weight = 10
+    [[languages.en.menus.main]]
+      name = "About"
+      pageRef = "/about"
+      weight = 30
+  [languages.no]
+    languageCode = "no"
+    languageName = "Norsk"
+    contentDir = "content/no"
+    weight = 2
+    [languages.no.params]
+      beskrivelse = "Bibelske tekster, lest på sine egne språk."
+    [[languages.no.menus.main]]
+      name = "Artikler"
+      pageRef = "/artikler"
+      weight = 10
+    [[languages.no.menus.main]]
+      name = "Om"
+      pageRef = "/om"
+      weight = 30
