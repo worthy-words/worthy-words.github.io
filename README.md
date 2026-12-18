@@ -1,6 +1,6 @@
 # Worthy Words
 
-Source code for https://worthy-words.github.io/: biblical texts, read in their own languages, published under the pseudonym Worthy Words. The site carries only the owner's Bible articles.
+Source code for https://worthy-words.github.io/: biblical texts, read in their own languages, published under the pseudonym Worthy Words. The site carries only the owner's Bible articles and open Bible letters.
 
 The site is multilingual. English is at `/en/` and Norwegian at `/no/`, with the same structure in both. Every page has one language button that goes to the same page in the other language.
 
