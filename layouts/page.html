@@ -1,7 +1,11 @@
 {{ define "main" }}
+{{ $en := eq (.Params.sprak | default "no") "en" }}
 <article>
 <h1>{{ .Title }}</h1>
-{{ if eq .Section "artikler" "brev" }}<p class="metadata">Publisert <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></p>{{ end }}
+{{ if eq .Section "artikler" "brev" }}
+{{ with .Description }}<p class="ingress">{{ . }}</p>{{ end }}
+<p class="metadata">{{ if $en }}Published{{ else }}Publisert{{ end }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></p>
+{{ end }}
 {{ .Content }}
 </article>
 {{ end }}
