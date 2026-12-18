@@ -1,7 +1,8 @@
 {{- $dato := .Date -}}
 {{- if and .Lastmod (gt .Lastmod .Date) }}{{ $dato = .Lastmod }}{{ end -}}
 {{- if or (not .IsPage) $dato.IsZero }}{{ $dato = now }}{{ end -}}
+{{- $en := eq (.Params.sprak | default "no") "en" -}}
 <footer>
-  <p>Dato: <time datetime="{{ $dato.Format "2006-01-02" }}">{{ $dato.Format "02.01.2006" }}</time> · Versjon {{ .Params.versjon | default site.Params.versjon }}</p>
-  <p><a href="{{ "/speil.txt" | relURL }}">Andre steder denne siden finnes</a></p>
+  <p>{{ if $en }}Date{{ else }}Dato{{ end }}: <time datetime="{{ $dato.Format "2006-01-02" }}">{{ $dato.Format "02.01.2006" }}</time> · {{ if $en }}Version{{ else }}Versjon{{ end }} {{ .Params.versjon | default site.Params.versjon }}</p>
+  <p><a href="{{ "/speil.txt" | relURL }}">{{ if $en }}Other places this site can be found{{ else }}Andre steder denne siden finnes{{ end }}</a></p>
 </footer>
