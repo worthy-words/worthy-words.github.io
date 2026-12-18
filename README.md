@@ -2,7 +2,7 @@
 
 Source code for https://worthy-words.github.io/: biblical texts, read in their own languages, published under the pseudonym Worthy Words.
 
-The site is multilingual. English is at `/en/` and Norwegian at `/no/`, with the same structure in both. Every page has a language switcher that goes to the same page in the other language.
+The site is multilingual. English is at `/en/` and Norwegian at `/no/`, with the same structure in both. Every page has one language button that goes to the same page in the other language.
 
 ## Who does what
 
