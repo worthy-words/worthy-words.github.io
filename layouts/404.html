@@ -1,4 +1,4 @@
 {{ define "main" }}
-<h1>Siden finnes ikke</h1>
-<p>Adressen finnes ikke her. Gå til <a href="{{ "/" | relURL }}">forsiden</a>, eller prøv et av de <a href="{{ "/speil.txt" | relURL }}">andre stedene denne siden finnes</a>.</p>
+<h1>{{ i18n "notFoundTitle" }}</h1>
+<p>{{ i18n "notFoundText" }} <a href="{{ site.Home.RelPermalink }}">{{ i18n "frontPage" }}</a>, {{ i18n "orTry" }} <a href="{{ "/speil.txt" | relURL }}">{{ i18n "otherPlacesShort" }}</a>.</p>
 {{ end }}
