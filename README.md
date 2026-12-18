@@ -3,7 +3,7 @@
 Kildekoden til nettsiden, bygget med [Hugo](https://gohugo.io/).
 
 - `content/artikler/` – artikler
-- `content/brev/` – åpne brev
+- `content/brev/` – åpne brev (mappen opprettes når det første brevet publiseres)
 - `content/om/` – Om-siden
 - `static/` – bilder, PDF-er og `speil.txt`
 - `layouts/` – sidens egne maler

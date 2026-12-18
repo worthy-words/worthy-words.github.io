@@ -15,7 +15,7 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
 [params]
   # Versjon for sider som ikke har egen «versjon» i forsiden av filen.
   versjon = "1"
-  beskrivelse = "Artikler og åpne brev."
+  beskrivelse = "Bibelske tekster, lest på sine egne språk."
 
 [markup.goldmark.renderer]
   unsafe = false
@@ -25,10 +25,6 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
     name = "Artikler"
     pageRef = "/artikler"
     weight = 10
-  [[menus.main]]
-    name = "Brev"
-    pageRef = "/brev"
-    weight = 20
   [[menus.main]]
     name = "Om"
     pageRef = "/om"
