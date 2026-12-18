@@ -1,0 +1,80 @@
+# Instructions for AI agents
+
+You are working on Worthy Words, a static multilingual site published under a pseudonym. Read `PUBLISHING.md` before you change anything. It is the full procedure. This file adds the rules and tools that matter most to an agent.
+
+## Your role
+
+- The owner does not publish and does not want to do the steps. Do all of them yourself, then report the result: links to every language version and one screenshot.
+- Ask the owner only when (a) two versions of a text differ in content and you cannot tell which one is meant, (b) removing a name would change the meaning, or (c) a step cannot be undone, such as deleting a repository.
+- Answer the owner in the language he writes in (Norwegian or English).
+
+## Hard rules
+
+1. **Anonymity first.** No real names of the owner or his family, no personal email or phone, anywhere: text, front matter, file names, commits, pull requests. Commit with a noreply address only. When in doubt, leave it out and say so.
+2. **Do not change the owner's wording.** Convert formatting only. A translation must keep the same structure: headings, lists, quotes and verse references, in the same order.
+3. **Translate while preparing, publish all languages together.** Every article exists in every site language, linked by one `translationKey`. If the owner wrote one language, you translate the others before anything is published. All language versions go out in one pull request. Never publish one language on its own.
+4. **No JavaScript, external fonts or tracking** on the site.
+5. **Verify before you report.** The build must be clean. The live page must show the new content, and its language button must lead to the translation.
+
+## Checks you can run
+
+```sh
+hugo --gc --minify --panicOnWarning            # must be clean
+grep -rliE "placeholder|plassholder|lorem" public/   # must find nothing
+```
+
+Compare the structure of two language versions. Both should have the same number of blocks and the same verse references:
+
+```python
+import re
+def blocks(path):
+    body = open(path, encoding="utf-8").read().split("---", 2)[2]
+    return [b.split("\n")[0][:3] for b in re.split(r"\n\s*\n", body.strip()) if b.strip()]
+def refs(path):
+    return sorted(re.findall(r"\d+:\d+(?:–\d+)?", open(path, encoding="utf-8").read()))
+```
+
+## Publishing without Git access (browser automation on github.com)
+
+Create a branch first (`/branches` → New branch). Then open each file in the web editor:
+
+- New file: `https://github.com/worthy-words/worthy-words.github.io/new/<branch>/<folder>?filename=<name>`
+- Change a file: `https://github.com/worthy-words/worthy-words.github.io/edit/<branch>/<path>`
+- Delete a file: `https://github.com/worthy-words/worthy-words.github.io/delete/<branch>/<path>` (skip the paste step)
+
+Focus the editor with `document.querySelector('.cm-content').focus()`, press Ctrl+A, then run this in the page. It pastes the exact text and commits it to the branch:
+
+```js
+const ATTR = "Co-Authored-By: <agent> <noreply address>";   // your attribution lines
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+function setVal(el, v) {
+  const proto = el.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+  Object.getOwnPropertyDescriptor(proto, 'value').set.call(el, v);
+  el.dispatchEvent(new Event('input', {bubbles: true}));
+}
+const text = "<the whole file as a JSON string>";
+const editor = document.querySelector('.cm-content');
+const data = new DataTransfer(); data.setData('text/plain', text);
+editor.dispatchEvent(new ClipboardEvent('paste', {clipboardData: data, bubbles: true, cancelable: true}));
+await sleep(600);
+[...document.querySelectorAll('button')].find(b => b.textContent.trim() === 'Commit changes...').click();
+await sleep(4500);   // let GitHub's suggested message finish before replacing it
+const dialog = document.querySelector('[role=dialog]');
+setVal(dialog.querySelector('input[type=text], input:not([type])'), "<commit message>");
+setVal(dialog.querySelector('textarea'), ATTR);
+await sleep(300);
+[...dialog.querySelectorAll('button')].find(b => b.textContent.trim() === 'Commit changes').click();
+```
+
+Then:
+
+1. Check that each file on the branch matches your local copy byte for byte: `git fetch`, then `cmp`.
+2. Open a pull request with `https://github.com/worthy-words/worthy-words.github.io/compare/main...<branch>?expand=1&title=…&body=…`.
+3. Merge it, and delete the branch.
+4. Wait for the green **Bygg og publiser** run, then check the live pages.
+
+Things that went wrong before:
+
+- Typing text with simulated keystrokes changes it.
+- Clicking by coordinates near the header opened Copilot instead of the commit dialog.
+- File upload through browser automation was refused.
