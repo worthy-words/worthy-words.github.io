@@ -10,11 +10,12 @@ You are working on Worthy Words, a static multilingual site published under a ps
 
 ## Hard rules
 
-1. **Anonymity first.** No real names of the owner or his family, no personal email or phone, anywhere: text, front matter, file names, commits, pull requests. Commit with a noreply address only. When in doubt, leave it out and say so.
-2. **Do not change the owner's wording.** Convert formatting only. A translation must keep the same structure: headings, lists, quotes and verse references, in the same order.
-3. **Translate while preparing, publish all languages together.** Every article exists in every site language, linked by one `translationKey`. If the owner wrote one language, you translate the others before anything is published. All language versions go out in one pull request. Never publish one language on its own.
-4. **No JavaScript, external fonts or tracking** on the site.
-5. **Verify before you report.** The build must be clean. The live page must show the new content, and its language button must lead to the translation.
+1. **Bible articles only.** Worthy Words publishes only the owner's Bible articles. If asked to publish anything else here, do not; tell the owner.
+2. **Anonymity first.** No real names of the owner or his family, no personal email or phone, anywhere: text, front matter, file names, commits, pull requests. Commit with a noreply address only. When in doubt, leave it out and say so.
+3. **Do not change the owner's wording.** Convert formatting only. A translation must keep the same structure: headings, lists, quotes and verse references, in the same order.
+4. **Translate while preparing, publish all languages together.** Every article exists in every site language, linked by one `translationKey`. If the owner wrote one language, you translate the others before anything is published. All language versions go out in one pull request. Never publish one language on its own.
+5. **No JavaScript, external fonts or tracking** on the site.
+6. **Verify before you report.** The build must be clean. The live page must show the new content, and its language button must lead to the translation.
 
 ## Checks you can run
 
