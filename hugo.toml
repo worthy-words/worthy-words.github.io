@@ -20,7 +20,14 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
   versjon = "1"
 
 [markup.goldmark.renderer]
-  unsafe = false
+  # På, slik at hebraisk og gresk kan merkes med lang og dir (høyre-til-venstre)
+  # i artiklene. Innholdet skrives bare av oss selv.
+  unsafe = true
+
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 2
+  ordered = false
 
 [markup.goldmark.parser.attribute]
   block = true

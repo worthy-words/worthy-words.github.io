@@ -152,3 +152,10 @@ Follow route B through browser automation, with these differences:
 2. Open the new pages in every language and use the language button on each.
 3. Report to the owner with links to every language version and one screenshot. That is the only thing the owner needs to look at.
 4. If the owner wants changes, make them, raise `versjon`, set `lastmod`, and publish again.
+
+## Long articles: contents list and scripture panel (no JavaScript)
+
+- `innhold: true` in the front matter adds a contents list built from the `##` headings: a fixed column on the left on wide screens, a fold-out "Contents" at the top on narrow ones.
+- `skrift: "<name>"` adds a scripture panel from `data/skrift/<name>.json`. Each reference in the text is a Markdown link to `#ref-…`; clicking it shows the full passage (English and Hebrew or Greek) on the right on wide screens, or in a bottom panel on narrow ones. This uses CSS `:target` only.
+- The data file is generated from the article's Markdown master by the project's build tools (refindex). The same `#ref-…` targets are used in every language version.
+- `unsafe = true` in `hugo.toml` lets articles mark Hebrew and Greek with `lang` and `dir` spans. Content is written only by us.
