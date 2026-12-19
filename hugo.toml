@@ -16,6 +16,7 @@ defaultContentLanguageInSubdir = true
 
 # Ingen RSS, sitemap eller taksonomier: de krever absolutte adresser
 # eller gir sider vi ikke trenger ennå.
+hasCJKLanguage = true
 disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
 
 [params]
@@ -132,4 +133,25 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
     [[languages.ru.menus.main]]
       name = "О сайте"
       pageRef = "/o-sajte"
+      weight = 30
+
+  [languages.zh]
+    languageCode = "zh-Hans"
+    languageName = "中文"
+    contentDir = "content/zh"
+    languageDirection = "ltr"
+    weight = 5
+    [languages.zh.params]
+      beskrivelse = "用圣经自己的语言阅读圣经经文。"
+    [[languages.zh.menus.main]]
+      name = "首页"
+      pageRef = "/"
+      weight = 1
+    [[languages.zh.menus.main]]
+      name = "文章"
+      pageRef = "/wenzhang"
+      weight = 10
+    [[languages.zh.menus.main]]
+      name = "关于"
+      pageRef = "/guanyu"
       weight = 30

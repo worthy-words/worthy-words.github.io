@@ -189,6 +189,8 @@ main { padding-top: 1.4rem; }
 :lang(cop) { font-family: "Noto Sans Coptic", "Antinoou", var(--serif); }
 :lang(hi), :lang(mr), :lang(ne) { font-family: "Noto Serif Devanagari", "Nirmala UI", "Mangal", var(--serif); line-height: 1.8; }
 :lang(zh) { font-family: "Noto Serif SC", "Songti SC", "SimSun", var(--serif); line-height: 1.8; }
+/* Chinese has no italic: emphasis is shown in a Kai (brush) face instead of slanted characters */
+:lang(zh) em, :lang(zh) i { font-style: normal; font-family: "Kaiti SC", "STKaiti", "KaiTi", "AR PL UKai CN", var(--serif); }
 :lang(ja) { font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", var(--serif); line-height: 1.8; }
 :lang(ko) { font-family: "Noto Serif KR", "Batang", var(--serif); line-height: 1.8; }
 
