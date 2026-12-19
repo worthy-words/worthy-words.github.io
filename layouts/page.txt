@@ -1,0 +1,17 @@
+{{- $c := .Content -}}
+{{- $c = replaceRE `<h([2-4])[^>]*>` "⁋⁋## " $c -}}
+{{- $c = replaceRE `</(p|h[2-4]|blockquote|ul|ol|li)>` "⁋⁋" $c -}}
+{{- $c = replaceRE `<li[^>]*>` "- " $c -}}
+{{- $c = replaceRE `<hr[^>]*>` "⁋---⁋" $c -}}
+{{- $c = $c | plainify | htmlUnescape -}}
+{{- $c = replace $c "⁋" "\n" -}}
+{{- $c = replaceRE `[ \t]*\n[ \t]*` "\n" $c -}}
+{{- $c = replaceRE `\n{3,}` "\n\n" $c -}}
+# {{ .Title }}
+{{ with .Description }}
+{{ . }}
+{{ end }}
+{{ with .Params.versjon }}Version {{ . }} · {{ end }}{{ .Date.Format "2006-01-02" }}
+{{ .Permalink }}
+
+{{ trim $c "\n " }}

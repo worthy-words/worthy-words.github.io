@@ -16,7 +16,8 @@ This guide is for anyone who publishes on the site: a person using GitHub in a b
 
 - The root address `/` sends readers to the default language.
 - Every page has one language button in the top right (a globe and the current language). It opens a list of the languages. Each one goes to the same page in that language when a translation exists, and to that language's front page when it does not. The button is plain HTML (`<details>`), so it works without JavaScript, and it lists new languages automatically.
-- No JavaScript, no external fonts, no tracking. Keep it that way.
+- No external code, no external fonts, no tracking. Keep it that way. The only script is our own reading script for long articles (see below); every page must still work without it.
+- Every page also gets a plain-text copy, `index.txt`, linked as "Plain text" under the title. The Markdown in `content/` stays the human-readable master, so the site can be rebuilt anywhere.
 - The site is only for the owner's Bible articles and open Bible letters (letters on biblical themes, in the manner of the apostles' letters). Publish nothing else here.
 
 ## The rule that matters most: anonymity
@@ -153,9 +154,10 @@ Follow route B through browser automation, with these differences:
 3. Report to the owner with links to every language version and one screenshot. That is the only thing the owner needs to look at.
 4. If the owner wants changes, make them, raise `versjon`, set `lastmod`, and publish again.
 
-## Long articles: contents list and scripture panel (no JavaScript)
+## Long articles: contents list, scripture panel and reading tools
 
 - `innhold: true` in the front matter adds a contents list built from the `##` headings: a fixed column on the left on wide screens, a fold-out "Contents" at the top on narrow ones.
 - `skrift: "<name>"` adds a scripture panel from `data/skrift/<name>.json`. Each reference in the text is a Markdown link to `#ref-…`; clicking it shows the full passage (English and Hebrew or Greek) on the right on wide screens, or in a bottom panel on narrow ones. This uses CSS `:target` only.
 - The data file is generated from the article's Markdown master by the project's build tools (refindex). The same `#ref-…` targets are used in every language version.
+- **Reading tools** (`static/js/lesing.js`, our own script, loaded only on pages with `innhold: true`): a toolbar with Contents, Scripture, Listen and text size A− / A+. The reader can turn the contents column (left) and the scripture column (right) on and off; the choice is remembered in the reader's own browser (localStorage), nothing is sent anywhere. With room for them the panels are side columns; without room the contents opens as a drawer and the scripture as a bottom panel. The contents list marks the section being read. Listen uses the browser's own voices, reads paragraph by paragraph from where the reader is, highlights the paragraph, and skips Hebrew and Greek. Without the script, the page falls back to the CSS-only behaviour above.
 - `unsafe = true` in `hugo.toml` lets articles mark Hebrew and Greek with `lang` and `dir` spans. Content is written only by us.
