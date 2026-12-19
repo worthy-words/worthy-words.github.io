@@ -75,6 +75,11 @@ Las carpetas tienen también texto plano (.txt) y el original en Markdown (.md).
 COMO LER: abra a pasta de um idioma e clique duas vezes no arquivo .html.
 Ele abre em qualquer navegador e funciona sem internet.
 As pastas também têm texto simples (.txt) e o original em Markdown (.md).
+
+
+कैसे पढ़ें: किसी भाषा का फ़ोल्डर खोलें और .html फ़ाइल पर दो बार क्लिक करें।
+यह किसी भी ब्राउज़र में खुलती है और बिना इंटरनेट के भी चलती है।
+फ़ोल्डरों में सादा पाठ (.txt) और Markdown में मूल (.md) भी है।
 """
 
 

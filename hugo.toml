@@ -176,3 +176,24 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Sobre"
       pageRef = "/sobre"
       weight = 30
+
+  [languages.hi]
+    languageCode = "hi"
+    languageName = "हिन्दी"
+    contentDir = "content/hi"
+    languageDirection = "ltr"
+    weight = 7
+    [languages.hi.params]
+      beskrivelse = "बाइबल के ग्रन्थ, उनकी अपनी भाषाओं में पढ़े गए।"
+    [[languages.hi.menus.main]]
+      name = "मुखपृष्ठ"
+      pageRef = "/"
+      weight = 1
+    [[languages.hi.menus.main]]
+      name = "लेख"
+      pageRef = "/lekh"
+      weight = 10
+    [[languages.hi.menus.main]]
+      name = "परिचय"
+      pageRef = "/parichay"
+      weight = 30
