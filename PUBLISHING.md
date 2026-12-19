@@ -13,6 +13,7 @@ This guide is for anyone who publishes on the site: a person using GitHub in a b
 | --- | --- | --- | --- | --- |
 | English (default) | `content/en/` | `/en/` | `content/en/articles/` | `content/en/about/index.md` |
 | Norwegian | `content/no/` | `/no/` | `content/no/artikler/` | `content/no/om/index.md` |
+| Spanish | `content/es/` | `/es/` | `content/es/articulos/` | `content/es/acerca/index.md` |
 
 - The root address `/` sends readers to the default language.
 - Every page has one language button in the top right (a globe and the current language). It opens a list of the languages. Each one goes to the same page in that language when a translation exists, and to that language's front page when it does not. The button is plain HTML (`<details>`), so it works without JavaScript, and it lists new languages automatically.
@@ -43,7 +44,7 @@ The goal is every language on earth, so adding one needs words only, no code:
 1. Copy `i18n/en.toml` to `i18n/<code>.toml` and translate every value, including `months` (twelve names, comma separated) and `dateLayout` (D = day, M = month name, Y = year, e.g. `"D. M Y"`), and the `[readingTime]` forms.
 2. Add a `[languages.<code>]` block to `hugo.toml` (languageCode, languageName in its own language, contentDir, weight, `beskrivelse`, and its menu names and section paths).
 3. Create `content/<code>/` with `_index.md`, the articles section `_index.md` (with `cascade: kategori: "artikkel"`) and the about page.
-4. Scripture panel text in that language: a public-domain Bible in that language in `data/skrift/*.json`, with links on to several Bibles in that language.
+4. Scripture panel text in that language: a public-domain Bible in that language in `data/skrift/*.json`, with links on to several Bibles in that language. Each verse entry carries `<code>` (the label), `html_<code>` (the panel text) and the file carries `kilder_<code>` (the note on sources); `layouts/page.html` picks them by the page's language and falls back to English. The keys are made outside this repository by the owner's tools (`langdata.py`).
 5. Translate the articles, then publish all languages together.
 For right-to-left languages set `languageDirection = "rtl"` in that language's block; the page then gets `dir="rtl"` and the layout mirrors by itself (tested). Fonts for other scripts come from the reader's own device (font stacks per script in `side.css`); no fonts are downloaded.
 
@@ -51,7 +52,7 @@ For right-to-left languages set `languageDirection = "rtl"` in that language's b
 
 Every article version is also shared over BitTorrent, automatically, once the owner has merged it to `main` (merging is the approval).
 
-- The build runs `scripts/torrent.py` (open-source library [torf](https://github.com/rndusr/torf), GPL-3.0). For each article version without a torrent it makes `static/torrent/<bundle>/` (per language: the page as one self-contained `.html` that works offline, `.txt`, `.md`; plus `README.txt`), `static/torrent/<bundle>.torrent` and the magnet link in `data/torrent.json`, then commits them to `main` as github-actions[bot]. Existing bundles are never changed, so links stay valid; a new version gets a new bundle.
+- The build runs `scripts/torrent.py` (open-source library [torf](https://github.com/rndusr/torf), GPL-3.0). For each article version without a torrent it makes `static/torrent/<bundle>/` (per language: the page as one self-contained `.html` that works offline, `.txt`, `.md`; plus `README.txt`), `static/torrent/<bundle>.torrent` and the magnet link in `data/torrent.json`, then commits them to `main` as github-actions[bot]. Existing bundles are never changed, so links stay valid; a new version gets a new bundle, and so does a version that gains a language (its name ends in `-3lang`, `-4lang` …).
 - The site is the web seed (BEP 19, `url-list` = `https://worthy-words.github.io/torrent/`): a download works with no peers, and nobody seeds from their own computer, so no personal IP address joins the swarm. Add more web seeds when mirrors exist.
 - The torrent holds no personal data: created by "Worthy Words", the article's own date, the site address as comment.
 - "About this article" shows the torrent file and magnet link. A magnet link needs either a peer or a client that reads the `xs`/`ws` parameters; the torrent file always works.
