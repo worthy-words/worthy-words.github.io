@@ -4,9 +4,17 @@
 <h1>{{ .Title }}</h1>
 {{ if .Params.kategori }}
 {{ with .Description }}<p class="ingress">{{ . }}</p>{{ end }}
-<p class="metadata">{{ i18n "published" }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></p>
+<p class="metadata">{{ i18n "published" }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>{{ with .OutputFormats.Get "txt" }} · <a href="{{ .RelPermalink }}" type="text/plain">{{ i18n "plainText" }}</a>{{ end }}</p>
 {{ end }}
 {{ if .Params.innhold }}
+<div class="verktoy" hidden data-lukk="{{ i18n "close" }}">
+<button type="button" data-v="innhold" aria-pressed="false">☰ {{ i18n "contents" }}</button>
+<span class="naa" aria-live="off"></span>
+{{ if $skrift }}<button type="button" data-v="skrift" aria-pressed="false">{{ i18n "scripture" }}</button>{{ end }}
+<button type="button" data-v="les" aria-pressed="false" data-play="▶ {{ i18n "listen" }}" data-pause="❚❚ {{ i18n "pause" }}">▶ {{ i18n "listen" }}</button>
+<button type="button" data-v="stopp" hidden aria-label="{{ i18n "stop" }}">■</button>
+<span class="storrelse"><button type="button" data-v="mindre" aria-label="{{ i18n "smallerText" }}">A−</button><button type="button" data-v="storre" aria-label="{{ i18n "largerText" }}">A+</button></span>
+</div>
 <details class="innhold">
 <summary>{{ i18n "contents" }}</summary>
 {{ .TableOfContents }}
@@ -26,4 +34,5 @@
 <details class="kilder"><summary>{{ i18n "aboutTexts" }}</summary><p>{{ if $no }}{{ .kilder_no }}{{ else }}{{ .kilder }}{{ end }}</p></details>
 </aside>
 {{ end }}
+{{ if .Params.innhold }}<script src="{{ "js/lesing.js" | relURL }}" defer></script>{{ end }}
 {{ end }}

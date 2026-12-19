@@ -29,6 +29,17 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
   endLevel = 2
   ordered = false
 
+# Ren tekst ved siden av hver side (index.txt): lesbar reservekopi av teksten,
+# slik at publiseringen kan gjenskapes hvor som helst.
+[outputFormats.txt]
+  mediaType = "text/plain"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  page = ["html", "txt"]
+
 [markup.goldmark.parser.attribute]
   block = true
 

@@ -14,8 +14,9 @@ You are working on Worthy Words, a static multilingual site published under a ps
 2. **Anonymity first.** No real names of the owner or his family, no personal email or phone, anywhere: text, front matter, file names, commits, pull requests. Commit with a noreply address only. When in doubt, leave it out and say so.
 3. **Do not change the owner's wording.** Convert formatting only. A translation must keep the same structure: headings, lists, quotes and verse references, in the same order.
 4. **Translate while preparing, publish all languages together.** Every article exists in every site language, linked by one `translationKey`. If the owner wrote one language, you translate the others before anything is published. All language versions go out in one pull request. Never publish one language on its own.
-5. **No JavaScript, external fonts or tracking** on the site.
+5. **No external code, external fonts or tracking** on the site. The one exception to "no JavaScript" is our own reading script, `static/js/lesing.js` (owner's decision, 19 December 2026). It loads only on long articles, sends nothing anywhere, keeps settings only in the reader's browser, and every page must still work without it. Do not add other scripts.
 6. **Verify before you report.** The build must be clean. The live page must show the new content, and its language button must lead to the translation.
+7. **Keep a human-readable plain text.** The Markdown in `content/` is the master and must stay readable by a person. Every page is also built as `index.txt` (plain text, linked as "Plain text"), a backup from which the publishing can be reproduced anywhere.
 
 ## Checks you can run
 
