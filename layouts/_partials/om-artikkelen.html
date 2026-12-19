@@ -7,5 +7,6 @@
 <dt>{{ i18n "sources" }}</dt><dd>{{ i18n "sourcesText" }}</dd>
 <dt>{{ i18n "reflectionTerm" }}</dt><dd>{{ i18n "reflectionText" }}</dd>
 {{ with .OutputFormats.Get "txt" }}<dt>{{ i18n "plainText" }}</dt><dd><a href="{{ .RelPermalink }}" type="text/plain">index.txt</a> · {{ i18n "plainTextText" }}</dd>{{ end }}
+{{ with index (site.Data.torrent | default dict) (.Params.translationKey | default "") }}<dt>{{ i18n "torrentTerm" }}</dt><dd><a href="{{ .torrent | relURL }}" type="application/x-bittorrent">{{ i18n "torrentFile" }}</a> · <a href="{{ .magnet | safeURL }}">{{ i18n "magnetLink" }}</a> · {{ i18n "torrentText" (dict "Version" .version) }}</dd>{{ end }}
 </dl>
 </aside>

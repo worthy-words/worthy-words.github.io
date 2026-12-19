@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # lets the build save new torrent bundles back to main (scripts/torrent.py)
   pages: write
   id-token: write
 
@@ -30,6 +30,20 @@ jobs:
             "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
           tar -xzf "${{ runner.temp }}/hugo.tar.gz" -C "${{ runner.temp }}" hugo
           echo "${{ runner.temp }}" >> "$GITHUB_PATH"
+      - name: Torrent for nye artikkelversjoner
+        # Runs only after the owner has merged to main, i.e. approved. Makes a bundle and .torrent
+        # once per article version and saves them in the repository, so they never change afterwards.
+        # The site itself is the web seed: nobody's own computer has to seed.
+        run: |
+          pip install --quiet torf==4.3.1
+          python3 scripts/torrent.py
+          if [ -n "$(git status --porcelain static/torrent data/torrent.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add static/torrent data/torrent.json
+            git commit -m "Torrent for new article versions [skip ci]"
+            git push
+          fi
       - name: Bygg siden
         run: hugo --gc --minify --panicOnWarning
       - name: Last opp ferdig side

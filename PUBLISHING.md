@@ -40,6 +40,16 @@ The goal is every language on earth, so adding one needs words only, no code:
 5. Translate the articles, then publish all languages together.
 For right-to-left languages add `dir="rtl"` handling before publishing.
 
+## BitTorrent and magnet links (owner's request, 19 December 2026)
+
+Every article version is also shared over BitTorrent, automatically, once the owner has merged it to `main` (merging is the approval).
+
+- The build runs `scripts/torrent.py` (open-source library [torf](https://github.com/rndusr/torf), GPL-3.0). For each article version without a torrent it makes `static/torrent/<bundle>/` (per language: the page as one self-contained `.html` that works offline, `.txt`, `.md`; plus `README.txt`), `static/torrent/<bundle>.torrent` and the magnet link in `data/torrent.json`, then commits them to `main` as github-actions[bot]. Existing bundles are never changed, so links stay valid; a new version gets a new bundle.
+- The site is the web seed (BEP 19, `url-list` = `https://worthy-words.github.io/torrent/`): a download works with no peers, and nobody seeds from their own computer, so no personal IP address joins the swarm. Add more web seeds when mirrors exist.
+- The torrent holds no personal data: created by "Worthy Words", the article's own date, the site address as comment.
+- "About this article" shows the torrent file and magnet link. A magnet link needs either a peer or a client that reads the `xs`/`ws` parameters; the torrent file always works.
+- `python3 scripts/torrent.py --check` lists versions that still lack a bundle.
+
 ## The rule that matters most: anonymity
 
 The site is published under the pseudonym **Worthy Words**. Nothing public may point to the owner.
