@@ -14,11 +14,11 @@
 <header class="mast">
   <div class="topp">
     <a class="navn" href="{{ site.Home.RelPermalink }}"><span class="navn-tittel">{{ site.Title }}</span><span class="navn-under">{{ site.Params.beskrivelse }}</span></a>
+    <nav class="meny" aria-label="{{ i18n "mainMenu" }}"><ul>
+    {{ $side := . }}{{ range site.Menus.main }}<li{{ if eq .URL site.Home.RelPermalink }} class="hjem"{{ end }}><a href="{{ .URL }}"{{ if or ($side.IsMenuCurrent "main" .) (and ($side.HasMenuCurrent "main" .) (ne .URL site.Home.RelPermalink)) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}
+    </ul></nav>
     {{ partial "sprakvalg.html" . }}
   </div>
-  <nav class="meny" aria-label="{{ i18n "mainMenu" }}"><ul>
-  {{ $side := . }}{{ range site.Menus.main }}<li><a href="{{ .URL }}"{{ if or ($side.IsMenuCurrent "main" .) (and ($side.HasMenuCurrent "main" .) (ne .URL site.Home.RelPermalink)) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}
-  </ul></nav>
 </header>
 {{ partial "brodsmuler.html" . }}
 <main id="hoved">

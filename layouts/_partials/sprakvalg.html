@@ -3,7 +3,7 @@
        Bruker <details>, så den virker uten JavaScript. */ -}}
 {{- $side := . -}}
 <details class="sprak">
-  <summary aria-label="{{ i18n "language" }}: {{ site.Language.LanguageName }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9M12 3C9.5 5.5 8.2 8.5 8.2 12s1.3 6.5 3.8 9"/></svg> {{ site.Language.LanguageName }}</summary>
+  <summary aria-label="{{ i18n "language" }}: {{ site.Language.LanguageName }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9M12 3C9.5 5.5 8.2 8.5 8.2 12s1.3 6.5 3.8 9"/></svg> <span class="sprak-navn">{{ site.Language.LanguageName }}</span></summary>
   <ul>
   {{- range site.Sites }}
     {{- $lang := .Language.Lang }}
