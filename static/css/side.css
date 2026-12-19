@@ -191,3 +191,31 @@ main { padding-top: 1.4rem; }
 :lang(zh) { font-family: "Noto Serif SC", "Songti SC", "SimSun", var(--serif); line-height: 1.8; }
 :lang(ja) { font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", var(--serif); line-height: 1.8; }
 :lang(ko) { font-family: "Noto Serif KR", "Batang", var(--serif); line-height: 1.8; }
+
+/* ===== Header that stays at the top while reading (2026-12-19) =====
+   One slim row: name, menu, language. It sticks to the top of the window on every page,
+   and the reading bar, contents and scripture panels sit below it (--hode = its height). */
+:root { --hode: 3.6rem; }
+html { scroll-padding-top: calc(var(--hode) + 3.5rem); }
+header.mast { position: sticky; top: 0; z-index: 25; height: var(--hode); display: flex; align-items: center; padding: 0; background: var(--bakgrunn); box-shadow: 0 0 0 100vmax var(--bakgrunn); clip-path: inset(0 -100vmax -1px); }
+header.mast .topp { flex: 1; display: flex; flex-wrap: nowrap; align-items: center; gap: 1.4rem; }
+header.mast .navn { margin-inline-end: auto; gap: .05rem; }
+.navn-tittel { font-size: 1.2rem; white-space: nowrap; }
+.navn-under { font-size: .75rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 22rem; }
+nav.meny ul { margin: 0; gap: 1.3rem; flex-wrap: nowrap; }
+nav.meny a { padding: .4rem 0; margin: 0; }
+.verktoy, .innhold { top: var(--hode); }
+@media (min-width: 84rem) { .innhold-side, .skrift { top: calc(var(--hode) + 1.5rem); max-height: calc(100vh - var(--hode) - 3rem); } }
+.js.dock-v .innhold-side, .js.dock-h.vis-skrift .skrift { top: calc(var(--hode) + 1rem); max-height: calc(100vh - var(--hode) - 2rem); }
+@media (max-width: 47.99rem) { .navn-under { display: none; } }
+@media (max-width: 34rem) {
+  :root { --hode: 3.1rem; }
+  header.mast .topp { gap: .8rem; }
+  .navn-tittel { font-size: 1.05rem; }
+  nav.meny .hjem { display: none; }
+  nav.meny ul { gap: .8rem; }
+  nav.meny a { font-size: .72rem; letter-spacing: .05em; }
+  .sprak summary { padding: .3rem .5rem; }
+  .sprak-navn { display: none; }
+}
+@media print { header.mast { position: static; } }
