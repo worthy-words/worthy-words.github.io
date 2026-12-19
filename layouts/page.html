@@ -36,6 +36,11 @@
 {{ .Content }}
 {{ if .Params.kategori }}{{ partial "om-artikkelen.html" . }}{{ end }}
 </article>
+{{ if .Params.kategori }}{{ with where (where site.RegularPages "Section" .Section) "Permalink" "!=" .Permalink }}
+<nav class="flere" aria-label="{{ i18n "moreArticles" }}"><p class="panel-tittel">{{ i18n "moreArticles" }}</p><ul class="liste">
+{{ range first 3 .ByDate.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<br><span class="ingress">{{ . }}</span>{{ end }}</li>{{ end }}
+</ul></nav>
+{{ end }}{{ end }}
 {{ with $skrift }}
 <aside class="skrift" aria-label="{{ i18n "scripture" }}">
 <p class="skrift-topp"><span class="panel-tittel">{{ i18n "scripture" }}</span> <a class="lukk" href="#lukk" aria-label="{{ i18n "close" }}">×</a></p>
@@ -47,5 +52,4 @@
 <details class="kilder"><summary>{{ i18n "aboutTexts" }}</summary><p>{{ if $no }}{{ .kilder_no }}{{ else }}{{ .kilder }}{{ end }}</p></details>
 </aside>
 {{ end }}
-{{ if .Params.innhold }}<script src="{{ "js/lesing.js" | relURL }}" defer></script>{{ end }}
 {{ end }}

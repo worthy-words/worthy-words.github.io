@@ -1,0 +1,28 @@
+# Theme "Blekk" (ink): a cooler, plainer alternative. Switch with tema = "blekk" in hugo.toml.
+navn = "Blekk"
+serif = '"Iowan Old Style", "Palatino Linotype", Georgia, "Noto Serif", serif'
+sans = 'system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif'
+
+[lys]
+bakgrunn = "#ffffff"
+flate = "#f4f6f9"
+tekst = "#16191d"
+dempet = "#5a6270"
+linje = "#dde2e8"
+lenke = "#0b5cad"
+
+[mork]
+bakgrunn = "#111418"
+flate = "#1a1e24"
+tekst = "#e6e9ee"
+dempet = "#9aa3b0"
+linje = "#2c323a"
+lenke = "#7db3ff"
+
+[kontrast]
+bakgrunn = "#ffffff"
+flate = "#ffffff"
+tekst = "#000000"
+dempet = "#1a1a1a"
+linje = "#000000"
+lenke = "#0000b8"

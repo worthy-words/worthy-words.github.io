@@ -1,0 +1,13 @@
+{{- /* Theme: turns data/tema/<name>.toml into CSS variables. One switch: params.tema in hugo.toml.
+       Readers may override with data-tema on <html> (set by lesing.js); without the script the device decides. */ -}}
+{{- $t := index site.Data.tema (site.Params.tema | default "pergament") -}}
+{{- $roller := slice "bakgrunn" "flate" "tekst" "dempet" "linje" "lenke" -}}
+{{- define "_vars" }}{{ range $r := .roller }}--{{ $r }}: {{ index $.p $r }}; {{ end }}{{ end -}}
+<style>
+:root { color-scheme: light dark; --serif: {{ $t.serif | safeCSS }}; --sans: {{ $t.sans | safeCSS }}; {{ template "_vars" (dict "roller" $roller "p" $t.lys) }}}
+@media (prefers-color-scheme: dark) { :root { {{ template "_vars" (dict "roller" $roller "p" $t.mork) }}} }
+@media (prefers-contrast: more) { :root { {{ template "_vars" (dict "roller" $roller "p" $t.kontrast) }}} }
+html[data-tema=lys] { color-scheme: light; {{ template "_vars" (dict "roller" $roller "p" $t.lys) }}}
+html[data-tema=mork] { color-scheme: dark; {{ template "_vars" (dict "roller" $roller "p" $t.mork) }}}
+html[data-tema=kontrast] { color-scheme: light; {{ template "_vars" (dict "roller" $roller "p" $t.kontrast) }}}
+</style>

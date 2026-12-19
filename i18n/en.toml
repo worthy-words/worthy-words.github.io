@@ -46,6 +46,16 @@ torrentFile = "Torrent file"
 magnetLink = "Magnet link"
 torrentText = "the article in every language as files to keep (version {{ .Version }}); open the .html file in any browser, also offline."
 
+home = "Home"
+breadcrumb = "You are here"
+toTop = "To top"
+appearance = "Appearance"
+themeAuto = "Automatic"
+themeLight = "Light"
+themeDark = "Dark"
+themeContrast = "High contrast"
+moreArticles = "More articles"
+
 [readingTime]
 one = "1 min read"
 other = "{{ .Count }} min read"

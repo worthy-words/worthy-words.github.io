@@ -4,6 +4,7 @@
 {{- if or (not .IsPage) $dato.IsZero }}{{ $dato = now }}{{ end -}}
 {{- $side := . -}}
 <footer class="bunn">
+  <p class="til-topp"><a href="#">↑ {{ i18n "toTop" }}</a></p>
   <p class="bunn-navn">{{ site.Title }}</p>
   <p class="bunn-under">{{ site.Params.beskrivelse }}</p>
   <nav aria-label="{{ i18n "footerMenu" }}"><ul>
@@ -14,5 +15,10 @@
   {{- range $i, $s := site.Sites }}{{ $lang := .Language.Lang }}{{ $mal := .Home }}{{ range $side.AllTranslations }}{{ if eq .Lang $lang }}{{ $mal = . }}{{ end }}{{ end }}{{ if $i }} ·{{ end }}
     {{ if eq $lang site.Language.Lang }}<span aria-current="true">{{ .Language.LanguageName }}</span>{{ else }}<a href="{{ $mal.RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.LanguageCode }}">{{ .Language.LanguageName }}</a>{{ end }}
   {{- end }}</p>
+  <p class="tema-valg" hidden>{{ i18n "appearance" }}:
+    <button type="button" data-tema-valg="auto">{{ i18n "themeAuto" }}</button>
+    <button type="button" data-tema-valg="lys">{{ i18n "themeLight" }}</button>
+    <button type="button" data-tema-valg="mork">{{ i18n "themeDark" }}</button>
+    <button type="button" data-tema-valg="kontrast">{{ i18n "themeContrast" }}</button></p>
   <p class="bunn-smaa">{{ i18n "noTracking" }} · {{ i18n "date" }} {{ partial "dato.html" $dato }} · {{ i18n "version" }} {{ .Params.versjon | default site.Params.versjon }}</p>
 </footer>

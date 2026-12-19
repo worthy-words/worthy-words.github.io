@@ -1,0 +1,32 @@
+# Theme "Pergament" (parchment): the site's main look.
+# Every colour and font on the site comes from a theme file like this one.
+# Roles: bakgrunn = page, tekst = text, dempet = quiet text, linje = lines and borders,
+#        lenke = links and accent, flate = panels and boxes.
+# [lys] = light, [mork] = dark, [kontrast] = high contrast. The reader can pick one; otherwise the device decides.
+navn = "Pergament"
+serif = 'Georgia, "Iowan Old Style", "Palatino Linotype", "Noto Serif", "Times New Roman", serif'
+sans = 'system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif'
+
+[lys]
+bakgrunn = "#fbfaf6"
+flate = "#f3f1ea"
+tekst = "#1d1d1b"
+dempet = "#5e5e58"
+linje = "#d9d6cc"
+lenke = "#1f4e8c"
+
+[mork]
+bakgrunn = "#1a1a18"
+flate = "#232320"
+tekst = "#e8e6df"
+dempet = "#a5a39b"
+linje = "#3a3a35"
+lenke = "#9bbcf0"
+
+[kontrast]
+bakgrunn = "#ffffff"
+flate = "#ffffff"
+tekst = "#000000"
+dempet = "#1a1a1a"
+linje = "#000000"
+lenke = "#0000b8"

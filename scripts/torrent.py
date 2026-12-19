@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Worthy Words: share each article version over BitTorrent and magnet links.
+"""Share each article version over BitTorrent and magnet links.
 
 Run from the repository root after the owner has approved (merged) an article:
     python3 scripts/torrent.py            # make bundles for article versions that have none yet
@@ -18,11 +18,15 @@ Safety: nothing is seeded from anyone's own computer. The web seed is the public
 so a download works even with no peers, and no personal IP address has to join the swarm.
 The torrent carries no personal data: fixed "created by", the article's own date, no comment beyond the site name.
 """
-import datetime, json, os, re, shutil, subprocess, sys, tempfile, urllib.parse
+import datetime, json, os, re, shutil, subprocess, sys, tempfile, tomllib, urllib.parse
 
 import torf  # pip install torf==4.3.1 (open source, GPL-3.0)
 
-SITE = 'https://worthy-words.github.io/'
+ROOT0 = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CFG = tomllib.load(open(os.path.join(ROOT0, 'hugo.toml'), 'rb'))
+NAME = CFG['title']                       # the site's name, from hugo.toml only
+SITE = CFG['params']['adresse']           # public address, from hugo.toml only
+SHORT = CFG['params']['kortnavn']         # short name for file names, from hugo.toml only
 TRACKERS = [  # open public trackers; they only help readers find each other, DHT works too
     'udp://tracker.opentrackr.org:1337/announce',
     'udp://open.stealth.si:80/announce',
@@ -31,8 +35,8 @@ TRACKERS = [  # open public trackers; they only help readers find each other, DH
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'static', 'torrent')
 DATA = os.path.join(ROOT, 'data', 'torrent.json')
-README = """Worthy Words
-============
+README = """{name}
+{line}
 
 HOW TO READ: open a language folder and double-click the .html file.
 It opens in any web browser and works without internet.
@@ -89,7 +93,7 @@ def articles():
 
 
 def bundle_name(key, ver):
-    return f'worthy-words-{key}-v{ver}'
+    return f'{SHORT}-{key}-v{ver}'
 
 
 def standalone(html, page_url, built):
@@ -126,10 +130,10 @@ def make(key, a, built):
         shutil.copy(md, os.path.join(b, lang, slug + '.md'))
     titles = '\n'.join(f'  {lang}/  {t}' for lang, (_, u, t) in a['langs'].items())
     open(os.path.join(b, 'README.txt'), 'w', encoding='utf-8').write(
-        README.format(titles=titles, ver=a['ver'], site=SITE))
+        README.format(name=NAME, line='=' * len(NAME), titles=titles, ver=a['ver'], site=SITE))
     when = datetime.datetime.combine(datetime.date.fromisoformat(a['date']), datetime.time(12, 0), datetime.timezone.utc)
     t = torf.Torrent(path=b, name=name, trackers=[[x] for x in TRACKERS], webseeds=[SITE + 'torrent/'],
-                     created_by='Worthy Words', creation_date=when, comment=SITE, private=False)
+                     created_by=NAME, creation_date=when, comment=SITE, private=False)
     t.generate()
     t.validate()
     shutil.copytree(b, os.path.join(OUT, name))

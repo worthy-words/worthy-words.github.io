@@ -1,0 +1,7 @@
+{{- /* Breadcrumbs: Home › Section › this page. Not on the front page. */ -}}
+{{- if not .IsHome }}
+<nav class="smuler" aria-label="{{ i18n "breadcrumb" }}"><ol>
+{{- range .Ancestors.Reverse }}<li><a href="{{ .RelPermalink }}">{{ if .IsHome }}{{ i18n "home" }}{{ else }}{{ .Title }}{{ end }}</a></li>{{ end -}}
+<li><span aria-current="page">{{ .Title }}</span></li>
+</ol></nav>
+{{- end }}

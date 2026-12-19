@@ -29,6 +29,13 @@ All page formatting can change without touching the articles. The articles hold 
 - Every fixed word on the page comes from `i18n/<lang>.toml`, so it changes with the language.
 - Article front matter that the frame reads: `title`, `description`, `date`, `lastmod`, `versjon`, `translationKey`, and optionally `forfatter` (byline), `innhold: true` (contents panel and reading tools), `skrift` (scripture panel data).
 
+### Themes (like Omarchy: one palette, one switch)
+
+- A theme is a small file `data/tema/<name>.toml` with fonts and three palettes (`[lys]` light, `[mork]` dark, `[kontrast]` high contrast) in six roles: `bakgrunn`, `flate`, `tekst`, `dempet`, `linje`, `lenke`. `layouts/_partials/tema.html` turns it into CSS variables.
+- One switch for the whole site: `params.tema` in `hugo.toml` (`pergament` now; `blekk` is a second example).
+- Readers choose Automatic, Light, Dark or High contrast in the footer; without the script the device setting decides.
+- Navigation on every page: Home in the menu, breadcrumbs, "To top", and "More articles" under each article.
+
 ### Adding a language
 
 The goal is every language on earth, so adding one needs words only, no code:
@@ -38,7 +45,7 @@ The goal is every language on earth, so adding one needs words only, no code:
 3. Create `content/<code>/` with `_index.md`, the articles section `_index.md` (with `cascade: kategori: "artikkel"`) and the about page.
 4. Scripture panel text in that language: a public-domain Bible in that language in `data/skrift/*.json`, with links on to several Bibles in that language.
 5. Translate the articles, then publish all languages together.
-For right-to-left languages add `dir="rtl"` handling before publishing.
+For right-to-left languages set `languageDirection = "rtl"` in that language's block; the page then gets `dir="rtl"` and the layout mirrors by itself (tested). Fonts for other scripts come from the reader's own device (font stacks per script in `side.css`); no fonts are downloaded.
 
 ## BitTorrent and magnet links (owner's request, 19 December 2026)
 
