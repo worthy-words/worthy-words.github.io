@@ -1,11 +1,21 @@
 {{ define "main" }}
 {{- $skrift := false }}{{ with .Params.skrift }}{{ $skrift = index site.Data.skrift . }}{{ end }}
 <article{{ if .Params.innhold }} class="lang-artikkel"{{ end }}>
+<header class="artikkel-topp">
+{{ if .Params.kategori }}<p class="stikk">{{ i18n (printf "kind_%s" .Params.kategori) }}</p>{{ end }}
 <h1>{{ .Title }}</h1>
 {{ if .Params.kategori }}
 {{ with .Description }}<p class="ingress">{{ . }}</p>{{ end }}
-<p class="metadata">{{ i18n "published" }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>{{ with .OutputFormats.Get "txt" }} · <a href="{{ .RelPermalink }}" type="text/plain">{{ i18n "plainText" }}</a>{{ end }}</p>
+<p class="metadata">
+{{- with .Params.forfatter }}<span class="byline">{{ i18n "by" }} <strong>{{ . }}</strong></span>{{ end }}
+<span>{{ i18n "published" }} {{ partial "dato.html" .Date }}</span>
+{{- if and .Lastmod (gt (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}<span>{{ i18n "updated" }} {{ partial "dato.html" .Lastmod }}</span>{{ end }}
+{{- with .Params.versjon }}<span>{{ i18n "version" }} {{ . }}</span>{{ end }}
+<span>{{ i18n "readingTime" .ReadingTime }}</span>
+{{- with .OutputFormats.Get "txt" }}<span><a href="{{ .RelPermalink }}" type="text/plain">{{ i18n "plainText" }}</a></span>{{ end -}}
+</p>
 {{ end }}
+</header>
 {{ if .Params.innhold }}
 <div class="verktoy" hidden data-lukk="{{ i18n "close" }}">
 <button type="button" data-v="innhold" aria-pressed="false">☰ {{ i18n "contents" }}</button>
@@ -15,17 +25,20 @@
 <button type="button" data-v="stopp" hidden aria-label="{{ i18n "stop" }}">■</button>
 <span class="storrelse"><button type="button" data-v="mindre" aria-label="{{ i18n "smallerText" }}">A−</button><button type="button" data-v="storre" aria-label="{{ i18n "largerText" }}">A+</button></span>
 </div>
+{{- $toc := replaceRE `<a href="([^"]+)">` `<a href="$1"><span class="nr"></span>` .TableOfContents -}}
+{{- $toc = replaceRE `<span class="nr"></span>(\d+)\.\s*` `<span class="nr">$1</span>` $toc -}}
 <details class="innhold">
 <summary>{{ i18n "contents" }}</summary>
-{{ .TableOfContents }}
+{{ $toc | safeHTML }}
 </details>
-<div class="innhold-side">{{ replace .TableOfContents "id=\"TableOfContents\"" "" | safeHTML }}</div>
+<div class="innhold-side"><p class="panel-tittel">{{ i18n "contents" }}</p>{{ replace $toc "id=\"TableOfContents\"" "" | safeHTML }}</div>
 {{ end }}
 {{ .Content }}
+{{ if .Params.kategori }}{{ partial "om-artikkelen.html" . }}{{ end }}
 </article>
 {{ with $skrift }}
 <aside class="skrift" aria-label="{{ i18n "scripture" }}">
-<p class="skrift-topp"><strong>{{ i18n "scripture" }}</strong> <a class="lukk" href="#lukk" aria-label="{{ i18n "close" }}">×</a></p>
+<p class="skrift-topp"><span class="panel-tittel">{{ i18n "scripture" }}</span> <a class="lukk" href="#lukk" aria-label="{{ i18n "close" }}">×</a></p>
 <p class="tom">{{ i18n "scriptureHint" }}</p>
 {{ $no := eq site.Language.Lang "no" }}
 {{ range .vers }}

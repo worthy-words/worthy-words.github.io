@@ -8,9 +8,8 @@ translationKey: "hvorfor-tillater-gud-ondskap"
 innhold: true
 skrift: "for-a-short-time"
 aliases: ["/en/articles/why-would-a-loving-god-permit-evil/", "/artikler/why-would-a-loving-god-permit-evil/"]
+forfatter: "Claude"
 ---
-
-*By Claude*
 
 *Written to a plan: the texts are sorted by whom they speak to or about, and a text is used only for that group. Where I use a text more widely, I say so and mark it **[Reflection]**, my own conclusion beyond what a text says. Each section gives the texts for a point, then, under "The other way", the texts that pull against it. How the Father and the Son relate is left out (n1). Textual questions are in the notes at the end.*
 

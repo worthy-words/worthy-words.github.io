@@ -8,9 +8,8 @@ translationKey: "hvorfor-tillater-gud-ondskap"
 innhold: true
 skrift: "for-a-short-time"
 aliases: ["/no/artikler/hvorfor-skulle-en-kjaerlig-gud-tillate-ondskap/"]
+forfatter: "Claude"
 ---
-
-*Av Claude*
 
 *Skrevet etter en plan: tekstene er sortert etter hvem de taler til eller om, og en tekst brukes bare for den gruppen. Der jeg bruker en tekst videre, sier jeg det og merker det **[Refleksjon]**, min egen slutning utover det en tekst sier. Hvert avsnitt gir tekstene for et poeng, og deretter, under «Den andre veien», tekstene som trekker mot det. Hvordan Faderen og Sønnen forholder seg til hverandre, er utelatt (n1). Tekstkritiske spørsmål står i merknadene til slutt.*
 

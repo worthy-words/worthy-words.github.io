@@ -1,0 +1,9 @@
+{{- /* Dato på sidens språk. Månedsnavn og rekkefølge står i i18n/<språk>.toml (months, dateLayout),
+       så et nytt språk trenger bare oversatte ord, ingen kode. Bruk: partial "dato.html" .Date */ -}}
+{{- $m := index (split (i18n "months") ",") (sub .Month 1) -}}
+{{- $s := i18n "dateLayout" -}}
+{{- $s = replace $s "D" (string .Day) -}}
+{{- $s = replace $s "M" (trim $m " ") -}}
+{{- $s = replace $s "Y" (string .Year) -}}
+<time datetime="{{ .Format "2006-01-02" }}">{{ $s }}</time>
+{{- /* end */ -}}

@@ -4,7 +4,7 @@
 {{ with where site.RegularPages "Params.kategori" "artikkel" }}
 <ul class="liste">
 {{ range .ByDate.Reverse | first 10 }}
-  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<br><span class="ingress">{{ . }}</span>{{ end }}<br><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></li>
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<br><span class="ingress">{{ . }}</span>{{ end }}<br>{{ partial "dato.html" .Date }}</li>
 {{ end }}
 </ul>
 {{ else }}<p>{{ i18n "noArticles" }}</p>{{ end }}
@@ -12,7 +12,7 @@
 <h2>{{ i18n "letters" }}</h2>
 <ul class="liste">
 {{ range .ByDate.Reverse | first 10 }}
-  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><br><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></li>
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ partial "dato.html" .Date }}</li>
 {{ end }}
 </ul>
 {{ end }}

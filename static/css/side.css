@@ -1,0 +1,165 @@
+/* Worthy Words: all page styling lives here. Articles hold only text, so the look can change without touching them. */
+:root { color-scheme: light dark; --tekst: #1d1d1b; --dempet: #5e5e58; --bakgrunn: #fbfaf6; --linje: #d9d6cc; --lenke: #1f4e8c; }
+@media (prefers-color-scheme: dark) { :root { --tekst: #e8e6df; --dempet: #a5a39b; --bakgrunn: #1a1a18; --linje: #3a3a35; --lenke: #9bbcf0; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bakgrunn); color: var(--tekst); font: calc(1.125rem * var(--skala, 1))/1.65 Georgia, "Times New Roman", serif; }
+.ramme { max-width: 40rem; margin: 0 auto; padding: 0 1rem; }
+header { border-bottom: 1px solid var(--linje); padding: 1.25rem 0 1rem; }
+.topp { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+header .navn { font-size: 1.5rem; font-weight: bold; color: var(--tekst); text-decoration: none; }
+.sprak { position: relative; font-family: system-ui, sans-serif; font-size: .9rem; }
+.sprak summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .7rem; border: 1px solid var(--linje); border-radius: 999px; color: var(--tekst); }
+.sprak summary::-webkit-details-marker { display: none; }
+.sprak summary:hover, .sprak[open] summary { border-color: var(--lenke); color: var(--lenke); }
+.sprak ul { position: absolute; right: 0; z-index: 10; min-width: 9rem; margin: .4rem 0 0; padding: .3rem 0; list-style: none; background: var(--bakgrunn); border: 1px solid var(--linje); border-radius: .5rem; box-shadow: 0 4px 16px rgba(0,0,0,.12); }
+.sprak li a, .sprak li span { display: block; padding: .35rem .9rem; text-decoration: none; }
+.sprak li span { font-weight: 600; color: var(--tekst); }
+nav ul { list-style: none; margin: .5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1.25rem; }
+nav a { color: var(--lenke); }
+main { padding: 1.5rem 0 2rem; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: .5rem 0 1rem; }
+h2 { font-size: 1.35rem; margin-top: 2rem; }
+a { color: var(--lenke); }
+.liste { list-style: none; padding: 0; }
+.liste li { margin: 0 0 1rem; }
+.liste time, .metadata { color: var(--dempet); font-size: .95rem; }
+.ingress { color: var(--dempet); font-style: italic; margin: .1rem 0; }
+blockquote { margin: 1rem 0; padding: 0 1rem; border-left: 3px solid var(--linje); color: var(--dempet); }
+footer { border-top: 1px solid var(--linje); padding: 1rem 0 2rem; color: var(--dempet); font-size: .95rem; }
+footer p { margin: .25rem 0; }
+/* Lange artikler: innholdsliste og skriftstedspanel, uten JavaScript */
+html { scroll-padding-top: 3.5rem; }
+[lang=he], [lang=arc] { font-size: 1.1em; unicode-bidi: isolate; font-family: "SBL Hebrew", "Noto Serif Hebrew", "Ezra SIL", "Times New Roman", serif; }
+[lang=grc] { unicode-bidi: isolate; font-family: "Gentium Plus", "SBL Greek", "Noto Serif", "Palatino Linotype", "Times New Roman", "DejaVu Serif", serif; }
+a[href^="#ref-"] { text-decoration: underline dotted; text-underline-offset: 3px; }
+.innhold { position: sticky; top: 0; z-index: 5; background: var(--bakgrunn); border-bottom: 1px solid var(--linje); font: .95rem/1.4 system-ui, sans-serif; margin: 0 0 1rem; }
+.innhold summary { cursor: pointer; padding: .55rem 0; font-weight: 600; color: var(--lenke); }
+.innhold nav ul { display: block; list-style: none; margin: 0; padding: 0 0 .6rem; max-height: 60vh; overflow: auto; }
+.innhold li { margin: 0; }
+.innhold a { display: block; padding: .3rem .4rem; text-decoration: none; border-radius: .3rem; }
+.innhold a:hover { background: var(--linje); }
+.innhold-side { display: none; }
+.skrift { display: none; font-size: 1rem; line-height: 1.55; background: var(--bakgrunn); }
+.skrift .vers { display: none; }
+.skrift .vers:target { display: block; }
+.skrift .vers h2 { font-size: 1.1rem; margin: .2rem 0 .4rem; }
+.skrift:has(.vers:target) .tom { display: none; }
+.skrift-topp { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 .5rem; font-family: system-ui, sans-serif; }
+.lukk { font-size: 1.6rem; line-height: 1; text-decoration: none; padding: 0 .3rem; }
+.tom, .kilder, .v-tag, .v-none { color: var(--dempet); font: .85rem/1.45 system-ui, sans-serif; }
+.v-og { margin-top: .5rem; }
+.v-og[lang=he] { font-size: 1.15em; line-height: 1.75; }
+.v-en sup, .v-og sup { color: var(--dempet); font-size: .7em; margin: 0 2px; }
+.skrift details summary { cursor: pointer; color: var(--lenke); font: .9rem system-ui, sans-serif; }
+.kilder { margin-top: 1rem; }
+.v-lenker { margin: .6rem 0 0; color: var(--dempet); font: .85rem/1.6 system-ui, sans-serif; }
+.v-lenker a { white-space: nowrap; }
+@media (max-width: 83.99rem) {
+  .skrift:has(.vers:target) { display: block; position: fixed; left: 0; right: 0; bottom: 0; max-height: 55vh; overflow: auto; z-index: 20; padding: .8rem 1rem 1.2rem; border-top: 2px solid var(--linje); box-shadow: 0 -6px 20px rgba(0,0,0,.25); }
+}
+@media (min-width: 84rem) {
+  .innhold { display: none; }
+  .innhold-side { display: block; position: fixed; top: 1.5rem; left: 1rem; width: min(18rem, calc((100vw - 40rem) / 2 - 2rem)); max-height: calc(100vh - 3rem); overflow: auto; font: .95rem/1.4 system-ui, sans-serif; }
+  .innhold-side nav ul { display: block; list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--linje); }
+  .innhold-side li { margin: 0; }
+  .innhold-side a { display: block; padding: .3rem .6rem; text-decoration: none; border-radius: .3rem; }
+  .innhold-side a:hover { background: var(--linje); }
+  .skrift { display: block; position: fixed; top: 1.5rem; right: 1rem; width: min(26rem, calc((100vw - 40rem) / 2 - 2rem)); max-height: calc(100vh - 3rem); overflow: auto; padding: 0 .5rem 1rem 1rem; border-left: 1px solid var(--linje); }
+  .lukk { display: none; }
+}
+/* Med vårt eget skript (static/js/lesing.js): verktøylinje, paneler som kan slås av og på, opplesing */
+.verktoy[hidden] { display: none !important; }
+.verktoy { position: sticky; top: 0; z-index: 15; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 0 0 1rem; padding: .45rem 0; background: var(--bakgrunn); border-bottom: 1px solid var(--linje); font: .9rem/1.3 system-ui, sans-serif; }
+.verktoy button, .panel-lukk { font: inherit; color: var(--tekst); background: transparent; border: 1px solid var(--linje); border-radius: 999px; padding: .3rem .75rem; cursor: pointer; }
+.verktoy button:hover, .panel-lukk:hover { border-color: var(--lenke); color: var(--lenke); }
+.verktoy button[aria-pressed=true] { background: var(--lenke); border-color: var(--lenke); color: var(--bakgrunn); }
+.verktoy .naa { flex: 1 1 8rem; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--dempet); }
+.verktoy .storrelse { display: inline-flex; gap: .25rem; }
+.js .innhold { display: none; }
+.js .innhold-side, .js .skrift { display: none; }
+.js .skrift .vers, .js .skrift .vers:target { display: none; }
+.js .skrift .vers.aktiv { display: block; }
+.js .skrift.har-vers .tom, .js.har-vers .skrift .tom { display: none; }
+.innhold-side a.naa, .innhold a.naa { background: var(--linje); font-weight: 600; }
+.panel-lukk { float: right; padding: 0 .55rem; font-size: 1.2rem; line-height: 1.4; margin: 0 0 .3rem .5rem; }
+.leses { background: color-mix(in srgb, var(--lenke) 14%, transparent); border-radius: .25rem; box-shadow: 0 0 0 .3rem color-mix(in srgb, var(--lenke) 14%, transparent); }
+/* Side columns when there is room (set by the script as dock-v / dock-h) */
+.js { --v: 0rem; --h: 0rem; --ml: max(calc(var(--v) + 1rem), calc((100vw - var(--v) - var(--h) - 40rem) / 2 + var(--v))); }
+.js.dock-v .ramme, .js.dock-h .ramme { margin-left: var(--ml); margin-right: 0; }
+.js.dock-v .innhold-side { display: block; position: fixed; top: 1rem; left: max(.5rem, calc(var(--ml) - 16rem)); width: 15rem; max-height: calc(100vh - 2rem); overflow: auto; font: .95rem/1.4 system-ui, sans-serif; }
+.js.dock-h.vis-skrift .skrift { display: block; position: fixed; top: 1rem; left: calc(var(--ml) + 41.5rem); width: min(28rem, calc(100vw - var(--ml) - 43rem)); max-height: calc(100vh - 2rem); overflow: auto; padding: 0 .5rem 1rem 1rem; border-left: 1px solid var(--linje); }
+.js.dock-h .skrift .lukk { display: inline; }
+.js .innhold-side nav ul { display: block; list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--linje); }
+.js .innhold-side li { margin: 0; }
+.js .innhold-side a { display: block; padding: .3rem .6rem; text-decoration: none; border-radius: .3rem; }
+.js .innhold-side a:hover { background: var(--linje); }
+/* Overlays when there is no room */
+.js.skuff-v .innhold-side { display: block; position: fixed; z-index: 30; top: 0; bottom: 0; left: 0; width: min(20rem, 88vw); overflow: auto; padding: .8rem 1rem; background: var(--bakgrunn); border-right: 1px solid var(--linje); box-shadow: 6px 0 20px rgba(0,0,0,.25); font: .95rem/1.4 system-ui, sans-serif; }
+.js:not(.dock-h).vis-skrift.har-vers .skrift { display: block; position: fixed; left: 0; right: 0; bottom: 0; max-height: 55vh; overflow: auto; z-index: 20; padding: .8rem 1rem 1.2rem; border-top: 2px solid var(--linje); box-shadow: 0 -6px 20px rgba(0,0,0,.25); }
+.js:not(.dock-h) .skrift .lukk { display: inline; }
+@media print { .verktoy, .innhold, .innhold-side, .skrift { display: none !important; } }
+
+/* ===== Design: masthead, article head, contents, footer (2026-12-19) ===== */
+:root { --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+.hopp { position: absolute; left: -999px; top: .5rem; z-index: 50; padding: .4rem .8rem; background: var(--bakgrunn); border: 1px solid var(--lenke); border-radius: .3rem; font-family: var(--sans); }
+.hopp:focus { left: .5rem; }
+
+header.mast { border-bottom: 1px solid var(--linje); padding: 1.4rem 0 0; }
+header.mast .topp { align-items: center; }
+header.mast .navn { display: flex; flex-direction: column; gap: .15rem; text-decoration: none; color: var(--tekst); }
+.navn-tittel { font: 700 1.45rem/1.1 var(--serif); letter-spacing: .01em; font-variant: small-caps; }
+.navn-under { font: .85rem/1.3 var(--sans); color: var(--dempet); }
+nav.meny ul { margin: 1rem 0 0; gap: 1.6rem; }
+nav.meny a { display: inline-block; padding: 0 0 .55rem; font: 600 .8rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--dempet); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+nav.meny a:hover { color: var(--tekst); }
+nav.meny a[aria-current] { color: var(--tekst); border-bottom-color: var(--lenke); }
+
+main { padding: 2.2rem 0 2.5rem; }
+.artikkel-topp { margin: 0 0 1.6rem; }
+.stikk { margin: 0 0 .6rem; font: 600 .75rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--lenke); }
+.artikkel-topp h1 { font-size: clamp(1.8rem, 4.5vw, 2.5rem); line-height: 1.15; letter-spacing: -.01em; margin: 0 0 .8rem; }
+.artikkel-topp .ingress { font-size: 1.2rem; line-height: 1.5; margin: 0 0 1.1rem; }
+.metadata { display: flex; flex-wrap: wrap; gap: .25rem 0; margin: 0; padding: .7rem 0 0; border-top: 1px solid var(--linje); font: .85rem/1.5 var(--sans); color: var(--dempet); }
+.metadata > span + span::before { content: "·"; margin: 0 .55rem; color: var(--linje); }
+.metadata .byline strong { color: var(--tekst); font-weight: 600; }
+.verktoy { margin-top: 1.2rem; }
+
+/* Contents: label, numbers in their own column, a quiet accent bar for the current section */
+.panel-tittel { margin: 0 0 .7rem; font: 600 .72rem/1.6 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--dempet); }
+.skrift-topp .panel-tittel { margin: 0; }
+.innhold-side nav ul, .js .innhold-side nav ul, .innhold nav ul { border-left: 1px solid var(--linje); }
+.innhold-side a, .js .innhold-side a, .innhold a { display: grid; grid-template-columns: 1.7rem 1fr; padding: .3rem .5rem .3rem .75rem; margin-left: -1px; border-left: 2px solid transparent; border-radius: 0; color: var(--dempet); text-decoration: none; font-size: .88rem; line-height: 1.35; }
+.innhold-side a .nr, .innhold a .nr { font-variant-numeric: tabular-nums; color: var(--dempet); opacity: .75; }
+.innhold-side a:hover, .js .innhold-side a:hover, .innhold a:hover { background: none; color: var(--tekst); }
+.innhold-side a.naa, .innhold a.naa { background: none; color: var(--tekst); font-weight: 600; border-left-color: var(--lenke); }
+.innhold-side a.naa .nr, .innhold a.naa .nr { color: var(--lenke); opacity: 1; }
+.panel-lukk { border: 0; padding: 0 .35rem; font-size: 1.25rem; line-height: 1.2; color: var(--dempet); margin: -.2rem -.3rem .2rem .5rem; }
+.panel-lukk:hover { color: var(--tekst); }
+.skrift-topp { align-items: center; }
+
+/* About this article */
+.om-artikkel { margin: 3rem 0 0; padding: 1.1rem 1.25rem; border: 1px solid var(--linje); border-radius: .5rem; font: .9rem/1.55 var(--sans); }
+.om-artikkel dl { display: grid; grid-template-columns: max-content 1fr; gap: .45rem 1.2rem; margin: 0; }
+.om-artikkel dt { font-weight: 600; color: var(--tekst); }
+.om-artikkel dd { margin: 0; color: var(--dempet); overflow-wrap: anywhere; }
+@media (max-width: 30rem) { .om-artikkel dl { grid-template-columns: 1fr; gap: .1rem; } .om-artikkel dd { margin-bottom: .5rem; } }
+
+/* Footer */
+footer.bunn { margin-top: 1rem; padding: 1.6rem 0 2.5rem; border-top: 1px solid var(--linje); font: .85rem/1.6 var(--sans); color: var(--dempet); }
+.bunn-navn { margin: 0; font: 700 1.05rem/1.2 var(--serif); font-variant: small-caps; color: var(--tekst); }
+.bunn-under { margin: .1rem 0 .9rem; }
+footer.bunn nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.3rem; margin: 0 0 .6rem; padding: 0; }
+footer.bunn a { color: var(--dempet); }
+footer.bunn a:hover { color: var(--tekst); }
+.bunn-sprak span[aria-current] { color: var(--tekst); font-weight: 600; }
+.bunn-smaa { margin-top: .9rem; font-size: .8rem; }
+
+/* Lists on the front page and section pages */
+.liste li { padding: 0 0 1rem; border-bottom: 1px solid var(--linje); }
+.liste li a { font-size: 1.2rem; font-weight: 700; text-decoration: none; color: var(--tekst); }
+.liste li a:hover { color: var(--lenke); }
+.liste time { font-family: var(--sans); font-size: .85rem; }
+.metadata { gap: .2rem 1.1rem; }
+.metadata > span + span::before { content: none; }
+.skrift .lukk { color: var(--dempet); font-size: 1.25rem; }
+.skrift .lukk:hover { color: var(--tekst); }

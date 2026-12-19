@@ -20,6 +20,26 @@ This guide is for anyone who publishes on the site: a person using GitHub in a b
 - Every page also gets a plain-text copy, `index.txt`, linked as "Plain text" under the title. The Markdown in `content/` stays the human-readable master, so the site can be rebuilt anywhere.
 - The site is only for the owner's Bible articles and open Bible letters (letters on biblical themes, in the manner of the apostles' letters). Publish nothing else here.
 
+## Look and fixed wording (owner's rule, 19 December 2026)
+
+All page formatting can change without touching the articles. The articles hold only their text and front matter.
+
+- Styling: `static/css/side.css` (one file).
+- Page frame: `layouts/baseof.html` (masthead and menu), `layouts/_partials/bunntekst.html` (footer), `layouts/page.html` (article head: kind, title, lead, byline, dates, version, reading time, plain-text link; contents panel; toolbar), `layouts/_partials/om-artikkelen.html` (the fixed "About this article" box), `layouts/_partials/dato.html` (dates in the page's language).
+- Every fixed word on the page comes from `i18n/<lang>.toml`, so it changes with the language.
+- Article front matter that the frame reads: `title`, `description`, `date`, `lastmod`, `versjon`, `translationKey`, and optionally `forfatter` (byline), `innhold: true` (contents panel and reading tools), `skrift` (scripture panel data).
+
+### Adding a language
+
+The goal is every language on earth, so adding one needs words only, no code:
+
+1. Copy `i18n/en.toml` to `i18n/<code>.toml` and translate every value, including `months` (twelve names, comma separated) and `dateLayout` (D = day, M = month name, Y = year, e.g. `"D. M Y"`), and the `[readingTime]` forms.
+2. Add a `[languages.<code>]` block to `hugo.toml` (languageCode, languageName in its own language, contentDir, weight, `beskrivelse`, and its menu names and section paths).
+3. Create `content/<code>/` with `_index.md`, the articles section `_index.md` (with `cascade: kategori: "artikkel"`) and the about page.
+4. Scripture panel text in that language: a public-domain Bible in that language in `data/skrift/*.json`, with links on to several Bibles in that language.
+5. Translate the articles, then publish all languages together.
+For right-to-left languages add `dir="rtl"` handling before publishing.
+
 ## The rule that matters most: anonymity
 
 The site is published under the pseudonym **Worthy Words**. Nothing public may point to the owner.

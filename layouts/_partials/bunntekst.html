@@ -1,7 +1,18 @@
+{{- /* Bunntekst: lik på alle sider, all tekst fra i18n/<språk>.toml, så den skifter med språket. */ -}}
 {{- $dato := .Date -}}
 {{- if and .Lastmod (gt .Lastmod .Date) }}{{ $dato = .Lastmod }}{{ end -}}
 {{- if or (not .IsPage) $dato.IsZero }}{{ $dato = now }}{{ end -}}
-<footer>
-  <p>{{ i18n "date" }}: <time datetime="{{ $dato.Format "2006-01-02" }}">{{ $dato.Format "02.01.2006" }}</time> · {{ i18n "version" }} {{ .Params.versjon | default site.Params.versjon }}</p>
-  <p><a href="{{ "/speil.txt" | relURL }}">{{ i18n "otherPlaces" }}</a></p>
+{{- $side := . -}}
+<footer class="bunn">
+  <p class="bunn-navn">{{ site.Title }}</p>
+  <p class="bunn-under">{{ site.Params.beskrivelse }}</p>
+  <nav aria-label="{{ i18n "footerMenu" }}"><ul>
+    {{ range site.Menus.main }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+    <li><a href="{{ "/speil.txt" | relURL }}">{{ i18n "otherPlaces" }}</a></li>
+  </ul></nav>
+  <p class="bunn-sprak">{{ i18n "language" }}:
+  {{- range $i, $s := site.Sites }}{{ $lang := .Language.Lang }}{{ $mal := .Home }}{{ range $side.AllTranslations }}{{ if eq .Lang $lang }}{{ $mal = . }}{{ end }}{{ end }}{{ if $i }} ·{{ end }}
+    {{ if eq $lang site.Language.Lang }}<span aria-current="true">{{ .Language.LanguageName }}</span>{{ else }}<a href="{{ $mal.RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.LanguageCode }}">{{ .Language.LanguageName }}</a>{{ end }}
+  {{- end }}</p>
+  <p class="bunn-smaa">{{ i18n "noTracking" }} · {{ i18n "date" }} {{ partial "dato.html" $dato }} · {{ i18n "version" }} {{ .Params.versjon | default site.Params.versjon }}</p>
 </footer>

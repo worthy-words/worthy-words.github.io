@@ -17,6 +17,7 @@ You are working on Worthy Words, a static multilingual site published under a ps
 5. **No external code, external fonts or tracking** on the site. The one exception to "no JavaScript" is our own reading script, `static/js/lesing.js` (owner's decision, 19 December 2026). It loads only on long articles, sends nothing anywhere, keeps settings only in the reader's browser, and every page must still work without it. Do not add other scripts.
 6. **Verify before you report.** The build must be clean. The live page must show the new content, and its language button must lead to the translation.
 7. **Keep a human-readable plain text.** The Markdown in `content/` is the master and must stay readable by a person. Every page is also built as `index.txt` (plain text, linked as "Plain text"), a backup from which the publishing can be reproduced anywhere.
+8. **Look and text are kept apart.** Articles hold only their own text and front matter. Everything that is the same from article to article (masthead, menu, byline line, dates, "About this article" box, footer, contents panel) lives in `layouts/`, `static/css/side.css` and `i18n/<lang>.toml`. Never put layout or fixed wording into an article; change the templates instead. A byline goes in front matter as `forfatter: "Claude"`, never as a line in the text (bylines naming the owner stay forbidden, rule 2).
 
 ## Checks you can run
 
