@@ -112,3 +112,24 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Acerca de"
       pageRef = "/acerca"
       weight = 30
+
+  [languages.ru]
+    languageCode = "ru"
+    languageName = "Русский"
+    contentDir = "content/ru"
+    languageDirection = "ltr"
+    weight = 4
+    [languages.ru.params]
+      beskrivelse = "Библейские тексты, прочитанные на их собственных языках."
+    [[languages.ru.menus.main]]
+      name = "Главная"
+      pageRef = "/"
+      weight = 1
+    [[languages.ru.menus.main]]
+      name = "Статьи"
+      pageRef = "/stati"
+      weight = 10
+    [[languages.ru.menus.main]]
+      name = "О сайте"
+      pageRef = "/o-sajte"
+      weight = 30
