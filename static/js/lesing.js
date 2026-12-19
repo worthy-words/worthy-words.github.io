@@ -1,10 +1,35 @@
-/* Worthy Words: reading tools for long articles.
+/* The site's own small script. On every page: the reader's choice of appearance.
+   On long articles: reading tools.
    Our own script, no external code, no tracking. Settings are kept only in the
    reader's own browser (localStorage). The page works fully without this file:
    the contents list and scripture panel then fall back to plain HTML and CSS. */
 (function () {
   'use strict';
   var doc = document.documentElement;
+
+  /* ---------- appearance: automatic, light, dark or high contrast (every page) ---------- */
+  function lagret(k) { try { return localStorage.getItem('ww-' + k); } catch (e) { return null; } }
+  function lagre(k, v) { try { localStorage.setItem('ww-' + k, v); } catch (e) {} }
+  function settTema(v) {
+    if (v === 'lys' || v === 'mork' || v === 'kontrast') doc.setAttribute('data-tema', v);
+    else doc.removeAttribute('data-tema');
+    document.querySelectorAll('[data-tema-valg]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-tema-valg') === (v || 'auto')));
+    });
+  }
+  settTema(lagret('tema'));
+  var valg = document.querySelector('.tema-valg');
+  if (valg) {
+    valg.hidden = false;
+    valg.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-tema-valg]');
+      if (!b) return;
+      var v = b.getAttribute('data-tema-valg');
+      lagre('tema', v); settTema(v);
+    });
+  }
+
+  /* ---------- reading tools: only on long articles ---------- */
   var art = document.querySelector('article.lang-artikkel');
   var bar = document.querySelector('.verktoy');
   if (!art || !bar) return;

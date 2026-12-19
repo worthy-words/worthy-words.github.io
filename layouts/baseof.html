@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="{{ site.Language.LanguageCode }}">
+<html lang="{{ site.Language.LanguageCode }}" dir="{{ site.Language.LanguageDirection | default "ltr" }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if eq .Kind "404" }}{{ i18n "notFoundTitle" }} – {{ site.Title }}{{ else if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.beskrivelse }}{{ end }}">
 {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .RelPermalink }}">
-{{ end }}<link rel="stylesheet" href="{{ "css/side.css" | relURL }}">
+{{ end }}{{ partial "tema.html" . }}<link rel="stylesheet" href="{{ "css/side.css" | relURL }}">
 </head>
 <body>
 <a class="hopp" href="#hoved">{{ i18n "skipToContent" }}</a>
@@ -17,13 +17,15 @@
     {{ partial "sprakvalg.html" . }}
   </div>
   <nav class="meny" aria-label="{{ i18n "mainMenu" }}"><ul>
-  {{ $side := . }}{{ range site.Menus.main }}<li><a href="{{ .URL }}"{{ if or ($side.IsMenuCurrent "main" .) ($side.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}
+  {{ $side := . }}{{ range site.Menus.main }}<li><a href="{{ .URL }}"{{ if or ($side.IsMenuCurrent "main" .) (and ($side.HasMenuCurrent "main" .) (ne .URL site.Home.RelPermalink)) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>{{ end }}
   </ul></nav>
 </header>
+{{ partial "brodsmuler.html" . }}
 <main id="hoved">
 {{ block "main" . }}{{ end }}
 </main>
 {{ partial "bunntekst.html" . }}
 </div>
+<script src="{{ "js/lesing.js" | relURL }}" defer></script>
 </body>
 </html>

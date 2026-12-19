@@ -1,4 +1,7 @@
-# Worthy Words – Hugo-oppsett
+# Hugo-oppsett for nettstedet.
+# Navn og adresse står BARE her (title, params.adresse, params.kortnavn). Maler, torrent og verktøy leser dem herfra,
+# så et nytt navn eller et nytt nettsted under et annet navn krever bare endringer i denne fila.
+# Hvert språk kan også ha sitt eget navn: title = "..." under [languages.<kode>].
 # baseURL er "/" og relativeURLs er på, slik at den ferdige siden
 # virker fra roten på hvilken som helst vert eller speil.
 baseURL = "/"
@@ -18,6 +21,11 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
 [params]
   # Versjon for sider som ikke har egen «versjon» i forsiden av filen.
   versjon = "1"
+  # Tema: navnet på en fil i data/tema/ (pergament, blekk, ...). Én bryter for hele siden.
+  tema = "pergament"
+  # Offentlig adresse og kort navn (brukes i torrent-pakker og verktøy).
+  adresse = "https://worthy-words.github.io/"
+  kortnavn = "worthy-words"
 
 [markup.goldmark.renderer]
   # På, slik at hebraisk og gresk kan merkes med lang og dir (høyre-til-venstre)
@@ -48,9 +56,14 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
     languageCode = "en"
     languageName = "English"
     contentDir = "content/en"
+    languageDirection = "ltr"   # "rtl" for Arabic, Hebrew, Persian, Urdu ...
     weight = 1
     [languages.en.params]
       beskrivelse = "Biblical texts, read in their own languages."
+    [[languages.en.menus.main]]
+      name = "Home"
+      pageRef = "/"
+      weight = 1
     [[languages.en.menus.main]]
       name = "Articles"
       pageRef = "/articles"
@@ -63,9 +76,14 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
     languageCode = "no"
     languageName = "Norsk"
     contentDir = "content/no"
+    languageDirection = "ltr"   # "rtl" for Arabic, Hebrew, Persian, Urdu ...
     weight = 2
     [languages.no.params]
       beskrivelse = "Bibelske tekster, lest på sine egne språk."
+    [[languages.no.menus.main]]
+      name = "Hjem"
+      pageRef = "/"
+      weight = 1
     [[languages.no.menus.main]]
       name = "Artikler"
       pageRef = "/artikler"
