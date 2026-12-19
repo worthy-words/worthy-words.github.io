@@ -197,3 +197,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "परिचय"
       pageRef = "/parichay"
       weight = 30
+  [languages.de]
+    languageCode = "de"
+    languageName = "Deutsch"
+    contentDir = "content/de"
+    languageDirection = "ltr"
+    weight = 8
+    [languages.de.params]
+      beskrivelse = "Die biblischen Texte, gelesen in ihren eigenen Sprachen."
+    [[languages.de.menus.main]]
+      name = "Start"
+      pageRef = "/"
+      weight = 1
+    [[languages.de.menus.main]]
+      name = "Artikel"
+      pageRef = "/artikel"
+      weight = 10
+    [[languages.de.menus.main]]
+      name = "Über"
+      pageRef = "/ueber"
+      weight = 30

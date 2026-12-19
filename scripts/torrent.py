@@ -80,6 +80,11 @@ As pastas também têm texto simples (.txt) e o original em Markdown (.md).
 कैसे पढ़ें: किसी भाषा का फ़ोल्डर खोलें और .html फ़ाइल पर दो बार क्लिक करें।
 यह किसी भी ब्राउज़र में खुलती है और बिना इंटरनेट के भी चलती है।
 फ़ोल्डरों में सादा पाठ (.txt) और Markdown में मूल (.md) भी है।
+
+
+SO LESEN SIE: Öffnen Sie den Ordner einer Sprache und doppelklicken Sie auf die .html-Datei.
+Sie öffnet sich in jedem Browser und funktioniert ohne Internet.
+Die Ordner enthalten auch reinen Text (.txt) und das Original in Markdown (.md).
 """
 
 
