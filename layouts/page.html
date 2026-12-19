@@ -45,11 +45,11 @@
 <aside class="skrift" aria-label="{{ i18n "scripture" }}">
 <p class="skrift-topp"><span class="panel-tittel">{{ i18n "scripture" }}</span> <a class="lukk" href="#lukk" aria-label="{{ i18n "close" }}">×</a></p>
 <p class="tom">{{ i18n "scriptureHint" }}</p>
-{{ $no := eq site.Language.Lang "no" }}
+{{ $l := site.Language.Lang }}{{ $hk := printf "html_%s" $l }}{{ $kk := printf "kilder_%s" $l }}
 {{ range .vers }}
-<section class="vers" id="{{ .id }}"><h2>{{ if $no }}{{ .no }}{{ else }}{{ .en }}{{ end }}</h2>{{ if $no }}{{ .html_no | safeHTML }}{{ else }}{{ .html | safeHTML }}{{ end }}</section>
+<section class="vers" id="{{ .id }}"><h2>{{ or (index . $l) .en }}</h2>{{ or (index . $hk) .html | safeHTML }}</section>
 {{ end }}
-<details class="kilder"><summary>{{ i18n "aboutTexts" }}</summary><p>{{ if $no }}{{ .kilder_no }}{{ else }}{{ .kilder }}{{ end }}</p></details>
+<details class="kilder"><summary>{{ i18n "aboutTexts" }}</summary><p>{{ or (index . $kk) .kilder }}</p></details>
 </aside>
 {{ end }}
 {{ end }}

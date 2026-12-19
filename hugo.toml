@@ -92,3 +92,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Om"
       pageRef = "/om"
       weight = 30
+  [languages.es]
+    languageCode = "es"
+    languageName = "Español"
+    contentDir = "content/es"
+    languageDirection = "ltr"
+    weight = 3
+    [languages.es.params]
+      beskrivelse = "Textos bíblicos, leídos en sus propias lenguas."
+    [[languages.es.menus.main]]
+      name = "Inicio"
+      pageRef = "/"
+      weight = 1
+    [[languages.es.menus.main]]
+      name = "Artículos"
+      pageRef = "/articulos"
+      weight = 10
+    [[languages.es.menus.main]]
+      name = "Acerca de"
+      pageRef = "/acerca"
+      weight = 30

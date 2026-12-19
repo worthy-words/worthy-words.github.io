@@ -55,6 +55,11 @@ Other places the site can be found: {site}speil.txt
 SLIK LESER DU: åpne en språkmappe og dobbeltklikk på .html-filen.
 Den åpnes i en vanlig nettleser og virker uten internett.
 Mappene har også ren tekst (.txt) og Markdown-originalen (.md).
+
+
+CÓMO LEER: abra una carpeta de idioma y haga doble clic en el archivo .html.
+Se abre en cualquier navegador y funciona sin internet.
+Las carpetas tienen también texto plano (.txt) y el original en Markdown (.md).
 """
 
 
@@ -92,8 +97,10 @@ def articles():
     return out
 
 
-def bundle_name(key, ver):
-    return f'{SHORT}-{key}-v{ver}'
+def bundle_name(key, ver, langs=()):
+    # A version gets a new bundle when a language is added: "-3lang" etc. (older two-language bundles keep their names)
+    n = len(langs)
+    return f'{SHORT}-{key}-v{ver}' + (f'-{n}lang' if n > 2 else '')
 
 
 def standalone(html, page_url, built):
@@ -117,7 +124,7 @@ def standalone(html, page_url, built):
 
 
 def make(key, a, built):
-    name = bundle_name(key, a['ver'])
+    name = bundle_name(key, a['ver'], a['langs'])
     tmp = tempfile.mkdtemp()
     b = os.path.join(tmp, name)
     for lang, (md, url, title) in a['langs'].items():
@@ -149,13 +156,13 @@ def main():
     check = '--check' in sys.argv
     data = json.load(open(DATA, encoding='utf-8')) if os.path.exists(DATA) else {}
     todo = {k: a for k, a in articles().items()
-            if not os.path.exists(os.path.join(OUT, bundle_name(k, a['ver']) + '.torrent'))}
+            if not os.path.exists(os.path.join(OUT, bundle_name(k, a['ver'], a['langs']) + '.torrent'))}
     if not todo:
         print('every article version already has its torrent')
         return
     if check:
         for k, a in todo.items():
-            print('missing:', bundle_name(k, a['ver']))
+            print('missing:', bundle_name(k, a['ver'], a['langs']))
         sys.exit(1)
     built = tempfile.mkdtemp()  # unminified build, so the files in the bundle stay readable
     subprocess.run(['hugo', '--quiet', '-d', built], cwd=ROOT, check=True)
