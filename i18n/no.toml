@@ -56,6 +56,7 @@ themeDark = "Mørk"
 themeContrast = "Høy kontrast"
 moreArticles = "Flere artikler"
 
+newerVersion = 'Denne oversettelsen følger versjon {{ .Old }}. Den nyeste versjonen, {{ .New }}, finnes på <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
 [readingTime]
 one = "1 min lesing"
 other = "{{ .Count }} min lesing"
