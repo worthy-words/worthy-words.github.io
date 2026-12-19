@@ -1,10 +1,29 @@
 {{ define "main" }}
-<article>
+{{- $skrift := false }}{{ with .Params.skrift }}{{ $skrift = index site.Data.skrift . }}{{ end }}
+<article{{ if .Params.innhold }} class="lang-artikkel"{{ end }}>
 <h1>{{ .Title }}</h1>
 {{ if .Params.kategori }}
 {{ with .Description }}<p class="ingress">{{ . }}</p>{{ end }}
 <p class="metadata">{{ i18n "published" }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time></p>
 {{ end }}
+{{ if .Params.innhold }}
+<details class="innhold">
+<summary>{{ i18n "contents" }}</summary>
+{{ .TableOfContents }}
+</details>
+<div class="innhold-side">{{ replace .TableOfContents "id=\"TableOfContents\"" "" | safeHTML }}</div>
+{{ end }}
 {{ .Content }}
 </article>
+{{ with $skrift }}
+<aside class="skrift" aria-label="{{ i18n "scripture" }}">
+<p class="skrift-topp"><strong>{{ i18n "scripture" }}</strong> <a class="lukk" href="#lukk" aria-label="{{ i18n "close" }}">×</a></p>
+<p class="tom">{{ i18n "scriptureHint" }}</p>
+{{ $no := eq site.Language.Lang "no" }}
+{{ range .vers }}
+<section class="vers" id="{{ .id }}"><h2>{{ if $no }}{{ .no }}{{ else }}{{ .en }}{{ end }}</h2>{{ if $no }}{{ .html_no | safeHTML }}{{ else }}{{ .html | safeHTML }}{{ end }}</section>
+{{ end }}
+<details class="kilder"><summary>{{ i18n "aboutTexts" }}</summary><p>{{ if $no }}{{ .kilder_no }}{{ else }}{{ .kilder }}{{ end }}</p></details>
+</aside>
+{{ end }}
 {{ end }}
