@@ -1,0 +1,11 @@
+{{- /* Fast boks på slutten av hver artikkel. Teksten står i i18n/<språk>.toml, ikke i artikkelen. */ -}}
+<aside class="om-artikkel" aria-label="{{ i18n "aboutArticle" }}">
+<p class="panel-tittel">{{ i18n "aboutArticle" }}</p>
+<dl>
+{{ with .Params.forfatter }}<dt>{{ i18n "author" }}</dt><dd>{{ . }}</dd>{{ end }}
+<dt>{{ i18n "version" }}</dt><dd>{{ .Params.versjon | default site.Params.versjon }}{{ if and .Lastmod (gt (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}, {{ partial "dato.html" .Lastmod }}{{ end }}</dd>
+<dt>{{ i18n "sources" }}</dt><dd>{{ i18n "sourcesText" }}</dd>
+<dt>{{ i18n "reflectionTerm" }}</dt><dd>{{ i18n "reflectionText" }}</dd>
+{{ with .OutputFormats.Get "txt" }}<dt>{{ i18n "plainText" }}</dt><dd><a href="{{ .RelPermalink }}" type="text/plain">index.txt</a> · {{ i18n "plainTextText" }}</dd>{{ end }}
+</dl>
+</aside>
