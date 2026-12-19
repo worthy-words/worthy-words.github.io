@@ -41,6 +41,11 @@ plainTextText = "samme tekst uten oppsett, tatt vare på som lesbar reservekopi.
 months = "januar,februar,mars,april,mai,juni,juli,august,september,oktober,november,desember"
 dateLayout = "D. M Y"
 
+torrentTerm = "BitTorrent"
+torrentFile = "Torrent-fil"
+magnetLink = "Magnetlenke"
+torrentText = "artikkelen på alle språk som filer å ta vare på (versjon {{ .Version }}); åpne .html-filen i en nettleser, også uten nett."
+
 [readingTime]
 one = "1 min lesing"
 other = "{{ .Count }} min lesing"

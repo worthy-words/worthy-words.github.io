@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Worthy Words: share each article version over BitTorrent and magnet links.
+
+Run from the repository root after the owner has approved (merged) an article:
+    python3 scripts/torrent.py            # make bundles for article versions that have none yet
+    python3 scripts/torrent.py --check    # only list versions that still lack a bundle
+
+For every article (all languages, linked by translationKey) and version it makes, once:
+  static/torrent/<bundle>/<lang>/<slug>.html   the page as one self-contained file (styles and script inlined)
+  static/torrent/<bundle>/<lang>/<slug>.txt    plain text
+  static/torrent/<bundle>/<lang>/<slug>.md     the Markdown master
+  static/torrent/<bundle>/README.txt
+  static/torrent/<bundle>.torrent              with the site as web seed (BEP 19)
+  data/torrent.json                            magnet links, read by the page templates
+Existing bundles are never changed, so a published torrent and magnet link stay valid for good.
+
+Safety: nothing is seeded from anyone's own computer. The web seed is the public site itself,
+so a download works even with no peers, and no personal IP address has to join the swarm.
+The torrent carries no personal data: fixed "created by", the article's own date, no comment beyond the site name.
+"""
+import datetime, json, os, re, shutil, subprocess, sys, tempfile, urllib.parse
+
+import torf  # pip install torf==4.3.1 (open source, GPL-3.0)
+
+SITE = 'https://worthy-words.github.io/'
+TRACKERS = [  # open public trackers; they only help readers find each other, DHT works too
+    'udp://tracker.opentrackr.org:1337/announce',
+    'udp://open.stealth.si:80/announce',
+    'udp://tracker.torrent.eu.org:451/announce',
+]
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, 'static', 'torrent')
+DATA = os.path.join(ROOT, 'data', 'torrent.json')
+README = """Worthy Words
+============
+
+HOW TO READ: open a language folder and double-click the .html file.
+It opens in any web browser and works without internet.
+
+{titles}
+
+Version {ver}. Each language folder holds the same article three ways:
+  .html  the page as one file, with contents list and scripture panel
+  .txt   plain text, for any device or screen reader
+  .md    the Markdown master text
+
+Original site: {site}
+Other places the site can be found: {site}speil.txt
+
+
+SLIK LESER DU: åpne en språkmappe og dobbeltklikk på .html-filen.
+Den åpnes i en vanlig nettleser og virker uten internett.
+Mappene har også ren tekst (.txt) og Markdown-originalen (.md).
+"""
+
+
+def front(path):
+    s = open(path, encoding='utf-8').read()
+    m = re.match(r'---\n(.*?)\n---\n', s, re.S)
+    fm = {}
+    for line in m.group(1).splitlines():
+        k, _, v = line.partition(':')
+        v = v.strip()
+        if v.startswith('"'):
+            v = json.loads(v)
+        fm[k.strip()] = v
+    return fm, s
+
+
+def articles():
+    """{translationKey: {'ver', 'date', 'langs': {lang: (md_path, url_path, title)}}}"""
+    out = {}
+    for lang in sorted(os.listdir(os.path.join(ROOT, 'content'))):
+        for dirpath, _, files in os.walk(os.path.join(ROOT, 'content', lang)):
+            for f in files:
+                if not f.endswith('.md') or f.startswith('_') or f == 'index.md':
+                    continue
+                p = os.path.join(dirpath, f)
+                fm, _ = front(p)
+                if not fm.get('translationKey') or not fm.get('versjon'):
+                    continue
+                section = os.path.relpath(dirpath, os.path.join(ROOT, 'content', lang))
+                url = f'{lang}/{section}/{f[:-3]}/'
+                a = out.setdefault(fm['translationKey'], {'ver': fm['versjon'], 'date': fm['date'], 'langs': {}})
+                if a['ver'] != fm['versjon']:
+                    sys.exit(f'{fm["translationKey"]}: language versions differ in version ({a["ver"]} / {fm["versjon"]})')
+                a['langs'][lang] = (p, url, fm['title'])
+    return out
+
+
+def bundle_name(key, ver):
+    return f'worthy-words-{key}-v{ver}'
+
+
+def standalone(html, page_url, built):
+    """Inline our CSS and JS and make every other relative link absolute, so the file works on its own."""
+    def inline_css(m):
+        return '<style>\n' + open(os.path.join(built, 'css', 'side.css'), encoding='utf-8').read() + '\n</style>'
+    def inline_js(m):
+        js = open(os.path.join(built, 'js', 'lesing.js'), encoding='utf-8').read()
+        return "<script>\ndocument.addEventListener('DOMContentLoaded', function () {\n" + js + "\n});\n</script>"
+    html = re.sub(r'<link rel="stylesheet" href="[^"]*css/side\.css">', inline_css, html)
+    html = re.sub(r'<script src="[^"]*js/lesing\.js" defer></script>', inline_js, html)
+    def absolute(m):
+        attr, url = m.group(1), m.group(2)
+        if url.startswith(('#', 'http:', 'https:', 'mailto:', 'data:')):
+            return m.group(0)
+        full = urllib.parse.urljoin(page_url, url)
+        if full.startswith(page_url + '#'):          # a link within this same page stays a local anchor
+            return f'{attr}="{full[len(page_url):]}"'
+        return f'{attr}="{full}"'
+    return re.sub(r'\b(href|src)="([^"]*)"', absolute, html)
+
+
+def make(key, a, built):
+    name = bundle_name(key, a['ver'])
+    tmp = tempfile.mkdtemp()
+    b = os.path.join(tmp, name)
+    for lang, (md, url, title) in a['langs'].items():
+        os.makedirs(os.path.join(b, lang))
+        slug = url.rstrip('/').split('/')[-1]
+        page_url = SITE + url
+        html = open(os.path.join(built, url, 'index.html'), encoding='utf-8').read()
+        open(os.path.join(b, lang, slug + '.html'), 'w', encoding='utf-8').write(standalone(html, page_url, built))
+        shutil.copy(os.path.join(built, url, 'index.txt'), os.path.join(b, lang, slug + '.txt'))
+        shutil.copy(md, os.path.join(b, lang, slug + '.md'))
+    titles = '\n'.join(f'  {lang}/  {t}' for lang, (_, u, t) in a['langs'].items())
+    open(os.path.join(b, 'README.txt'), 'w', encoding='utf-8').write(
+        README.format(titles=titles, ver=a['ver'], site=SITE))
+    when = datetime.datetime.combine(datetime.date.fromisoformat(a['date']), datetime.time(12, 0), datetime.timezone.utc)
+    t = torf.Torrent(path=b, name=name, trackers=[[x] for x in TRACKERS], webseeds=[SITE + 'torrent/'],
+                     created_by='Worthy Words', creation_date=when, comment=SITE, private=False)
+    t.generate()
+    t.validate()
+    shutil.copytree(b, os.path.join(OUT, name))
+    t.write(os.path.join(OUT, name + '.torrent'))
+    magnet = str(t.magnet()) + '&xs=' + urllib.parse.quote(SITE + 'torrent/' + name + '.torrent', safe='')
+    infohash = t.infohash
+    shutil.rmtree(tmp)
+    return {'bundle': name, 'version': a['ver'], 'infohash': infohash,
+            'torrent': 'torrent/' + name + '.torrent', 'magnet': magnet}
+
+
+def main():
+    check = '--check' in sys.argv
+    data = json.load(open(DATA, encoding='utf-8')) if os.path.exists(DATA) else {}
+    todo = {k: a for k, a in articles().items()
+            if not os.path.exists(os.path.join(OUT, bundle_name(k, a['ver']) + '.torrent'))}
+    if not todo:
+        print('every article version already has its torrent')
+        return
+    if check:
+        for k, a in todo.items():
+            print('missing:', bundle_name(k, a['ver']))
+        sys.exit(1)
+    built = tempfile.mkdtemp()  # unminified build, so the files in the bundle stay readable
+    subprocess.run(['hugo', '--quiet', '-d', built], cwd=ROOT, check=True)
+    os.makedirs(OUT, exist_ok=True)
+    for k, a in todo.items():
+        data[k] = make(k, a, built)
+        print('made', data[k]['torrent'], data[k]['infohash'])
+    shutil.rmtree(built)
+    os.makedirs(os.path.dirname(DATA), exist_ok=True)
+    json.dump(data, open(DATA, 'w', encoding='utf-8'), indent=2, ensure_ascii=False, sort_keys=True)
+    open(DATA, 'a').write('\n')
+
+
+if __name__ == '__main__':
+    main()
