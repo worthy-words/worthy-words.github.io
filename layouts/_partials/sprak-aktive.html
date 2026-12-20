@@ -1,0 +1,11 @@
+{{- /* Språkene vi har: de nettstedene (språkene) som har minst én publisert artikkel eller ett åpent brev.
+       Språk uten tekster står fortsatt i hugo.toml, men vises ikke i språklisten før de får en tekst.
+       Sidens eget språk tas alltid med, så leseren ser hvor hen er. Inn: siden (eller nil). Ut: site-objekter i vektrekkefølge. */ -}}
+{{- $her := "" }}{{ with . }}{{ $her = .Language.Lang }}{{ end -}}
+{{- $ut := slice -}}
+{{- range site.Sites -}}
+  {{- if or (eq .Language.Lang $her) (where .RegularPages "Params.kategori" "in" (slice "artikkel" "brev")) -}}
+    {{- $ut = $ut | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $ut -}}

@@ -2,7 +2,7 @@
        men lesing.js sender en leser som har valgt et annet språk i språkknappen, til det språket
        (valget huskes bare i leserens egen nettleser, localStorage "ww-sprak"). Uten skriptet: standardspråket. */ -}}
 {{- $rot := not .Page -}}{{/* bare rotens omdirigering har ingen side */}}
-{{- $koder := slice }}{{ range site.Sites }}{{ $koder = $koder | append .Language.Lang }}{{ end -}}
+{{- $koder := slice }}{{ range partial "sprak-aktive.html" nil }}{{ $koder = $koder | append .Language.Lang }}{{ end -}}
 <!DOCTYPE html>
 <html lang="{{ site.Language.LanguageCode }}"{{ if $rot }} data-sprak="{{ delimit $koder " " }}"{{ end }}>
 <head>
