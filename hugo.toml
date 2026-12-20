@@ -723,3 +723,22 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "ہمارے\u00a0بارے\u00a0میں"
       pageRef = "/hamare-bare-mein"
       weight = 30
+  [languages.bn]
+    languageCode = "bn"
+    languageName = "বাংলা"
+    contentDir = "content/bn"
+    weight = 34
+    [languages.bn.params]
+      beskrivelse = "বাইবেলের পাঠ, তাদের নিজেদের ভাষায় পড়া।"
+    [[languages.bn.menus.main]]
+      name = "প্রচ্ছদ"
+      pageRef = "/"
+      weight = 1
+    [[languages.bn.menus.main]]
+      name = "প্রবন্ধ"
+      pageRef = "/probondho"
+      weight = 10
+    [[languages.bn.menus.main]]
+      name = "আমাদের\u00a0সম্পর্কে"
+      pageRef = "/amader-somporke"
+      weight = 30
