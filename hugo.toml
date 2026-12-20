@@ -558,3 +558,24 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "O\u00a0nas"
       pageRef = "/o-nas"
       weight = 30
+
+  [languages.lv]
+    languageCode = "lv"
+    languageName = "Latviešu"
+    contentDir = "content/lv"
+    languageDirection = "ltr"
+    weight = 26
+    [languages.lv.params]
+      beskrivelse = "Bībeles teksti, lasīti to pašu valodās."
+    [[languages.lv.menus.main]]
+      name = "Sākums"
+      pageRef = "/"
+      weight = 1
+    [[languages.lv.menus.main]]
+      name = "Raksti"
+      pageRef = "/raksti"
+      weight = 10
+    [[languages.lv.menus.main]]
+      name = "Par\u00a0mums"
+      pageRef = "/par-mums"
+      weight = 30

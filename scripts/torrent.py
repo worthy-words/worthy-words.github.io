@@ -163,6 +163,10 @@ Aplankuose taip pat yra paprastas tekstas (.txt) ir originalus Markdown failas (
 NAVODILA ZA BRANJE: odprite mapo jezika in dvakrat kliknite datoteko .html.
 Odpre se v katerem koli brskalniku in deluje brez interneta.
 V mapah sta tudi navadno besedilo (.txt) in izvorna datoteka Markdown (.md).
+
+LASĪŠANAS NORĀDĪJUMI: atveriet valodas mapi un divreiz noklikšķiniet uz .html faila.
+Tas atveras jebkurā pārlūkprogrammā un darbojas bez interneta.
+Mapēs ir arī vienkāršs teksts (.txt) un oriģinālais Markdown fails (.md).
 """
 
 
