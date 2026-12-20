@@ -1,0 +1,52 @@
+---
+title: "¿Por qué permitiría un Dios amoroso el mal por poco tiempo?"
+description: "La respuesta de un lector de toda la vida, desde la Biblia misma"
+date: 2026-12-20
+lastmod: 2026-12-20
+versjon: "1.01"
+translationKey: "livslang-leser-ondskap"
+innhold: true
+skrift: "lifelong-reader"
+aliases: ["/es/articulos/por-que-un-dios-amoroso-permite-el-mal-por-poco-tiempo/"]
+forfatter: "Theophilus Reader"
+---
+
+*Escrito con profundo respeto por el Creador, <span dir="rtl" lang="he">יהוה</span>, y por su Hijo, Jesucristo*
+
+He sido estudiante de la Biblia toda mi vida. Como muchos creyentes, he vuelto una y otra vez a una sola pregunta: si existe un Dios amoroso y justo, ¿por qué permite que el mal y el sufrimiento continúen? Lo que sigue no es especulación tomada de la filosofía o de la tradición eclesiástica, sino una respuesta que he encontrado dejando que la Biblia hable por sí misma —en sus textos hebreos, arameos y griegos— y siguiendo su relato desde la primera página hasta la última.
+
+## Una creación que era «muy buena», pero aún no perfecta
+
+[Génesis 1:31](#ref-Genesis-1-31-1-31) nos dice que Dios miró todo lo que había hecho y lo declaró «muy bueno»; en hebreo, <span dir="rtl" lang="he">טוֹב מְאֹד</span> (tov me'od). Vale la pena detenerse aquí, porque el texto no usa la palabra hebrea para perfecto o completo, <span dir="rtl" lang="he">תָּמִים</span> (tamim). La creación funcionaba exactamente como su Hacedor se proponía, pero era un comienzo, no un final: una obra con espacio para crecer y con espacio para una elección genuina. En esta creación muy buena Dios colocó a seres humanos hechos a su imagen ([Génesis 1:26](#ref-Genesis-1-26-1-26)), libres para obedecer o desobedecer ([Génesis 2:16–17](#ref-Genesis-2-16-2-17)). Esa libertad no era un defecto del diseño. El amor obligado no es amor en absoluto.
+
+## El nombre que lleva una promesa
+
+El propio nombre del Creador señala cómo trata él esta pregunta. Cuando Moisés preguntó quién lo enviaba, Dios respondió con las palabras <span dir="rtl" lang="he">אֶהְיֶה אֲשֶׁר אֶהְיֶה</span>, «Llegaré a ser lo que llegaré a ser» ([Éxodo 3:14–15](#ref-Exodus-3-14-3-15)), y dio su nombre, <span dir="rtl" lang="he">יהוה</span>. Es el nombre de un Dios cuyo propósito se despliega a lo largo del tiempo. Como nos asegura [Isaías 55:11](#ref-Isaiah-55-11-55-11), su palabra no vuelve a él sin resultados. El nombre mismo de Dios es una garantía de que el estado actual del mundo no es el definitivo. También se le llama <span dir="rtl" lang="he">אֱלֹהִים</span> (Elohim), un plural de majestad que lleva verbos en singular cuando se refiere al Dios verdadero, en plena armonía con [Deuteronomio 6:4](#ref-Deuteronomy-6-4-6-4): «Escucha, Israel: YHWH nuestro Dios es un solo YHWH».
+
+## Qué salió mal, y de quién no fue la culpa
+
+El mal no entró en el mundo por designio de Dios. Entró a través de un desafío. La pregunta de la serpiente en Edén —«¿De veras ha dicho Dios…?» ([Génesis 3:1](#ref-Genesis-3-1-3-1))— puso en duda la veracidad de Dios, su sabiduría y su derecho a gobernar. Cuando nuestros primeros padres eligieron la independencia, los resultados fueron consecuencias, no castigos arbitrarios ([Génesis 3:19](#ref-Genesis-3-19-3-19)).
+
+En la Biblia, el sufrimiento es una consecuencia de esa rebelión; no es una herramienta en la mano de Dios. «No aflige ni entristece de buena gana a los hijos de los hombres» ([Lamentaciones 3:33](#ref-Lamentations-3-33-3-33)). «Dios no puede ser probado con cosas malas, ni él mismo prueba a nadie» ([Santiago 1:13](#ref-James-1-13-1-13)). [Eclesiastés 8:9](#ref-Ecclesiastes-8-9-8-9) diagnostica la condición humana con dolorosa exactitud: «el hombre ha dominado al hombre para su perjuicio». Jesús mismo zanja la cuestión. Dondequiera que iba, se oponía al sufrimiento. Ante la tumba de su amigo Lázaro, lloró ([Juan 11:35](#ref-John-11-35-11-35)). Si el Hijo es la representación exacta de su Padre ([Hebreos 1:3](#ref-Hebrews-1-3-1-3)), el corazón del Padre ante nuestro sufrimiento es dolor, no estrategia.
+
+## Job y Habacuc: cuando los mismos fieles exigieron una respuesta
+
+Sería deshonesto escribir sobre este tema sin señalar los dos libros de la Biblia dedicados casi por completo a esta misma queja. Job, «intachable y recto» ([Job 1:1](#ref-Job-1-1-1-1)), sufrió una pérdida catastrófica sin explicación, y el libro recoge su protesta cruda junto a la mala teología de sus amigos: la suposición de que el sufrimiento siempre señala culpa personal. La propia respuesta de Dios a Job, desde el torbellino ([Job 38–41](#ref-Job-38-None-41-None)), no explica el sufrimiento punto por punto; en cambio, amplía la visión que Job tiene de un Creador cuya sabiduría y poder él no puede auditar por completo. Lo que el libro sí revela, en sus capítulos iniciales, es una escena de tribunal: «el Adversario» (<span dir="rtl" lang="he">הַשָּׂטָן</span>, ha-satan, «el acusador») se presenta ante Dios y cuestiona si la integridad de Job es genuina o solo comprada con bendiciones ([Job 1:9–11](#ref-Job-1-9-1-11)). Es el mismo desafío planteado en Edén, ahora formulado sobre una vida humana concreta: ¿es real la lealtad a Dios cuando cuesta algo? Habacuc plantea la pregunta aún más directamente, exigiendo saber cuánto tiempo dejará Dios la violencia y la injusticia sin respuesta ([Habacuc 1:2–4](#ref-Habakkuk-1-2-1-4)), y recibe la contestación de que «el justo vivirá por su fidelidad» mientras «la visión» espera su tiempo señalado ([Habacuc 2:3–4](#ref-Habakkuk-2-3-2-4)). Estos libros importan porque muestran que preguntar a Dios por el mal no es en sí una infidelidad: lo ejemplifican en las Escrituras algunos de sus hombres más fieles.
+
+## El rescate: por qué un precio y no solo un perdón
+
+La Biblia no presenta el perdón como una simple decisión de pasar por alto el mal. Presenta un rescate —en hebreo <span dir="rtl" lang="he">כֹּפֶר</span> (kopher), en griego <span lang="grc">λύτρον</span> (lytron)—, un precio pagado que corresponde exactamente a lo que se perdió ([1 Timoteo 2:5–6](#ref-I-Timothy-2-5-2-6), «un rescate correspondiente por todos», <span lang="grc">ἀντίλυτρον</span>). Por su desobediencia, Adán perdió la vida humana perfecta para su descendencia ([Romanos 5:12](#ref-Romans-5-12-5-12)); el «último Adán» ([1 Corintios 15:45](#ref-I-Corinthians-15-45-15-45)) aportó una vida humana perfecta que corresponde a ella y la redime. No es una ficción legal arbitraria: refleja que la justicia de Dios, <span dir="rtl" lang="he">צֶדֶק</span> (tzedeq), y su amor leal, <span dir="rtl" lang="he">חֶסֶד</span> (chesed), actúan juntos, sin que uno anule al otro. Por eso la cruz responde tanto a la deuda legal del pecado como al desafío personal planteado por el Adversario: es, a la vez, un pago y una vindicación.
+
+## ¿Por qué, entonces, la larga espera?
+
+La cuestión planteada en Edén no podía resolverse por la fuerza; solo el tiempo podía probar adónde lleva la pretensión de gobernarse a sí mismo. Los capítulos arameos de Daniel siguen el desfile de los imperios humanos, cada uno con su tiempo señalado, <span dir="rtl" lang="he">עִדָּן</span> (iddān), hasta que «el Dios del cielo establezca un reino que nunca será destruido» ([Daniel 2:44](#ref-Daniel-2-44-2-44)). Mientras tanto, Dios obró por medio de personas fieles cuyos nombres cuentan la historia —Abel («aliento»), Enoc («dedicado»), Noé («descanso»), Abrahán («padre de muchos», [Génesis 17:5](#ref-Genesis-17-5-17-5))— hacia la descendencia prometida, Jesús, <span dir="rtl" lang="he">יְהוֹשֻׁעַ</span>, «YHWH salva» ([Mateo 1:21](#ref-Matthew-1-21-1-21)).
+
+## Un gobierno en preparación
+
+Jesús prometió a su «rebaño pequeño» ([Lucas 12:32](#ref-Luke-12-32-12-32)) una parte en su trono. Apocalipsis describe a este grupo con precisión: 144.000, sellados, que llevan el nombre del Cordero y de su Padre, y sirven como «reyes y sacerdotes» que «reinarán sobre la tierra» ([Apocalipsis 5:10](#ref-Revelation-of-John-5-10-5-10); [7:4–8](#ref-Revelation-of-John-7-4-7-8); [14:1–5](#ref-Revelation-of-John-14-1-14-5); [20:6](#ref-Revelation-of-John-20-6-20-6)). El texto lo presenta como un número contado —«oí el número» ([Apocalipsis 7:4](#ref-Revelation-of-John-7-4-7-4))— y vale la pena notar que un recuento aproximado de los cargos de gobierno importantes de hoy en el mundo (gabinetes nacionales, administraciones regionales, dirección de grandes ciudades) se sitúa probablemente entre 110.000 y 140.000, una escala sorprendentemente cercana a la cifra dada. Junto a este cuerpo gobernante está «una gran muchedumbre, que nadie podía contar, de todas las naciones» ([Apocalipsis 7:9](#ref-Revelation-of-John-7-9-7-9)), los beneficiarios de ese gobierno en una tierra restaurada. La espera, entonces, no es indiferencia divina sino paciencia, «no deseando que nadie sea destruido» ([2 Pedro 3:9](#ref-II-Peter-3-9-3-9)), mientras se completa cada preparación. Cuándo terminará le corresponde solo al Padre ([Mateo 24:36](#ref-Matthew-24-36-24-36); [Hechos 1:7](#ref-Acts-1-7-1-7)).
+
+## El final del asunto
+
+El mal y todos los que se aferran a él serán eliminados para siempre: la «muerte segunda», un fin completo, no un tormento sin fin, porque «los muertos no saben nada en absoluto» ([Eclesiastés 9:5](#ref-Ecclesiastes-9-5-9-5); [Apocalipsis 20:14](#ref-Revelation-of-John-20-14-20-14)). «Él enjugará toda lágrima de sus ojos, y la muerte ya no existirá» ([Apocalipsis 21:4](#ref-Revelation-of-John-21-4-21-4)). El griego llama a esta creación <span lang="grc">καινός</span>: nueva no solo en el tiempo, sino en su naturaleza.
+
+Esta es, pues, la respuesta que he encontrado. Dios no creó el mal, no lo usa y nunca ha hecho las paces con él. Lo ha permitido por un tiempo limitado porque el amor requería libertad, porque la cuestión planteada en Edén —y formulada de nuevo por Job y Habacuc— requería una respuesta honesta y no forzada, y porque una liberación digna de su nombre requería un rescate verdadero y una preparación real. Cada página de las Escrituras me dice que la espera casi ha terminado, y que el Dios que se llamó a sí mismo «Llegaré a ser lo que llegaré a ser» llegará a ser, para toda su creación, exactamente lo que ha prometido: un Padre que habita entre sus hijos, con su Hijo reinando hasta que todo enemigo, incluida la muerte misma, sea reducido a nada ([1 Corintios 15:25–26](#ref-I-Corinthians-15-25-15-26)). A ambos les pertenece mi más profundo respeto, y mi esperanza.
