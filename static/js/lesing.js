@@ -35,8 +35,13 @@
     var boks = d.querySelector('.sprak-sok');
     var felt = boks && boks.querySelector('input');
     if (!felt) return;
-    var rader = [].slice.call(d.querySelectorAll('li[data-sok]'));
+    var rader = [].slice.call(d.querySelectorAll('.sprak-alle li[data-sok]'));
     var ingen = d.querySelector('.sprak-ingen');
+    // the "most used" group and both headings are hidden while searching, so each language shows once
+    var fest = [].slice.call(d.querySelectorAll('.sprak-fest, .sprak-gruppe'));
+    function synlige() {   // links the reader can see now, top to bottom
+      return [].slice.call(d.querySelectorAll('.sprak-liste a')).filter(function (a) { return a.offsetParent !== null; });
+    }
     // lower case, accents removed: "cestina" finds "Čeština"
     function enkel(t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
     rader.forEach(function (li) { li._sok = enkel(li.getAttribute('data-sok')); });
@@ -50,27 +55,28 @@
         if (vis) treff++;
       });
       ingen.hidden = treff > 0;
+      fest.forEach(function (el) { el.hidden = !!q; });
       boks.classList.toggle('har-tekst', felt.value !== '');
     }
     felt.addEventListener('input', filtrer);
     felt.addEventListener('keydown', function (e) {
       if (e.key === 'Enter') {              // Enter opens the first language found
         e.preventDefault();
-        var a = d.querySelector('li[data-sok]:not([hidden]) a');
+        var a = synlige()[0];
         if (a) a.click();
       } else if (e.key === 'Escape') {
         d.open = false;
         d.querySelector('summary').focus();
       } else if (e.key === 'ArrowDown') {   // arrow keys move into the list
         e.preventDefault();
-        var f = d.querySelector('li[data-sok]:not([hidden]) a');
+        var f = synlige()[0];
         if (f) f.focus();
       }
     });
     d.addEventListener('keydown', function (e) {
       if (e.target === felt || (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' && e.key !== 'Escape')) return;
       if (e.key === 'Escape') { d.open = false; d.querySelector('summary').focus(); return; }
-      var lenker = [].slice.call(d.querySelectorAll('li[data-sok]:not([hidden]) a'));
+      var lenker = synlige();
       var i = lenker.indexOf(document.activeElement);
       if (i < 0) return;
       e.preventDefault();
@@ -82,8 +88,7 @@
         felt.value = ''; filtrer();
         // focus the search box only with a real keyboard/mouse, so phones don't pop up the keyboard at once
         if (window.matchMedia('(pointer: fine)').matches) felt.focus();
-        var naa = d.querySelector('li [aria-current]');
-        if (naa) naa.scrollIntoView({ block: 'nearest' });
+        d.querySelector('.sprak-liste').scrollTop = 0;   // start at the top, with the most used languages
       }
     });
     // a click outside closes the list

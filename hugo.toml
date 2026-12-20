@@ -28,6 +28,9 @@ enableRobotsTXT = true
   # Offentlig adresse og kort navn (brukes i torrent-pakker og verktøy).
   adresse = "https://worthy-words.github.io/"
   kortnavn = "worthy-words"
+  # Språk som står øverst i språkknappens liste, i denne rekkefølgen (språkkoder). Sidens eget språk kommer alltid først.
+  # Tronds språkrekkefølge (engelsk, spansk, russisk, kinesisk, brasiliansk portugisisk, hindi) pluss norsk.
+  mestBrukte = ["en", "no", "es", "ru", "zh", "pt-br", "hi"]
   # Lisens for tekstene (Tronds valg 20. desember 2026). Navn og adresse står her;
   # setningen rundt står i i18n/<språk>.toml (license, licenseText).
   lisens = "CC BY-SA 4.0"

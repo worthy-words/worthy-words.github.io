@@ -6,7 +6,7 @@
 <title>{{ if eq .Kind "404" }}{{ i18n "notFoundTitle" }} – {{ site.Title }}{{ else if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.beskrivelse }}{{ end }}">
 {{ partial "metadata.html" . }}{{ with site.Params.lisensURL }}<link rel="license" href="{{ . }}">
-{{ end }}{{ partial "tema.html" . }}<link rel="stylesheet" href="{{ "css/side.css" | relURL }}">
+{{ end }}{{ partial "tema.html" . }}<link rel="stylesheet" href="{{ "css/side.css" | relURL }}?v={{ substr (readFile "static/css/side.css" | md5) 0 8 }}">
 </head>
 <body>
 <a class="hopp" href="#hoved">{{ i18n "skipToContent" }}</a>
@@ -26,6 +26,6 @@
 </main>
 {{ partial "bunntekst.html" . }}
 </div>
-<script src="{{ "js/lesing.js" | relURL }}" defer></script>
+<script src="{{ "js/lesing.js" | relURL }}?v={{ substr (readFile "static/js/lesing.js" | md5) 0 8 }}" defer></script>
 </body>
 </html>

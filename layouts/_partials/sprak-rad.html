@@ -1,0 +1,6 @@
+{{- /* Én rad i språklisten. Inn: dict "site" (språkets nettsted) og "side" (siden vi står på). */ -}}
+{{- $s := .site -}}
+{{- $lang := $s.Language.Lang -}}
+{{- $mal := $s.Home -}}
+{{- range .side.AllTranslations }}{{ if eq .Lang $lang }}{{ $mal = . }}{{ end }}{{ end }}
+    <li data-sok="{{ $s.Language.LanguageName }} {{ $s.Language.Params.latin }} {{ $s.Language.Params.engelsk }} {{ $lang }}">{{ if eq $lang site.Language.Lang }}<span aria-current="true">{{ $s.Language.LanguageName }}</span>{{ else }}<a href="{{ $mal.RelPermalink }}" hreflang="{{ $s.Language.LanguageCode }}" lang="{{ $s.Language.LanguageCode }}">{{ $s.Language.LanguageName }}</a>{{ end }}</li>
