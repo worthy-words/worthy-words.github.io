@@ -752,3 +752,22 @@ enableRobotsTXT = true
       name = "আমাদের\u00a0সম্পর্কে"
       pageRef = "/amader-somporke"
       weight = 30
+  [languages.tr]
+    languageCode = "tr"
+    languageName = "Türkçe"
+    contentDir = "content/tr"
+    weight = 35
+    [languages.tr.params]
+      beskrivelse = "Kutsal Kitap metinleri, kendi dillerinde okunmuş."
+    [[languages.tr.menus.main]]
+      name = "Ana\u00a0sayfa"
+      pageRef = "/"
+      weight = 1
+    [[languages.tr.menus.main]]
+      name = "Makaleler"
+      pageRef = "/makaleler"
+      weight = 10
+    [[languages.tr.menus.main]]
+      name = "Hakkımızda"
+      pageRef = "/hakkimizda"
+      weight = 30
