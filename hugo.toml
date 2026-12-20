@@ -771,3 +771,22 @@ enableRobotsTXT = true
       name = "Hakkımızda"
       pageRef = "/hakkimizda"
       weight = 30
+  [languages.ja]
+    languageCode = "ja"
+    languageName = "日本語"
+    contentDir = "content/ja"
+    weight = 36
+    [languages.ja.params]
+      beskrivelse = "聖書の本文を、それぞれの原語で読む。"
+    [[languages.ja.menus.main]]
+      name = "ホーム"
+      pageRef = "/"
+      weight = 1
+    [[languages.ja.menus.main]]
+      name = "記事"
+      pageRef = "/kiji"
+      weight = 10
+    [[languages.ja.menus.main]]
+      name = "このサイトについて"
+      pageRef = "/watashitachi-ni-tsuite"
+      weight = 30

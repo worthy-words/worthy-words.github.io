@@ -204,6 +204,10 @@ Katika folda kuna pia maandishi ya kawaida (.txt) na faili la asili la Markdown 
 Nasıl okunur: dil klasörünü açın ve .html dosyasına çift tıklayın.
 Herhangi bir tarayıcıda açılır ve internet olmadan da çalışır.
 Klasörlerde düz metin (.txt) ve özgün Markdown dosyası (.md) da vardır.
+
+読み方：言語のフォルダーを開き、.html ファイルをダブルクリックしてください。
+どのブラウザでも開き、インターネットがなくても動きます。
+フォルダーにはプレーンテキスト（.txt）と元の Markdown ファイル（.md）もあります。
 """
 
 
