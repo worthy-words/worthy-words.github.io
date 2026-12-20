@@ -417,3 +417,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Sobre"
       pageRef = "/sobre"
       weight = 30
+  [languages.fi]
+    languageCode = "fi"
+    languageName = "Suomi"
+    contentDir = "content/fi"
+    languageDirection = "ltr"
+    weight = 19
+    [languages.fi.params]
+      beskrivelse = "Raamatun tekstit omilla kielillään luettuina."
+    [[languages.fi.menus.main]]
+      name = "Etusivu"
+      pageRef = "/"
+      weight = 1
+    [[languages.fi.menus.main]]
+      name = "Artikkelit"
+      pageRef = "/artikkelit"
+      weight = 10
+    [[languages.fi.menus.main]]
+      name = "Tietoa"
+      pageRef = "/tietoa"
+      weight = 30

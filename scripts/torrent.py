@@ -135,6 +135,10 @@ A mappákban a sima szöveg (.txt) és a Markdown eredeti (.md) is megtalálhat�
 COMO LER (Portugal): abra a pasta de uma língua e faça duplo clique no ficheiro .html.
 Abre em qualquer navegador e funciona sem internet.
 As pastas também têm texto simples (.txt) e o original em Markdown (.md).
+
+LUKUOHJE: avaa jonkin kielen kansio ja kaksoisnapsauta .html-tiedostoa.
+Se aukeaa millä tahansa selaimella ja toimii ilman internetyhteyttä.
+Kansioissa on myös pelkkä teksti (.txt) ja alkuperäinen Markdown-tiedosto (.md).
 """
 
 
