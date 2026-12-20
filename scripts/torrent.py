@@ -49,6 +49,7 @@ Version {ver}. Each language folder holds the same article three ways:
   .md    the Markdown master text
 
 Original site: {site}
+License: {lic}
 Other places the site can be found: {site}speil.txt
 
 
@@ -246,7 +247,8 @@ def make(key, a, built):
         shutil.copy(md, os.path.join(b, lang, slug + '.md'))
     titles = '\n'.join(f'  {lang}/  {t}' + (f'  (version {lv})' if lv != a['ver'] else '') for lang, (_, u, t, lv) in a['langs'].items())
     open(os.path.join(b, 'README.txt'), 'w', encoding='utf-8').write(
-        README.format(name=NAME, line='=' * len(NAME), titles=titles, ver=a['ver'], site=SITE))
+        README.format(name=NAME, line='=' * len(NAME), titles=titles, ver=a['ver'], site=SITE,
+                      lic=(CFG['params'].get('lisens', '') + ' ' + CFG['params'].get('lisensURL', '')).strip() or '-'))
     when = datetime.datetime.combine(datetime.date.fromisoformat(a['date']), datetime.time(12, 0), datetime.timezone.utc)
     t = torf.Torrent(path=b, name=name, trackers=[[x] for x in TRACKERS], webseeds=[SITE + 'torrent/'],
                      created_by=NAME, creation_date=when, comment=SITE, private=False)
