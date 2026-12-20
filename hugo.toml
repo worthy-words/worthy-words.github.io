@@ -337,3 +337,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "O nás"
       pageRef = "/o-nas"
       weight = 30
+  [languages.sv]
+    languageCode = "sv"
+    languageName = "Svenska"
+    contentDir = "content/sv"
+    languageDirection = "ltr"
+    weight = 15
+    [languages.sv.params]
+      beskrivelse = "Bibliska texter, lästa på sina egna språk."
+    [[languages.sv.menus.main]]
+      name = "Hem"
+      pageRef = "/"
+      weight = 1
+    [[languages.sv.menus.main]]
+      name = "Artiklar"
+      pageRef = "/artiklar"
+      weight = 10
+    [[languages.sv.menus.main]]
+      name = "Om oss"
+      pageRef = "/om-oss"
+      weight = 30
