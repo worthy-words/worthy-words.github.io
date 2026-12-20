@@ -1,0 +1,2 @@
+{{- /* Gjør en adresse som begynner med / om til en hel adresse på hovednettstedet (params.adresse i hugo.toml). */ -}}
+{{- return printf "%s/%s" (strings.TrimSuffix "/" site.Params.adresse) (strings.TrimPrefix "/" .) -}}

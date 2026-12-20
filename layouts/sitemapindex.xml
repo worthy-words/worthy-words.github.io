@@ -1,0 +1,6 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{{- range . }}
+  <sitemap><loc>{{ partial "hel-adresse.html" (printf "/%s/sitemap.xml" .Language.Lang) }}</loc></sitemap>
+{{- end }}
+</sitemapindex>
