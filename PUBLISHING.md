@@ -17,6 +17,34 @@ This guide is for anyone who publishes on the site: a person using GitHub in a b
 | Russian | `content/ru/` | `/ru/` | `content/ru/stati/` | `content/ru/o-sajte/index.md` |
 | Chinese (simplified) | `content/zh/` | `/zh/` | `content/zh/wenzhang/` | `content/zh/guanyu/index.md` |
 | Brazilian Portuguese | `content/pt-br/` | `/pt-br/` | `content/pt-br/artigos/` | `content/pt-br/sobre/index.md` |
+| Hindi | `content/hi/` | `/hi/` | `content/hi/lekh/` | `content/hi/parichay/index.md` |
+| German | `content/de/` | `/de/` | `content/de/artikel/` | `content/de/ueber/index.md` |
+| French | `content/fr/` | `/fr/` | `content/fr/articles/` | `content/fr/a-propos/index.md` |
+| Italian | `content/it/` | `/it/` | `content/it/articoli/` | `content/it/chi-siamo/index.md` |
+| Polish | `content/pl/` | `/pl/` | `content/pl/artykuly/` | `content/pl/o-nas/index.md` |
+| Romanian | `content/ro/` | `/ro/` | `content/ro/articole/` | `content/ro/despre/index.md` |
+| Dutch | `content/nl/` | `/nl/` | `content/nl/artikelen/` | `content/nl/over-ons/index.md` |
+| Czech | `content/cs/` | `/cs/` | `content/cs/clanky/` | `content/cs/o-nas/index.md` |
+| Swedish | `content/sv/` | `/sv/` | `content/sv/artiklar/` | `content/sv/om-oss/index.md` |
+| Hungarian | `content/hu/` | `/hu/` | `content/hu/cikkek/` | `content/hu/rolunk/index.md` |
+| Greek | `content/el/` | `/el/` | `content/el/arthra/` | `content/el/schetika/index.md` |
+| Portuguese (Portugal) | `content/pt-pt/` | `/pt-pt/` | `content/pt-pt/artigos/` | `content/pt-pt/sobre/index.md` |
+| Finnish | `content/fi/` | `/fi/` | `content/fi/artikkelit/` | `content/fi/tietoa/index.md` |
+| Danish | `content/da/` | `/da/` | `content/da/artikler/` | `content/da/om-os/index.md` |
+| Slovak | `content/sk/` | `/sk/` | `content/sk/clanky/` | `content/sk/o-nas/index.md` |
+| Bulgarian | `content/bg/` | `/bg/` | `content/bg/statii/` | `content/bg/za-nas/index.md` |
+| Croatian | `content/hr/` | `/hr/` | `content/hr/clanci/` | `content/hr/o-nama/index.md` |
+| Lithuanian | `content/lt/` | `/lt/` | `content/lt/straipsniai/` | `content/lt/apie-mus/index.md` |
+| Slovenian | `content/sl/` | `/sl/` | `content/sl/clanki/` | `content/sl/o-nas/index.md` |
+| Latvian | `content/lv/` | `/lv/` | `content/lv/raksti/` | `content/lv/par-mums/index.md` |
+| Estonian | `content/et/` | `/et/` | `content/et/artiklid/` | `content/et/meist/index.md` |
+| Irish | `content/ga/` | `/ga/` | `content/ga/ailt/` | `content/ga/fuinn/index.md` |
+| Maltese | `content/mt/` | `/mt/` | `content/mt/artikli/` | `content/mt/dwarna/index.md` |
+| Tagalog | `content/fil/` | `/fil/` (key `fil`: Hugo maps the code `tl` to `fil` and then finds no `i18n/tl.toml`) | `content/fil/mga-artikulo/` | `content/fil/tungkol-sa-amin/index.md` |
+| Amharic | `content/am/` | `/am/` | `content/am/tsihufoch/` | `content/am/sile-egna/index.md` |
+| Swahili | `content/sw/` | `/sw/` | `content/sw/makala/` | `content/sw/kuhusu-sisi/index.md` |
+| Urdu | `content/ur/` | `/ur/` (right to left: `languageDirection = "rtl"`) | `content/ur/mazamin/` | `content/ur/hamare-bare-mein/index.md` |
+| Bengali | `content/bn/` | `/bn/` | `content/bn/probondho/` | `content/bn/amader-somporke/index.md` |
 
 - The root address `/` sends readers to the default language.
 - Every page has one language button in the top right (a globe and the current language). It opens a list of the languages. Each one goes to the same page in that language when a translation exists, and to that language's front page when it does not. The button is plain HTML (`<details>`), so it works without JavaScript, and it lists new languages automatically.

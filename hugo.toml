@@ -186,3 +186,569 @@ enableRobotsTXT = true
       name = "Sobre"
       pageRef = "/sobre"
       weight = 30
+
+  [languages.hi]
+    languageCode = "hi"
+    languageName = "हिन्दी"
+    contentDir = "content/hi"
+    languageDirection = "ltr"
+    weight = 7
+    [languages.hi.params]
+      beskrivelse = "बाइबल के ग्रन्थ, उनकी अपनी भाषाओं में पढ़े गए।"
+    [[languages.hi.menus.main]]
+      name = "मुखपृष्ठ"
+      pageRef = "/"
+      weight = 1
+    [[languages.hi.menus.main]]
+      name = "लेख"
+      pageRef = "/lekh"
+      weight = 10
+    [[languages.hi.menus.main]]
+      name = "परिचय"
+      pageRef = "/parichay"
+      weight = 30
+  [languages.de]
+    languageCode = "de"
+    languageName = "Deutsch"
+    contentDir = "content/de"
+    languageDirection = "ltr"
+    weight = 8
+    [languages.de.params]
+      beskrivelse = "Die biblischen Texte, gelesen in ihren eigenen Sprachen."
+    [[languages.de.menus.main]]
+      name = "Start"
+      pageRef = "/"
+      weight = 1
+    [[languages.de.menus.main]]
+      name = "Artikel"
+      pageRef = "/artikel"
+      weight = 10
+    [[languages.de.menus.main]]
+      name = "Über"
+      pageRef = "/ueber"
+      weight = 30
+  [languages.fr]
+    languageCode = "fr"
+    languageName = "Français"
+    contentDir = "content/fr"
+    languageDirection = "ltr"
+    weight = 9
+    [languages.fr.params]
+      beskrivelse = "Les textes bibliques, lus dans leurs propres langues."
+    [[languages.fr.menus.main]]
+      name = "Accueil"
+      pageRef = "/"
+      weight = 1
+    [[languages.fr.menus.main]]
+      name = "Articles"
+      pageRef = "/articles"
+      weight = 10
+    [[languages.fr.menus.main]]
+      name = "À propos"
+      pageRef = "/a-propos"
+      weight = 30
+  [languages.it]
+    languageCode = "it"
+    languageName = "Italiano"
+    contentDir = "content/it"
+    languageDirection = "ltr"
+    weight = 10
+    [languages.it.params]
+      beskrivelse = "I testi biblici, letti nelle loro lingue."
+    [[languages.it.menus.main]]
+      name = "Home"
+      pageRef = "/"
+      weight = 1
+    [[languages.it.menus.main]]
+      name = "Articoli"
+      pageRef = "/articoli"
+      weight = 10
+    [[languages.it.menus.main]]
+      name = "Chi siamo"
+      pageRef = "/chi-siamo"
+      weight = 30
+  [languages.pl]
+    languageCode = "pl"
+    languageName = "Polski"
+    contentDir = "content/pl"
+    languageDirection = "ltr"
+    weight = 11
+    [languages.pl.params]
+      beskrivelse = "Teksty biblijne czytane w ich własnych językach."
+    [[languages.pl.menus.main]]
+      name = "Strona główna"
+      pageRef = "/"
+      weight = 1
+    [[languages.pl.menus.main]]
+      name = "Artykuły"
+      pageRef = "/artykuly"
+      weight = 10
+    [[languages.pl.menus.main]]
+      name = "O nas"
+      pageRef = "/o-nas"
+      weight = 30
+  [languages.ro]
+    languageCode = "ro"
+    languageName = "Română"
+    contentDir = "content/ro"
+    languageDirection = "ltr"
+    weight = 12
+    [languages.ro.params]
+      beskrivelse = "Textele biblice, citite în propriile lor limbi."
+    [[languages.ro.menus.main]]
+      name = "Acasă"
+      pageRef = "/"
+      weight = 1
+    [[languages.ro.menus.main]]
+      name = "Articole"
+      pageRef = "/articole"
+      weight = 10
+    [[languages.ro.menus.main]]
+      name = "Despre noi"
+      pageRef = "/despre"
+      weight = 30
+  [languages.nl]
+    languageCode = "nl"
+    languageName = "Nederlands"
+    contentDir = "content/nl"
+    languageDirection = "ltr"
+    weight = 13
+    [languages.nl.params]
+      beskrivelse = "De bijbelse teksten, gelezen in hun eigen talen."
+    [[languages.nl.menus.main]]
+      name = "Home"
+      pageRef = "/"
+      weight = 1
+    [[languages.nl.menus.main]]
+      name = "Artikelen"
+      pageRef = "/artikelen"
+      weight = 10
+    [[languages.nl.menus.main]]
+      name = "Over ons"
+      pageRef = "/over-ons"
+      weight = 30
+  [languages.cs]
+    languageCode = "cs"
+    languageName = "Čeština"
+    contentDir = "content/cs"
+    languageDirection = "ltr"
+    weight = 14
+    [languages.cs.params]
+      beskrivelse = "Biblické texty, čtené v jejich vlastních jazycích."
+    [[languages.cs.menus.main]]
+      name = "Domů"
+      pageRef = "/"
+      weight = 1
+    [[languages.cs.menus.main]]
+      name = "Články"
+      pageRef = "/clanky"
+      weight = 10
+    [[languages.cs.menus.main]]
+      name = "O nás"
+      pageRef = "/o-nas"
+      weight = 30
+  [languages.sv]
+    languageCode = "sv"
+    languageName = "Svenska"
+    contentDir = "content/sv"
+    languageDirection = "ltr"
+    weight = 15
+    [languages.sv.params]
+      beskrivelse = "Bibliska texter, lästa på sina egna språk."
+    [[languages.sv.menus.main]]
+      name = "Hem"
+      pageRef = "/"
+      weight = 1
+    [[languages.sv.menus.main]]
+      name = "Artiklar"
+      pageRef = "/artiklar"
+      weight = 10
+    [[languages.sv.menus.main]]
+      name = "Om oss"
+      pageRef = "/om-oss"
+      weight = 30
+  [languages.hu]
+    languageCode = "hu"
+    languageName = "Magyar"
+    contentDir = "content/hu"
+    languageDirection = "ltr"
+    weight = 16
+    [languages.hu.params]
+      beskrivelse = "Bibliai szövegek a saját nyelvükön olvasva."
+    [[languages.hu.menus.main]]
+      name = "Főoldal"
+      pageRef = "/"
+      weight = 1
+    [[languages.hu.menus.main]]
+      name = "Cikkek"
+      pageRef = "/cikkek"
+      weight = 10
+    [[languages.hu.menus.main]]
+      name = "Rólunk"
+      pageRef = "/rolunk"
+      weight = 30
+  [languages.el]
+    languageCode = "el"
+    languageName = "Ελληνικά"
+    contentDir = "content/el"
+    languageDirection = "ltr"
+    weight = 17
+    [languages.el.params]
+      beskrivelse = "Βιβλικά κείμενα διαβασμένα στη δική τους γλώσσα."
+    [[languages.el.menus.main]]
+      name = "Αρχική"
+      pageRef = "/"
+      weight = 1
+    [[languages.el.menus.main]]
+      name = "Άρθρα"
+      pageRef = "/arthra"
+      weight = 10
+    [[languages.el.menus.main]]
+      name = "Σχετικά"
+      pageRef = "/schetika"
+      weight = 30
+  [languages.pt-pt]
+    languageCode = "pt-PT"
+    languageName = "Português (Portugal)"
+    contentDir = "content/pt-pt"
+    languageDirection = "ltr"
+    weight = 18
+    [languages.pt-pt.params]
+      beskrivelse = "Textos bíblicos, lidos nas suas próprias línguas."
+    [[languages.pt-pt.menus.main]]
+      name = "Início"
+      pageRef = "/"
+      weight = 1
+    [[languages.pt-pt.menus.main]]
+      name = "Artigos"
+      pageRef = "/artigos"
+      weight = 10
+    [[languages.pt-pt.menus.main]]
+      name = "Sobre"
+      pageRef = "/sobre"
+      weight = 30
+  [languages.fi]
+    languageCode = "fi"
+    languageName = "Suomi"
+    contentDir = "content/fi"
+    languageDirection = "ltr"
+    weight = 19
+    [languages.fi.params]
+      beskrivelse = "Raamatun tekstit omilla kielillään luettuina."
+    [[languages.fi.menus.main]]
+      name = "Etusivu"
+      pageRef = "/"
+      weight = 1
+    [[languages.fi.menus.main]]
+      name = "Artikkelit"
+      pageRef = "/artikkelit"
+      weight = 10
+    [[languages.fi.menus.main]]
+      name = "Tietoa"
+      pageRef = "/tietoa"
+      weight = 30
+  [languages.da]
+    languageCode = "da"
+    languageName = "Dansk"
+    contentDir = "content/da"
+    languageDirection = "ltr"
+    weight = 20
+    [languages.da.params]
+      beskrivelse = "De bibelske tekster læst på deres egne sprog."
+    [[languages.da.menus.main]]
+      name = "Forside"
+      pageRef = "/"
+      weight = 1
+    [[languages.da.menus.main]]
+      name = "Artikler"
+      pageRef = "/artikler"
+      weight = 10
+    [[languages.da.menus.main]]
+      name = "Om\u00a0os"
+      pageRef = "/om-os"
+      weight = 30
+  [languages.sk]
+    languageCode = "sk"
+    languageName = "Slovenčina"
+    contentDir = "content/sk"
+    languageDirection = "ltr"
+    weight = 21
+    [languages.sk.params]
+      beskrivelse = "Biblické texty čítané v ich vlastných jazykoch."
+    [[languages.sk.menus.main]]
+      name = "Domov"
+      pageRef = "/"
+      weight = 1
+    [[languages.sk.menus.main]]
+      name = "Články"
+      pageRef = "/clanky"
+      weight = 10
+    [[languages.sk.menus.main]]
+      name = "O\u00a0nás"
+      pageRef = "/o-nas"
+      weight = 30
+  [languages.bg]
+    languageCode = "bg"
+    languageName = "Български"
+    contentDir = "content/bg"
+    languageDirection = "ltr"
+    weight = 22
+    [languages.bg.params]
+      beskrivelse = "Библейските текстове, четени на собствените си езици."
+    [[languages.bg.menus.main]]
+      name = "Начало"
+      pageRef = "/"
+      weight = 1
+    [[languages.bg.menus.main]]
+      name = "Статии"
+      pageRef = "/statii"
+      weight = 10
+    [[languages.bg.menus.main]]
+      name = "За\u00a0нас"
+      pageRef = "/za-nas"
+      weight = 30
+  [languages.hr]
+    languageCode = "hr"
+    languageName = "Hrvatski"
+    contentDir = "content/hr"
+    languageDirection = "ltr"
+    weight = 23
+    [languages.hr.params]
+      beskrivelse = "Biblijski tekstovi čitani na svojim vlastitim jezicima."
+    [[languages.hr.menus.main]]
+      name = "Početna"
+      pageRef = "/"
+      weight = 1
+    [[languages.hr.menus.main]]
+      name = "Članci"
+      pageRef = "/clanci"
+      weight = 10
+    [[languages.hr.menus.main]]
+      name = "O\u00a0nama"
+      pageRef = "/o-nama"
+      weight = 30
+  [languages.lt]
+    languageCode = "lt"
+    languageName = "Lietuvių"
+    contentDir = "content/lt"
+    languageDirection = "ltr"
+    weight = 24
+    [languages.lt.params]
+      beskrivelse = "Biblijos tekstai, skaitomi jų pačių kalbomis."
+    [[languages.lt.menus.main]]
+      name = "Pradžia"
+      pageRef = "/"
+      weight = 1
+    [[languages.lt.menus.main]]
+      name = "Straipsniai"
+      pageRef = "/straipsniai"
+      weight = 10
+    [[languages.lt.menus.main]]
+      name = "Apie\u00a0mus"
+      pageRef = "/apie-mus"
+      weight = 30
+
+  [languages.sl]
+    languageCode = "sl"
+    languageName = "Slovenščina"
+    contentDir = "content/sl"
+    languageDirection = "ltr"
+    weight = 25
+    [languages.sl.params]
+      beskrivelse = "Svetopisemska besedila, brana v svojih lastnih jezikih."
+    [[languages.sl.menus.main]]
+      name = "Domov"
+      pageRef = "/"
+      weight = 1
+    [[languages.sl.menus.main]]
+      name = "Članki"
+      pageRef = "/clanki"
+      weight = 10
+    [[languages.sl.menus.main]]
+      name = "O\u00a0nas"
+      pageRef = "/o-nas"
+      weight = 30
+
+  [languages.lv]
+    languageCode = "lv"
+    languageName = "Latviešu"
+    contentDir = "content/lv"
+    languageDirection = "ltr"
+    weight = 26
+    [languages.lv.params]
+      beskrivelse = "Bībeles teksti, lasīti to pašu valodās."
+    [[languages.lv.menus.main]]
+      name = "Sākums"
+      pageRef = "/"
+      weight = 1
+    [[languages.lv.menus.main]]
+      name = "Raksti"
+      pageRef = "/raksti"
+      weight = 10
+    [[languages.lv.menus.main]]
+      name = "Par\u00a0mums"
+      pageRef = "/par-mums"
+      weight = 30
+
+  [languages.et]
+    languageCode = "et"
+    languageName = "Eesti"
+    contentDir = "content/et"
+    languageDirection = "ltr"
+    weight = 27
+    [languages.et.params]
+      beskrivelse = "Piibli tekstid, loetuna nende endi keeltes."
+    [[languages.et.menus.main]]
+      name = "Avaleht"
+      pageRef = "/"
+      weight = 1
+    [[languages.et.menus.main]]
+      name = "Artiklid"
+      pageRef = "/artiklid"
+      weight = 10
+    [[languages.et.menus.main]]
+      name = "Meist"
+      pageRef = "/meist"
+      weight = 30
+
+  [languages.ga]
+    languageCode = "ga"
+    languageName = "Gaeilge"
+    contentDir = "content/ga"
+    languageDirection = "ltr"
+    weight = 28
+    [languages.ga.params]
+      beskrivelse = "Téacsanna an Bhíobla, arna léamh ina dteangacha féin."
+    [[languages.ga.menus.main]]
+      name = "Baile"
+      pageRef = "/"
+      weight = 1
+    [[languages.ga.menus.main]]
+      name = "Ailt"
+      pageRef = "/ailt"
+      weight = 10
+    [[languages.ga.menus.main]]
+      name = "Fúinn"
+      pageRef = "/fuinn"
+      weight = 30
+  [languages.mt]
+    languageCode = "mt"
+    languageName = "Malti"
+    contentDir = "content/mt"
+    languageDirection = "ltr"
+    weight = 29
+    [languages.mt.params]
+      beskrivelse = "It-testi tal-Bibbja, moqrija fil-lingwi tagħhom stess."
+    [[languages.mt.menus.main]]
+      name = "Dar"
+      pageRef = "/"
+      weight = 1
+    [[languages.mt.menus.main]]
+      name = "Artikli"
+      pageRef = "/artikli"
+      weight = 10
+    [[languages.mt.menus.main]]
+      name = "Dwarna"
+      pageRef = "/dwarna"
+      weight = 30
+  [languages.fil]
+    languageCode = "tl"
+    languageName = "Tagalog"
+    contentDir = "content/fil"
+    languageDirection = "ltr"
+    weight = 30
+    [languages.fil.params]
+      beskrivelse = "Ang mga teksto ng Biblia, na binasa sa sarili nilang mga wika."
+    [[languages.fil.menus.main]]
+      name = "Simula"
+      pageRef = "/"
+      weight = 1
+    [[languages.fil.menus.main]]
+      name = "Mga\u00a0Artikulo"
+      pageRef = "/mga-artikulo"
+      weight = 10
+    [[languages.fil.menus.main]]
+      name = "Tungkol\u00a0sa\u00a0amin"
+      pageRef = "/tungkol-sa-amin"
+      weight = 30
+
+  [languages.am]
+    languageCode = "am"
+    languageName = "አማርኛ"
+    contentDir = "content/am"
+    languageDirection = "ltr"
+    weight = 31
+    [languages.am.params]
+      beskrivelse = "የመጽሐፍ ቅዱስ ጽሑፎች በራሳቸው ቋንቋዎች ሲነበቡ።"
+    [[languages.am.menus.main]]
+      name = "መነሻ"
+      pageRef = "/"
+      weight = 1
+    [[languages.am.menus.main]]
+      name = "ጽሑፎች"
+      pageRef = "/tsihufoch"
+      weight = 10
+    [[languages.am.menus.main]]
+      name = "ስለ\u00a0እኛ"
+      pageRef = "/sile-egna"
+      weight = 30
+
+  [languages.sw]
+    languageCode = "sw"
+    languageName = "Kiswahili"
+    contentDir = "content/sw"
+    languageDirection = "ltr"
+    weight = 32
+    [languages.sw.params]
+      beskrivelse = "Maandiko ya Biblia, yakisomwa katika lugha zao wenyewe."
+    [[languages.sw.menus.main]]
+      name = "Nyumbani"
+      pageRef = "/"
+      weight = 1
+    [[languages.sw.menus.main]]
+      name = "Makala"
+      pageRef = "/makala"
+      weight = 10
+    [[languages.sw.menus.main]]
+      name = "Kuhusu\u00a0sisi"
+      pageRef = "/kuhusu-sisi"
+      weight = 30
+  [languages.ur]
+    languageCode = "ur"
+    languageName = "اردو"
+    contentDir = "content/ur"
+    languageDirection = "rtl"
+    weight = 33
+    [languages.ur.params]
+      beskrivelse = "بائبل کے متون، اپنی ہی زبانوں میں پڑھے جائیں۔"
+    [[languages.ur.menus.main]]
+      name = "سرورق"
+      pageRef = "/"
+      weight = 1
+    [[languages.ur.menus.main]]
+      name = "مضامین"
+      pageRef = "/mazamin"
+      weight = 10
+    [[languages.ur.menus.main]]
+      name = "ہمارے\u00a0بارے\u00a0میں"
+      pageRef = "/hamare-bare-mein"
+      weight = 30
+  [languages.bn]
+    languageCode = "bn"
+    languageName = "বাংলা"
+    contentDir = "content/bn"
+    weight = 34
+    [languages.bn.params]
+      beskrivelse = "বাইবেলের পাঠ, তাদের নিজেদের ভাষায় পড়া।"
+    [[languages.bn.menus.main]]
+      name = "প্রচ্ছদ"
+      pageRef = "/"
+      weight = 1
+    [[languages.bn.menus.main]]
+      name = "প্রবন্ধ"
+      pageRef = "/probondho"
+      weight = 10
+    [[languages.bn.menus.main]]
+      name = "আমাদের\u00a0সম্পর্কে"
+      pageRef = "/amader-somporke"
+      weight = 30
