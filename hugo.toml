@@ -237,3 +237,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "À propos"
       pageRef = "/a-propos"
       weight = 30
+  [languages.it]
+    languageCode = "it"
+    languageName = "Italiano"
+    contentDir = "content/it"
+    languageDirection = "ltr"
+    weight = 10
+    [languages.it.params]
+      beskrivelse = "I testi biblici, letti nelle loro lingue."
+    [[languages.it.menus.main]]
+      name = "Home"
+      pageRef = "/"
+      weight = 1
+    [[languages.it.menus.main]]
+      name = "Articoli"
+      pageRef = "/articoli"
+      weight = 10
+    [[languages.it.menus.main]]
+      name = "Chi siamo"
+      pageRef = "/chi-siamo"
+      weight = 30

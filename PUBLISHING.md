@@ -20,6 +20,7 @@ This guide is for anyone who publishes on the site: a person using GitHub in a b
 | Hindi | `content/hi/` | `/hi/` | `content/hi/lekh/` | `content/hi/parichay/index.md` |
 | German | `content/de/` | `/de/` | `content/de/artikel/` | `content/de/ueber/index.md` |
 | French | `content/fr/` | `/fr/` | `content/fr/articles/` | `content/fr/a-propos/index.md` |
+| Italian | `content/it/` | `/it/` | `content/it/articoli/` | `content/it/chi-siamo/index.md` |
 
 - The root address `/` sends readers to the default language.
 - Every page has one language button in the top right (a globe and the current language). It opens a list of the languages. Each one goes to the same page in that language when a translation exists, and to that language's front page when it does not. The button is plain HTML (`<details>`), so it works without JavaScript, and it lists new languages automatically.
