@@ -437,3 +437,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Tietoa"
       pageRef = "/tietoa"
       weight = 30
+  [languages.da]
+    languageCode = "da"
+    languageName = "Dansk"
+    contentDir = "content/da"
+    languageDirection = "ltr"
+    weight = 20
+    [languages.da.params]
+      beskrivelse = "De bibelske tekster læst på deres egne sprog."
+    [[languages.da.menus.main]]
+      name = "Forside"
+      pageRef = "/"
+      weight = 1
+    [[languages.da.menus.main]]
+      name = "Artikler"
+      pageRef = "/artikler"
+      weight = 10
+    [[languages.da.menus.main]]
+      name = "Om\u00a0os"
+      pageRef = "/om-os"
+      weight = 30

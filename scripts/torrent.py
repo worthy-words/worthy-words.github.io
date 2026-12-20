@@ -139,6 +139,10 @@ As pastas também têm texto simples (.txt) e o original em Markdown (.md).
 LUKUOHJE: avaa jonkin kielen kansio ja kaksoisnapsauta .html-tiedostoa.
 Se aukeaa millä tahansa selaimella ja toimii ilman internetyhteyttä.
 Kansioissa on myös pelkkä teksti (.txt) ja alkuperäinen Markdown-tiedosto (.md).
+
+LÆSEVEJLEDNING: åbn mappen for et sprog, og dobbeltklik på .html-filen.
+Den åbner i en hvilken som helst browser og virker uden internetforbindelse.
+Mapperne indeholder også ren tekst (.txt) og den originale Markdown-fil (.md).
 """
 
 
