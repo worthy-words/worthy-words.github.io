@@ -277,3 +277,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "O nas"
       pageRef = "/o-nas"
       weight = 30
+  [languages.ro]
+    languageCode = "ro"
+    languageName = "Română"
+    contentDir = "content/ro"
+    languageDirection = "ltr"
+    weight = 12
+    [languages.ro.params]
+      beskrivelse = "Textele biblice, citite în propriile lor limbi."
+    [[languages.ro.menus.main]]
+      name = "Acasă"
+      pageRef = "/"
+      weight = 1
+    [[languages.ro.menus.main]]
+      name = "Articole"
+      pageRef = "/articole"
+      weight = 10
+    [[languages.ro.menus.main]]
+      name = "Despre noi"
+      pageRef = "/despre"
+      weight = 30

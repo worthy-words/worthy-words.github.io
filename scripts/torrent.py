@@ -100,6 +100,11 @@ Le cartelle contengono anche il testo semplice (.txt) e l’originale in Markdow
 JAK CZYTAĆ: otwórz folder wybranego języka i kliknij dwukrotnie plik .html.
 Otwiera się w dowolnej przeglądarce i działa bez internetu.
 Foldery zawierają też zwykły tekst (.txt) i oryginał w Markdown (.md).
+
+
+CUM SE CITEȘTE: deschide dosarul unei limbi și dă dublu clic pe fișierul .html.
+Se deschide în orice browser și funcționează fără internet.
+Dosarele conțin și textul simplu (.txt) și originalul în Markdown (.md).
 """
 
 
