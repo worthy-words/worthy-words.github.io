@@ -80,6 +80,13 @@ Every article version is also shared over BitTorrent, automatically, once the ow
 - "About this article" shows the torrent file and magnet link. A magnet link needs either a peer or a client that reads the `xs`/`ws` parameters; the torrent file always works.
 - `python3 scripts/torrent.py --check` lists versions that still lack a bundle.
 
+## Licence and being found (owner's decisions, 20 December 2026)
+
+- **Licence:** the texts are published under CC BY-SA 4.0. Name and address of the licence stand only in `hugo.toml` (`params.lisens`, `params.lisensURL`); the sentence around it is in `i18n/<lang>.toml` (`license`, `licenseText`, `licenseQuotes`). It shows in the footer, in "About this article", in each `index.txt`, in the RSS feed and in each new torrent's `README.txt`. Never write it into an article.
+- **Sitemap, robots.txt and RSS** are made by our own templates (`layouts/sitemap.xml`, `sitemapindex.xml`, `robots.txt`, `rss.xml`). They build full addresses from `params.adresse` with the partial `hel-adresse.html`, so the site still works from any mirror (`baseURL` stays `/`). Each language has its feed at `/<lang>/index.xml`.
+- **Page metadata** (`layouts/_partials/metadata.html`): canonical address on the main site (mirrors point back to it), hreflang with full addresses plus `x-default`, Open Graph for link previews, and schema.org `Article` data (a JSON data block, not a script that runs). Never put a person's name there.
+- **After each publish** the job `varsle` runs `scripts/varsle.py`: it reads the live sitemap, sends all addresses to IndexNow (key in `params.indexnow`, key file `static/<key>.txt`) and asks the Internet Archive's Wayback Machine to save each page. No account; it can never fail the publish.
+
 ## The rule that matters most: anonymity
 
 The site is published under the pseudonym **Worthy Words**. Nothing public may point to the owner.
