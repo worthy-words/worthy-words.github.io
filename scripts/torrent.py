@@ -61,6 +61,11 @@ Mappene har også ren tekst (.txt) og Markdown-originalen (.md).
 CÓMO LEER: abra una carpeta de idioma y haga doble clic en el archivo .html.
 Se abre en cualquier navegador y funciona sin internet.
 Las carpetas tienen también texto plano (.txt) y el original en Markdown (.md).
+
+
+КАК ЧИТАТЬ: откройте папку нужного языка и дважды щёлкните по файлу .html.
+Он открывается в любом браузере и работает без интернета.
+В папках есть также простой текст (.txt) и оригинал в Markdown (.md).
 """
 
 
