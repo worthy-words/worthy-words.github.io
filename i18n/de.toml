@@ -57,6 +57,10 @@ themeContrast = "Hoher Kontrast"
 moreArticles = "Weitere Artikel"
 
 newerVersion = 'Diese Übersetzung folgt Version {{ .Old }}. Die neuere Version {{ .New }} gibt es auf <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Lizenz"
+licenseText = "Die Texte dieser Website dürfen geteilt, übersetzt und bearbeitet werden, auch kommerziell, wenn die Quelle genannt wird und Änderungen unter derselben Lizenz weitergegeben werden:"
+licenseQuotes = "Die Bibelzitate stammen aus gemeinfreien Übersetzungen und aus den Texten in den Ursprachen."
+
 [readingTime]
 one = "1 Min. Lesezeit"
 other = "{{ .Count }} Min. Lesezeit"

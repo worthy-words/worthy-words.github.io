@@ -57,6 +57,10 @@ themeContrast = "Didelis kontrastas"
 moreArticles = "Daugiau straipsnių"
 
 newerVersion = 'Šis vertimas paremtas versija {{ .Old }}. Naujausia versija, {{ .New }}, pasiekiama kalba <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Licencija"
+licenseText = "Šios svetainės tekstais galima dalytis, juos versti ir perdirbti, taip pat komerciniais tikslais, jei nurodomas šaltinis ir pakeitimais dalijamasi pagal tą pačią licenciją:"
+licenseQuotes = "Biblijos citatos paimtos iš viešojo naudojimo vertimų ir originalo kalbų tekstų."
+
 [readingTime]
 one = "{{ .Count }} minutė skaitymo"
 few = "{{ .Count }} minutės skaitymo"

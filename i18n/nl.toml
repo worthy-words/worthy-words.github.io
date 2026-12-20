@@ -57,6 +57,10 @@ themeContrast = "Hoog contrast"
 moreArticles = "Meer artikelen"
 
 newerVersion = 'Deze vertaling volgt versie {{ .Old }}. De nieuwste versie, {{ .New }}, staat in het <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Licentie"
+licenseText = "De teksten op deze site mogen worden gedeeld, vertaald en bewerkt, ook commercieel, als u de bron vermeldt en wijzigingen onder dezelfde licentie deelt:"
+licenseQuotes = "De bijbelcitaten komen uit vertalingen in het publieke domein en uit de teksten in de grondtalen."
+
 [readingTime]
 one = "1 minuut lezen"
 other = "{{ .Count }} minuten lezen"

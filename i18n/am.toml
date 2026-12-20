@@ -57,6 +57,10 @@ themeContrast = "ከፍተኛ ንፅፅር"
 moreArticles = "ሌሎች ጽሑፎች"
 
 newerVersion = 'ይህ ትርጉም በዕትም {{ .Old }} ላይ የተመሠረተ ነው። አዲስ ዕትም፣ {{ .New }}፣ በ<a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a> ይገኛል።'
+license = "ፈቃድ"
+licenseText = "በዚህ ድረ ገጽ ያሉትን ጽሑፎች ምንጩን እስከጠቀሳችሁና ለውጦችን በዚሁ ፈቃድ እስካጋራችሁ ድረስ ማጋራት፣ መተርጎምና ማሻሻል ትችላላችሁ፤ ለንግድ ዓላማም ጭምር፦"
+licenseQuotes = "የመጽሐፍ ቅዱስ ጥቅሶቹ ከሕዝብ ይዞታ ከሆኑ ትርጉሞችና ከመጀመሪያዎቹ ቋንቋዎች ጽሑፎች የተወሰዱ ናቸው።"
+
 [readingTime]
 one = "{{ .Count }} ደቂቃ ንባብ"
 other = "{{ .Count }} ደቂቃ ንባብ"

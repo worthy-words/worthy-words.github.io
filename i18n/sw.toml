@@ -57,6 +57,10 @@ themeContrast = "Utofautishaji wa juu"
 moreArticles = "Makala nyingine"
 
 newerVersion = 'Tafsiri hii inategemea toleo {{ .Old }}. Kuna toleo jipya zaidi, {{ .New }}, kwa <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Leseni"
+licenseText = "Maandishi ya tovuti hii yanaweza kushirikiwa, kutafsiriwa na kurekebishwa, hata kibiashara, ukitaja chanzo na kushiriki mabadiliko chini ya leseni ileile:"
+licenseQuotes = "Manukuu ya Biblia yanatoka katika tafsiri zilizo katika uwanja wa umma na katika maandishi ya lugha za asili."
+
 [readingTime]
 one = "dakika {{ .Count }} ya kusoma"
 other = "dakika {{ .Count }} za kusoma"

@@ -57,6 +57,10 @@ themeContrast = "Mataas na kontrast"
 moreArticles = "Iba pang mga artikulo"
 
 newerVersion = 'Ang saling ito ay batay sa bersiyon {{ .Old }}. May mas bagong bersiyon, {{ .New }}, sa <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Lisensiya"
+licenseText = "Ang mga teksto sa site na ito ay maaaring ibahagi, isalin at iangkop, pati sa komersiyal na paraan, kung babanggitin ang pinagmulan at ibabahagi ang mga pagbabago sa ilalim ng parehong lisensiya:"
+licenseQuotes = "Ang mga sipi mula sa Bibliya ay galing sa mga saling nasa pampublikong domain at sa mga teksto sa orihinal na wika."
+
 [readingTime]
 one = "{{ .Count }} minutong pagbasa"
 other = "{{ .Count }} minutong pagbasa"

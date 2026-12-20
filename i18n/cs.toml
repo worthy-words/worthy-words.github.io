@@ -57,6 +57,10 @@ themeContrast = "Vysoký kontrast"
 moreArticles = "Další články"
 
 newerVersion = 'Tento překlad vychází z verze {{ .Old }}. Nejnovější verze, {{ .New }}, je k dispozici v jazyce <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Licence"
+licenseText = "Texty na tomto webu je možné sdílet, překládat a upravovat, i komerčně, pokud uvedete zdroj a změny sdílíte pod stejnou licencí:"
+licenseQuotes = "Biblické citáty pocházejí z volně šiřitelných překladů a z textů v původních jazycích."
+
 [readingTime]
 one = "1 minuta čtení"
 few = "{{ .Count }} minuty čtení"

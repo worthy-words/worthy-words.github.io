@@ -57,6 +57,10 @@ themeContrast = "Augsts kontrasts"
 moreArticles = "Vairāk rakstu"
 
 newerVersion = 'Šis tulkojums balstās uz versiju {{ .Old }}. Jaunākā versija, {{ .New }}, ir pieejama valodā <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Licence"
+licenseText = "Šīs vietnes tekstus drīkst izplatīt, tulkot un pārveidot, arī komerciāli, ja norāda avotu un izmaiņas izplata ar to pašu licenci:"
+licenseQuotes = "Bībeles citāti ņemti no publiskajā īpašumā esošiem tulkojumiem un oriģinālvalodu tekstiem."
+
 [readingTime]
 zero = "{{ .Count }} minūšu lasīšana"
 one = "{{ .Count }} minūtes lasīšana"

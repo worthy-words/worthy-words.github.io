@@ -57,6 +57,10 @@ themeContrast = "Vysoký kontrast"
 moreArticles = "Ďalšie články"
 
 newerVersion = 'Tento preklad vychádza z verzie {{ .Old }}. Najnovšia verzia, {{ .New }}, je k dispozícii v jazyku <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Licencia"
+licenseText = "Texty na tejto stránke možno zdieľať, prekladať a upravovať, aj komerčne, ak uvediete zdroj a zmeny zdieľate pod rovnakou licenciou:"
+licenseQuotes = "Biblické citáty pochádzajú z voľne šíriteľných prekladov a z textov v pôvodných jazykoch."
+
 [readingTime]
 one = "1 minúta čítania"
 few = "{{ .Count }} minúty čítania"

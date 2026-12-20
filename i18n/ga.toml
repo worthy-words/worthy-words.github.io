@@ -57,6 +57,10 @@ themeContrast = "Codarsnacht ard"
 moreArticles = "Tuilleadh alt"
 
 newerVersion = 'Tá an t-aistriúchán seo bunaithe ar leagan {{ .Old }}. Tá leagan níos nuaí, {{ .New }}, ar fáil i <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Ceadúnas"
+licenseText = "Is féidir téacsanna an tsuímh seo a roinnt, a aistriú agus a chur in oiriúint, ar bhonn tráchtála freisin, má luaitear an fhoinse agus má roinntear athruithe faoin gceadúnas céanna:"
+licenseQuotes = "Is ó aistriúcháin san fhearann poiblí agus ó na téacsanna sna bunteangacha a thagann na sleachta as an mBíobla."
+
 [readingTime]
 one = "{{ .Count }} nóiméad léitheoireachta"
 two = "{{ .Count }} nóiméad léitheoireachta"

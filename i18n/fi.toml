@@ -57,6 +57,10 @@ themeContrast = "Suuri kontrasti"
 moreArticles = "Lisää artikkeleita"
 
 newerVersion = 'Tämä käännös perustuu versioon {{ .Old }}. Uusin versio, {{ .New }}, on saatavilla kielellä <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Lisenssi"
+licenseText = "Tämän sivuston tekstejä saa jakaa, kääntää ja muokata, myös kaupallisesti, kun lähde mainitaan ja muutokset jaetaan samalla lisenssillä:"
+licenseQuotes = "Raamatunlainaukset ovat tekijänoikeudesta vapaista käännöksistä ja alkukielisistä teksteistä."
+
 [readingTime]
 one = "1 minuutin lukuaika"
 other = "{{ .Count }} minuutin lukuaika"
