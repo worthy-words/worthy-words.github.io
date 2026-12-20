@@ -56,6 +56,7 @@ themeDark = "Oscuro"
 themeContrast = "Alto contraste"
 moreArticles = "Más artículos"
 
+newerVersion = 'Esta traducción sigue la versión {{ .Old }}. La versión más reciente, {{ .New }}, está en <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
 license = "Licencia"
 licenseText = "Los textos de este sitio pueden compartirse, traducirse y adaptarse, también con fines comerciales, si se cita la fuente y los cambios se comparten con la misma licencia:"
 licenseQuotes = "Las citas bíblicas proceden de traducciones de dominio público y de los textos originales."

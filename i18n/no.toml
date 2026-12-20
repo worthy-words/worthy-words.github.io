@@ -56,6 +56,7 @@ themeDark = "Mørk"
 themeContrast = "Høy kontrast"
 moreArticles = "Flere artikler"
 
+newerVersion = 'Denne oversettelsen følger versjon {{ .Old }}. Den nyeste versjonen, {{ .New }}, finnes på <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
 license = "Lisens"
 licenseText = "Tekstene på dette nettstedet kan deles, oversettes og bearbeides, også kommersielt, når du oppgir kilden og deler endringer med samme lisens:"
 licenseQuotes = "Bibelsitatene er fra oversettelser uten opphavsrett og fra grunntekstene."

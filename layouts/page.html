@@ -14,6 +14,11 @@
 <span>{{ i18n "readingTime" .ReadingTime }}</span>
 {{- with .OutputFormats.Get "txt" }}<span><a href="{{ .RelPermalink }}" type="text/plain">{{ i18n "plainText" }}</a></span>{{ end -}}
 </p>
+{{- /* A translation may follow an older version than the default language (owner's rule, 19 Dec 2026) */ -}}
+{{- $v := .Params.versjon }}{{ $def := (index site.Languages 0).Lang }}
+{{- if and $v (ne .Language.Lang $def) }}{{ range .Translations }}{{ if and (eq .Language.Lang $def) .Params.versjon (not (hasPrefix $v .Params.versjon)) }}
+<p class="nyere-versjon">{{ i18n "newerVersion" (dict "Old" $v "New" .Params.versjon "Url" .RelPermalink "Lang" .Language.LanguageName "Code" .Language.Lang) | safeHTML }}</p>
+{{- end }}{{ end }}{{ end }}
 {{ end }}
 </header>
 {{ if .Params.innhold }}
