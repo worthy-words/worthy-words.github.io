@@ -317,3 +317,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Over ons"
       pageRef = "/over-ons"
       weight = 30
+  [languages.cs]
+    languageCode = "cs"
+    languageName = "Čeština"
+    contentDir = "content/cs"
+    languageDirection = "ltr"
+    weight = 14
+    [languages.cs.params]
+      beskrivelse = "Biblické texty, čtené v jejich vlastních jazycích."
+    [[languages.cs.menus.main]]
+      name = "Domů"
+      pageRef = "/"
+      weight = 1
+    [[languages.cs.menus.main]]
+      name = "Články"
+      pageRef = "/clanky"
+      weight = 10
+    [[languages.cs.menus.main]]
+      name = "O nás"
+      pageRef = "/o-nas"
+      weight = 30

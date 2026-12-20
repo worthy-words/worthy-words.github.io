@@ -110,6 +110,11 @@ Dosarele conțin și textul simplu (.txt) și originalul în Markdown (.md).
 ZO LEES JE HET: open de map van een taal en dubbelklik op het .html-bestand.
 Het opent in elke browser en werkt zonder internet.
 De mappen bevatten ook de platte tekst (.txt) en het origineel in Markdown (.md).
+
+
+JAK ČÍST: otevřete složku jazyka a dvakrát klikněte na soubor .html.
+Otevře se v jakémkoli prohlížeči a funguje bez internetu.
+Složky obsahují také prostý text (.txt) a originál v Markdownu (.md).
 """
 
 
