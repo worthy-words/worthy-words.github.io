@@ -1,0 +1,27 @@
+{{- /* RSS per språk: alle artikler og brev, nyeste først, med hele adresser fra params.adresse. */ -}}
+{{- $sider := where site.RegularPages "Params.kategori" "in" (slice "artikkel" "brev") -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>{{ site.Title }}</title>
+  <link>{{ partial "hel-adresse.html" .RelPermalink }}</link>
+  <description>{{ site.Params.beskrivelse }}</description>
+  <language>{{ site.Language.LanguageCode }}</language>
+  {{- with site.Params.lisens }}
+  <copyright>{{ . }} {{ site.Params.lisensURL }}</copyright>
+  {{- end }}
+  {{- with $sider }}
+  <lastBuildDate>{{ (index .ByLastmod.Reverse 0).Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
+  {{- end }}
+  <atom:link href="{{ partial "hel-adresse.html" (printf "%sindex.xml" .RelPermalink) }}" rel="self" type="application/rss+xml"/>
+  {{- range $sider.ByDate.Reverse }}
+  <item>
+    <title>{{ .Title }}</title>
+    <link>{{ partial "hel-adresse.html" .RelPermalink }}</link>
+    <guid>{{ partial "hel-adresse.html" .RelPermalink }}</guid>
+    <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+    <description>{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify }}{{ end }}</description>
+  </item>
+  {{- end }}
+</channel>
+</rss>
