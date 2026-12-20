@@ -61,17 +61,3 @@ jobs:
       - name: Publiser til GitHub Pages
         id: publisering
         uses: actions/deploy-pages@v4
-
-  varsle:
-    # Tells search engines (IndexNow) and the Internet Archive about the published pages.
-    # Never blocks or fails the publish itself.
-    needs: publiser
-    runs-on: ubuntu-latest
-    continue-on-error: true
-    permissions:
-      contents: read
-    steps:
-      - name: Hent arkivet
-        uses: actions/checkout@v4
-      - name: Varsle søkemotorer og arkiv
-        run: python3 scripts/varsle.py

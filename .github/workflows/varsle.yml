@@ -1,0 +1,28 @@
+# Tells search engines (IndexNow) and the Internet Archive about the published pages.
+# A workflow of its own, so that publishing never waits for it: the Wayback saves can take
+# over half an hour, and the publish workflow's "pages" queue would otherwise hold the next publish.
+name: Varsle søkemotorer og arkiv
+
+on:
+  workflow_run:
+    workflows: [Bygg og publiser]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # A newer publish makes the older notice pointless: the new run sends every address again.
+  group: varsle
+  cancel-in-progress: true
+
+jobs:
+  varsle:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hent arkivet
+        uses: actions/checkout@v4
+      - name: Varsle søkemotorer og arkiv
+        run: python3 scripts/varsle.py
