@@ -194,6 +194,8 @@ main { padding-top: 1.4rem; }
 /* Chinese has no italic: emphasis is shown in a Kai (brush) face instead of slanted characters */
 :lang(zh) em, :lang(zh) i { font-style: normal; font-family: "Kaiti SC", "STKaiti", "KaiTi", "AR PL UKai CN", var(--serif); }
 :lang(ja) { font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", var(--serif); line-height: 1.8; }
+/* Japanese is not slanted either: emphasis uses a Gothic (sans) face */
+:lang(ja) em, :lang(ja) i { font-style: normal; font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", var(--sans); }
 :lang(ko) { font-family: "Noto Serif KR", "Batang", var(--serif); line-height: 1.8; }
 
 /* ===== Header that stays at the top while reading (2026-12-19) =====
