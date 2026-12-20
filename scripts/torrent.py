@@ -159,6 +159,10 @@ U mapama je i čisti tekst (.txt) i izvorna datoteka Markdown (.md).
 SKAITYMO NURODYMAI: atidarykite kalbos aplanką ir dukart spustelėkite .html failą.
 Jis atsidaro bet kurioje naršyklėje ir veikia be interneto.
 Aplankuose taip pat yra paprastas tekstas (.txt) ir originalus Markdown failas (.md).
+
+NAVODILA ZA BRANJE: odprite mapo jezika in dvakrat kliknite datoteko .html.
+Odpre se v katerem koli brskalniku in deluje brez interneta.
+V mapah sta tudi navadno besedilo (.txt) in izvorna datoteka Markdown (.md).
 """
 
 

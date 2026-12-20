@@ -537,3 +537,24 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Apie\u00a0mus"
       pageRef = "/apie-mus"
       weight = 30
+
+  [languages.sl]
+    languageCode = "sl"
+    languageName = "Slovenščina"
+    contentDir = "content/sl"
+    languageDirection = "ltr"
+    weight = 25
+    [languages.sl.params]
+      beskrivelse = "Svetopisemska besedila, brana v svojih lastnih jezikih."
+    [[languages.sl.menus.main]]
+      name = "Domov"
+      pageRef = "/"
+      weight = 1
+    [[languages.sl.menus.main]]
+      name = "Članki"
+      pageRef = "/clanki"
+      weight = 10
+    [[languages.sl.menus.main]]
+      name = "O\u00a0nas"
+      pageRef = "/o-nas"
+      weight = 30
