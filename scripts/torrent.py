@@ -95,6 +95,11 @@ Les dossiers contiennent aussi le texte brut (.txt) et l’original en Markdown 
 COME LEGGERE: apri la cartella di una lingua e fai doppio clic sul file .html.
 Si apre in qualsiasi browser e funziona senza internet.
 Le cartelle contengono anche il testo semplice (.txt) e l’originale in Markdown (.md).
+
+
+JAK CZYTAĆ: otwórz folder wybranego języka i kliknij dwukrotnie plik .html.
+Otwiera się w dowolnej przeglądarce i działa bez internetu.
+Foldery zawierają też zwykły tekst (.txt) i oryginał w Markdown (.md).
 """
 
 

@@ -257,3 +257,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Chi siamo"
       pageRef = "/chi-siamo"
       weight = 30
+  [languages.pl]
+    languageCode = "pl"
+    languageName = "Polski"
+    contentDir = "content/pl"
+    languageDirection = "ltr"
+    weight = 11
+    [languages.pl.params]
+      beskrivelse = "Teksty biblijne czytane w ich własnych językach."
+    [[languages.pl.menus.main]]
+      name = "Strona główna"
+      pageRef = "/"
+      weight = 1
+    [[languages.pl.menus.main]]
+      name = "Artykuły"
+      pageRef = "/artykuly"
+      weight = 10
+    [[languages.pl.menus.main]]
+      name = "O nas"
+      pageRef = "/o-nas"
+      weight = 30
