@@ -183,6 +183,10 @@ Fil-folders hemm ukoll test sempliċi (.txt) u l-fajl Markdown oriġinali (.md).
 PAANO BASAHIN: buksan ang folder ng wika at i-double-click ang .html file.
 Bumubukas ito sa anumang browser at gumagana kahit walang internet.
 Nasa mga folder din ang payak na teksto (.txt) at ang orihinal na Markdown file (.md).
+
+እንዴት እንደሚነበብ፦ የቋንቋውን አቃፊ ይክፈቱና የ.html ፋይሉን ሁለት ጊዜ ይጫኑ።
+በማንኛውም አሳሽ ይከፈታል፤ ያለ ኢንተርኔትም ይሠራል።
+በአቃፊዎቹ ውስጥ ቀላል ጽሑፍ (.txt) እና የመጀመሪያው የMarkdown ፋይል (.md) ደግሞ አሉ።
 """
 
 

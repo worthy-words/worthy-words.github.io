@@ -661,3 +661,24 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Tungkol\u00a0sa\u00a0amin"
       pageRef = "/tungkol-sa-amin"
       weight = 30
+
+  [languages.am]
+    languageCode = "am"
+    languageName = "አማርኛ"
+    contentDir = "content/am"
+    languageDirection = "ltr"
+    weight = 31
+    [languages.am.params]
+      beskrivelse = "የመጽሐፍ ቅዱስ ጽሑፎች በራሳቸው ቋንቋዎች ሲነበቡ።"
+    [[languages.am.menus.main]]
+      name = "መነሻ"
+      pageRef = "/"
+      weight = 1
+    [[languages.am.menus.main]]
+      name = "ጽሑፎች"
+      pageRef = "/tsihufoch"
+      weight = 10
+    [[languages.am.menus.main]]
+      name = "ስለ\u00a0እኛ"
+      pageRef = "/sile-egna"
+      weight = 30
