@@ -197,7 +197,10 @@ main { padding-top: 1.4rem; }
    and the reading bar, contents and scripture panels sit below it (--hode = its height). */
 :root { --hode: 3.6rem; }
 html { scroll-padding-top: calc(var(--hode) + 3.5rem); }
-header.mast { position: sticky; top: 0; z-index: 25; height: var(--hode); display: flex; align-items: center; padding: 0; background: var(--bakgrunn); box-shadow: 0 0 0 100vmax var(--bakgrunn); clip-path: inset(0 -100vmax -1px); }
+header.mast { position: sticky; top: 0; z-index: 25; height: var(--hode); display: flex; align-items: center; padding: 0; background: var(--bakgrunn); }
+/* Full-width background for the header. It sits on a layer behind the header, so only that layer is clipped
+   and the language list can still open below the header (clipping the header itself hid the list, 2026-12-20). */
+header.mast::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--bakgrunn); box-shadow: 0 0 0 100vmax var(--bakgrunn); clip-path: inset(0 -100vmax -1px); pointer-events: none; }
 header.mast .topp { flex: 1; display: flex; flex-wrap: nowrap; align-items: center; gap: 1.4rem; }
 header.mast .navn { margin-inline-end: auto; gap: .05rem; }
 .navn-tittel { font-size: 1.2rem; white-space: nowrap; }
