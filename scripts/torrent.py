@@ -78,8 +78,11 @@ def front(path):
 
 
 def articles():
-    """{translationKey: {'ver', 'date', 'langs': {lang: (md_path, url_path, title)}}}"""
+    """{translationKey: {'ver', 'date', 'langs': {lang: (md_path, url_path, title, version)}}}
+    A translation may follow an older version than the default language (owner's rule, 19 Dec 2026);
+    'ver' is the default language's version."""
     out = {}
+    default = CFG.get('defaultContentLanguage', 'en')
     for lang in sorted(os.listdir(os.path.join(ROOT, 'content'))):
         for dirpath, _, files in os.walk(os.path.join(ROOT, 'content', lang)):
             for f in files:
@@ -91,17 +94,20 @@ def articles():
                     continue
                 section = os.path.relpath(dirpath, os.path.join(ROOT, 'content', lang))
                 url = f'{lang}/{section}/{f[:-3]}/'
-                a = out.setdefault(fm['translationKey'], {'ver': fm['versjon'], 'date': fm['date'], 'langs': {}})
-                if a['ver'] != fm['versjon']:
-                    sys.exit(f'{fm["translationKey"]}: language versions differ in version ({a["ver"]} / {fm["versjon"]})')
-                a['langs'][lang] = (p, url, fm['title'])
+                a = out.setdefault(fm['translationKey'], {'ver': None, 'date': fm['date'], 'langs': {}})
+                a['langs'][lang] = (p, url, fm['title'], fm['versjon'])
+    for a in out.values():
+        a['ver'] = a['langs'][default][3] if default in a['langs'] else next(iter(a['langs'].values()))[3]
     return out
 
 
-def bundle_name(key, ver, langs=()):
-    # A version gets a new bundle when a language is added: "-3lang" etc. (older two-language bundles keep their names)
+def bundle_name(key, ver, langs=None):
+    # A version gets a new bundle when a language is added ("-3lang" etc.; older two-language bundles keep their names),
+    # and when a translation follows an older version, that is in the name too ("-es9.01"), so every mix gets its own bundle.
+    langs = langs or {}
     n = len(langs)
-    return f'{SHORT}-{key}-v{ver}' + (f'-{n}lang' if n > 2 else '')
+    older = ''.join(f'-{l}{v[3]}' for l, v in sorted(langs.items()) if v[3] != ver)
+    return f'{SHORT}-{key}-v{ver}' + (f'-{n}lang' if n > 2 else '') + older
 
 
 def standalone(html, page_url, built):
@@ -128,7 +134,7 @@ def make(key, a, built):
     name = bundle_name(key, a['ver'], a['langs'])
     tmp = tempfile.mkdtemp()
     b = os.path.join(tmp, name)
-    for lang, (md, url, title) in a['langs'].items():
+    for lang, (md, url, title, lver) in a['langs'].items():
         os.makedirs(os.path.join(b, lang))
         slug = url.rstrip('/').split('/')[-1]
         page_url = SITE + url
@@ -136,7 +142,7 @@ def make(key, a, built):
         open(os.path.join(b, lang, slug + '.html'), 'w', encoding='utf-8').write(standalone(html, page_url, built))
         shutil.copy(os.path.join(built, url, 'index.txt'), os.path.join(b, lang, slug + '.txt'))
         shutil.copy(md, os.path.join(b, lang, slug + '.md'))
-    titles = '\n'.join(f'  {lang}/  {t}' for lang, (_, u, t) in a['langs'].items())
+    titles = '\n'.join(f'  {lang}/  {t}' + (f'  (version {lv})' if lv != a['ver'] else '') for lang, (_, u, t, lv) in a['langs'].items())
     open(os.path.join(b, 'README.txt'), 'w', encoding='utf-8').write(
         README.format(name=NAME, line='=' * len(NAME), titles=titles, ver=a['ver'], site=SITE,
                       lic=(CFG['params'].get('lisens', '') + ' ' + CFG['params'].get('lisensURL', '')).strip() or '-'))
