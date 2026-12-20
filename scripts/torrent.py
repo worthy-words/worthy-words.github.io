@@ -130,6 +130,11 @@ A mappákban a sima szöveg (.txt) és a Markdown eredeti (.md) is megtalálhat�
 ΠΩΣ ΝΑ ΔΙΑΒΑΣΕΤΕ: ανοίξτε τον φάκελο μιας γλώσσας και κάντε διπλό κλικ στο αρχείο .html.
 Ανοίγει σε οποιονδήποτε περιηγητή και λειτουργεί και χωρίς σύνδεση στο διαδίκτυο.
 Οι φάκελοι περιέχουν επίσης απλό κείμενο (.txt) και το πρωτότυπο σε Markdown (.md).
+
+
+COMO LER (Portugal): abra a pasta de uma língua e faça duplo clique no ficheiro .html.
+Abre em qualquer navegador e funciona sem internet.
+As pastas também têm texto simples (.txt) e o original em Markdown (.md).
 """
 
 

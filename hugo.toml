@@ -397,3 +397,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Σχετικά"
       pageRef = "/schetika"
       weight = 30
+  [languages.pt-pt]
+    languageCode = "pt-PT"
+    languageName = "Português (Portugal)"
+    contentDir = "content/pt-pt"
+    languageDirection = "ltr"
+    weight = 18
+    [languages.pt-pt.params]
+      beskrivelse = "Textos bíblicos, lidos nas suas próprias línguas."
+    [[languages.pt-pt.menus.main]]
+      name = "Início"
+      pageRef = "/"
+      weight = 1
+    [[languages.pt-pt.menus.main]]
+      name = "Artigos"
+      pageRef = "/artigos"
+      weight = 10
+    [[languages.pt-pt.menus.main]]
+      name = "Sobre"
+      pageRef = "/sobre"
+      weight = 30
