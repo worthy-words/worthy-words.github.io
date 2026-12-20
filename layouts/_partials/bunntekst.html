@@ -20,5 +20,5 @@
     <button type="button" data-tema-valg="lys">{{ i18n "themeLight" }}</button>
     <button type="button" data-tema-valg="mork">{{ i18n "themeDark" }}</button>
     <button type="button" data-tema-valg="kontrast">{{ i18n "themeContrast" }}</button></p>
-  <p class="bunn-smaa">{{ i18n "noTracking" }} · {{ i18n "date" }} {{ partial "dato.html" $dato }} · {{ i18n "version" }} {{ .Params.versjon | default site.Params.versjon }}</p>
+  <p class="bunn-smaa">{{ i18n "noTracking" }} ·{{ with site.Params.lisens }} {{ i18n "license" }}: <a rel="license" href="{{ site.Params.lisensURL }}">{{ . }}</a> ·{{ end }} {{ i18n "date" }} {{ partial "dato.html" $dato }} · {{ i18n "version" }} {{ .Params.versjon | default site.Params.versjon }}</p>
 </footer>
