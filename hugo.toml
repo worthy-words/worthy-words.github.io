@@ -809,3 +809,23 @@ enableRobotsTXT = true
       name = "Tentang\u00a0kami"
       pageRef = "/tentang-kami"
       weight = 30
+  [languages.ar]
+    languageCode = "ar"
+    languageName = "العربية"
+    contentDir = "content/ar"
+    languageDirection = "rtl"
+    weight = 38
+    [languages.ar.params]
+      beskrivelse = "النصوص الكتابية، مقروءةً بلغاتها هي."
+    [[languages.ar.menus.main]]
+      name = "الرئيسية"
+      pageRef = "/"
+      weight = 1
+    [[languages.ar.menus.main]]
+      name = "مقالات"
+      pageRef = "/maqalat"
+      weight = 10
+    [[languages.ar.menus.main]]
+      name = "من\u00a0نحن"
+      pageRef = "/man-nahnu"
+      weight = 30
