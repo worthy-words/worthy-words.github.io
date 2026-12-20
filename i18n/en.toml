@@ -56,6 +56,10 @@ themeDark = "Dark"
 themeContrast = "High contrast"
 moreArticles = "More articles"
 
+license = "License"
+licenseText = "Texts on this site may be shared, translated and adapted, also commercially, if you name the source and share changes under the same license:"
+licenseQuotes = "Bible quotations come from public-domain translations and the original-language texts."
+
 [readingTime]
 one = "1 min read"
 other = "{{ .Count }} min read"
