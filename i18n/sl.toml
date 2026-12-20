@@ -57,6 +57,10 @@ themeContrast = "Visok kontrast"
 moreArticles = "Več člankov"
 
 newerVersion = 'Ta prevod temelji na različici {{ .Old }}. Najnovejša različica, {{ .New }}, je na voljo v jeziku <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Licenca"
+licenseText = "Besedila na tej strani se smejo deliti, prevajati in predelovati, tudi v komercialne namene, če navedete vir in spremembe delite pod isto licenco:"
+licenseQuotes = "Svetopisemski navedki so iz prevodov v javni domeni in iz besedil v izvirnih jezikih."
+
 [readingTime]
 one = "{{ .Count }} minuta branja"
 two = "{{ .Count }} minuti branja"

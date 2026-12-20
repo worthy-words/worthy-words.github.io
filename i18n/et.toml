@@ -57,6 +57,10 @@ themeContrast = "Kõrge kontrast"
 moreArticles = "Veel artikleid"
 
 newerVersion = 'See tõlge põhineb versioonil {{ .Old }}. Uuem versioon, {{ .New }}, on saadaval keeles <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Litsents"
+licenseText = "Selle saidi tekste võib jagada, tõlkida ja töödelda, ka äriliselt, kui nimetate allika ja jagate muudatusi sama litsentsi alusel:"
+licenseQuotes = "Piiblitsitaadid pärinevad avalikku omandisse kuuluvatest tõlgetest ja algkeelsetest tekstidest."
+
 [readingTime]
 one = "{{ .Count }} minuti lugemine"
 other = "{{ .Count }} minuti lugemine"

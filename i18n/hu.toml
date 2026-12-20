@@ -57,6 +57,10 @@ themeContrast = "Nagy kontraszt"
 moreArticles = "További cikkek"
 
 newerVersion = 'Ez a fordítás a(z) {{ .Old }}. változaton alapul. A legújabb, {{ .New }}. változat <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a> nyelven érhető el.'
+license = "Licenc"
+licenseText = "Az oldal szövegei megoszthatók, lefordíthatók és átdolgozhatók, kereskedelmi célra is, ha megnevezed a forrást, és a változtatásokat ugyanezzel a licenccel osztod meg:"
+licenseQuotes = "A bibliai idézetek közkincsnek számító fordításokból és az eredeti nyelvű szövegekből származnak."
+
 [readingTime]
 one = "1 perc olvasás"
 other = "{{ .Count }} perc olvasás"

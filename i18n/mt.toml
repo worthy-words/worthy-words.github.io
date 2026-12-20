@@ -57,6 +57,10 @@ themeContrast = "Kuntrast għoli"
 moreArticles = "Aktar artikli"
 
 newerVersion = 'Din it-traduzzjoni hija bbażata fuq il-verżjoni {{ .Old }}. Verżjoni aktar ġdida, {{ .New }}, hija disponibbli bil-<a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Liċenzja"
+licenseText = "It-testi f'dan is-sit jistgħu jinqasmu, jiġu tradotti u adattati, anki għal skopijiet kummerċjali, jekk issemmi s-sors u taqsam il-bidliet taħt l-istess liċenzja:"
+licenseQuotes = "Il-kwotazzjonijiet mill-Bibbja ġejjin minn traduzzjonijiet fid-dominju pubbliku u mit-testi fil-lingwi oriġinali."
+
 [readingTime]
 one = "{{ .Count }} minuta qari"
 two = "{{ .Count }} minuti qari"

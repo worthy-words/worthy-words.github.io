@@ -57,6 +57,10 @@ themeContrast = "Høj kontrast"
 moreArticles = "Flere artikler"
 
 newerVersion = 'Denne oversættelse bygger på version {{ .Old }}. Den nyeste version, {{ .New }}, findes på <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Licens"
+licenseText = "Teksterne på dette websted må deles, oversættes og bearbejdes, også kommercielt, når du angiver kilden og deler ændringer under samme licens:"
+licenseQuotes = "Bibelcitaterne stammer fra oversættelser uden ophavsret og fra grundteksterne."
+
 [readingTime]
 one = "1 minuts læsning"
 other = "{{ .Count }} minutters læsning"

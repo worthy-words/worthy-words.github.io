@@ -57,6 +57,10 @@ themeContrast = "Visoki kontrast"
 moreArticles = "Još članaka"
 
 newerVersion = 'Ovaj se prijevod temelji na verziji {{ .Old }}. Najnovija verzija, {{ .New }}, dostupna je na jeziku <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Licencija"
+licenseText = "Tekstovi na ovoj stranici smiju se dijeliti, prevoditi i prerađivati, i u komercijalne svrhe, ako se navede izvor i izmjene dijele pod istom licencijom:"
+licenseQuotes = "Biblijski citati potječu iz prijevoda u javnom vlasništvu i iz tekstova na izvornim jezicima."
+
 [readingTime]
 one = "{{ .Count }} minuta čitanja"
 few = "{{ .Count }} minute čitanja"

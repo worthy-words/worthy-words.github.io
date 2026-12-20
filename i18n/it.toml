@@ -57,6 +57,10 @@ themeContrast = "Contrasto elevato"
 moreArticles = "Altri articoli"
 
 newerVersion = 'Questa traduzione segue la versione {{ .Old }}. La versione più recente, {{ .New }}, è in <a href="{{ .Url }}" hreflang="{{ .Code }}">{{ .Lang }}</a>.'
+license = "Licenza"
+licenseText = "I testi di questo sito possono essere condivisi, tradotti e adattati, anche a fini commerciali, purché si citi la fonte e si condividano le modifiche con la stessa licenza:"
+licenseQuotes = "Le citazioni bibliche provengono da traduzioni di pubblico dominio e dai testi nelle lingue originali."
+
 [readingTime]
 one = "1 min di lettura"
 other = "{{ .Count }} min di lettura"
