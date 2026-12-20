@@ -5,5 +5,12 @@
     "magnet": "magnet:?xt=urn:btih:257da5cfb7d3ec6921877eabc49487d281b9f763&dn=worthy-words-hvorfor-tillater-gud-ondskap-v9.02-39lang&xl=52248649&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&ws=https%3A%2F%2Fworthy-words.github.io%2Ftorrent%2F&xs=https%3A%2F%2Fworthy-words.github.io%2Ftorrent%2Fworthy-words-hvorfor-tillater-gud-ondskap-v9.02-39lang.torrent",
     "torrent": "torrent/worthy-words-hvorfor-tillater-gud-ondskap-v9.02-39lang.torrent",
     "version": "9.02"
+  },
+  "livslang-leser-ondskap": {
+    "bundle": "worthy-words-livslang-leser-ondskap-v1",
+    "infohash": "64973f37039e093bd6b20928ec9785b08d923ba4",
+    "magnet": "magnet:?xt=urn:btih:64973f37039e093bd6b20928ec9785b08d923ba4&dn=worthy-words-livslang-leser-ondskap-v1&xl=352084&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&ws=https%3A%2F%2Fworthy-words.github.io%2Ftorrent%2F&xs=https%3A%2F%2Fworthy-words.github.io%2Ftorrent%2Fworthy-words-livslang-leser-ondskap-v1.torrent",
+    "torrent": "torrent/worthy-words-livslang-leser-ondskap-v1.torrent",
+    "version": "1"
   }
 }
