@@ -12,7 +12,7 @@
     <li><a href="{{ "/speil.txt" | relURL }}">{{ i18n "otherPlaces" }}</a></li>
   </ul></nav>
   <p class="bunn-sprak">{{ i18n "language" }}:
-  {{- range $i, $s := site.Sites }}{{ $lang := .Language.Lang }}{{ $mal := .Home }}{{ range $side.AllTranslations }}{{ if eq .Lang $lang }}{{ $mal = . }}{{ end }}{{ end }}{{ if $i }} ·{{ end }}
+  {{- range $i, $s := partial "sprak-sortert.html" . }}{{ $lang := .Language.Lang }}{{ $mal := .Home }}{{ range $side.AllTranslations }}{{ if eq .Lang $lang }}{{ $mal = . }}{{ end }}{{ end }}{{ if $i }} ·{{ end }}
     {{ if eq $lang site.Language.Lang }}<span aria-current="true">{{ .Language.LanguageName }}</span>{{ else }}<a href="{{ $mal.RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.LanguageCode }}">{{ .Language.LanguageName }}</a>{{ end }}
   {{- end }}</p>
   <p class="tema-valg" hidden>{{ i18n "appearance" }}:

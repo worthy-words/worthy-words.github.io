@@ -1,5 +1,7 @@
 mainMenu = "Főmenü"
 language = "Nyelv"
+findLanguage = "Nyelv keresése"
+noLanguage = "Nincs ilyen nyelv"
 articles = "Cikkek"
 noArticles = "Még nincsenek cikkek."
 letters = "Nyílt levelek"

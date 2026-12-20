@@ -1,5 +1,7 @@
 mainMenu = "Meniul principal"
 language = "Limbă"
+findLanguage = "Caută o limbă"
+noLanguage = "Nu s-a găsit nicio limbă"
 articles = "Articole"
 noArticles = "Încă nu există articole."
 letters = "Scrisori deschise"

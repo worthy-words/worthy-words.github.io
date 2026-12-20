@@ -1,5 +1,7 @@
 mainMenu = "مرکزی فہرست"
 language = "زبان"
+findLanguage = "زبان تلاش کریں"
+noLanguage = "کوئی زبان نہیں ملی"
 articles = "مضامین"
 noArticles = "یہاں ابھی کوئی مضمون نہیں۔"
 letters = "کھلے خطوط"

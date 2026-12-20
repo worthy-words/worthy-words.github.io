@@ -1,5 +1,7 @@
 mainMenu = "Главное меню"
 language = "Язык"
+findLanguage = "Найти язык"
+noLanguage = "Язык не найден"
 articles = "Статьи"
 noArticles = "Статей пока нет."
 letters = "Открытые письма"

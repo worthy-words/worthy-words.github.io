@@ -1,5 +1,7 @@
 mainMenu = "Príomhroghchlár"
 language = "Teanga"
+findLanguage = "Aimsigh teanga"
+noLanguage = "Níor aimsíodh teanga"
 articles = "Ailt"
 noArticles = "Níl aon ailt anseo fós."
 letters = "Litreacha oscailte"

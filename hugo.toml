@@ -70,6 +70,10 @@ enableRobotsTXT = true
     languageDirection = "ltr"   # "rtl" for Arabic, Hebrew, Persian, Urdu ...
     weight = 1
     [languages.en.params]
+      # Latin form of the language name (sorts the language list) and English name (both also found by the search box).
+      # Every new language needs both.
+      latin = "English"
+      engelsk = "English"
       beskrivelse = "Biblical texts, read in their own languages."
     [[languages.en.menus.main]]
       name = "Home"
@@ -90,6 +94,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"   # "rtl" for Arabic, Hebrew, Persian, Urdu ...
     weight = 2
     [languages.no.params]
+      latin = "Norsk"
+      engelsk = "Norwegian"
       beskrivelse = "Bibelske tekster, lest på sine egne språk."
     [[languages.no.menus.main]]
       name = "Hjem"
@@ -110,6 +116,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 3
     [languages.es.params]
+      latin = "Espanol"
+      engelsk = "Spanish"
       beskrivelse = "Textos bíblicos, leídos en sus propias lenguas."
     [[languages.es.menus.main]]
       name = "Inicio"
@@ -131,6 +139,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 4
     [languages.ru.params]
+      latin = "Russkiy"
+      engelsk = "Russian"
       beskrivelse = "Библейские тексты, прочитанные на их собственных языках."
     [[languages.ru.menus.main]]
       name = "Главная"
@@ -152,6 +162,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 5
     [languages.zh.params]
+      latin = "Zhongwen"
+      engelsk = "Chinese"
       beskrivelse = "用圣经自己的语言阅读圣经经文。"
     [[languages.zh.menus.main]]
       name = "首页"
@@ -173,6 +185,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 6
     [languages.pt-br.params]
+      latin = "Portugues (Brasil)"
+      engelsk = "Portuguese (Brazil)"
       beskrivelse = "Textos bíblicos, lidos em suas próprias línguas."
     [[languages.pt-br.menus.main]]
       name = "Início"
@@ -194,6 +208,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 7
     [languages.hi.params]
+      latin = "Hindi"
+      engelsk = "Hindi"
       beskrivelse = "बाइबल के ग्रन्थ, उनकी अपनी भाषाओं में पढ़े गए।"
     [[languages.hi.menus.main]]
       name = "मुखपृष्ठ"
@@ -214,6 +230,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 8
     [languages.de.params]
+      latin = "Deutsch"
+      engelsk = "German"
       beskrivelse = "Die biblischen Texte, gelesen in ihren eigenen Sprachen."
     [[languages.de.menus.main]]
       name = "Start"
@@ -234,6 +252,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 9
     [languages.fr.params]
+      latin = "Francais"
+      engelsk = "French"
       beskrivelse = "Les textes bibliques, lus dans leurs propres langues."
     [[languages.fr.menus.main]]
       name = "Accueil"
@@ -254,6 +274,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 10
     [languages.it.params]
+      latin = "Italiano"
+      engelsk = "Italian"
       beskrivelse = "I testi biblici, letti nelle loro lingue."
     [[languages.it.menus.main]]
       name = "Home"
@@ -274,6 +296,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 11
     [languages.pl.params]
+      latin = "Polski"
+      engelsk = "Polish"
       beskrivelse = "Teksty biblijne czytane w ich własnych językach."
     [[languages.pl.menus.main]]
       name = "Strona główna"
@@ -294,6 +318,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 12
     [languages.ro.params]
+      latin = "Romana"
+      engelsk = "Romanian"
       beskrivelse = "Textele biblice, citite în propriile lor limbi."
     [[languages.ro.menus.main]]
       name = "Acasă"
@@ -314,6 +340,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 13
     [languages.nl.params]
+      latin = "Nederlands"
+      engelsk = "Dutch"
       beskrivelse = "De bijbelse teksten, gelezen in hun eigen talen."
     [[languages.nl.menus.main]]
       name = "Home"
@@ -334,6 +362,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 14
     [languages.cs.params]
+      latin = "Cestina"
+      engelsk = "Czech"
       beskrivelse = "Biblické texty, čtené v jejich vlastních jazycích."
     [[languages.cs.menus.main]]
       name = "Domů"
@@ -354,6 +384,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 15
     [languages.sv.params]
+      latin = "Svenska"
+      engelsk = "Swedish"
       beskrivelse = "Bibliska texter, lästa på sina egna språk."
     [[languages.sv.menus.main]]
       name = "Hem"
@@ -374,6 +406,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 16
     [languages.hu.params]
+      latin = "Magyar"
+      engelsk = "Hungarian"
       beskrivelse = "Bibliai szövegek a saját nyelvükön olvasva."
     [[languages.hu.menus.main]]
       name = "Főoldal"
@@ -394,6 +428,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 17
     [languages.el.params]
+      latin = "Ellinika"
+      engelsk = "Greek"
       beskrivelse = "Βιβλικά κείμενα διαβασμένα στη δική τους γλώσσα."
     [[languages.el.menus.main]]
       name = "Αρχική"
@@ -414,6 +450,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 18
     [languages.pt-pt.params]
+      latin = "Portugues (Portugal)"
+      engelsk = "Portuguese (Portugal)"
       beskrivelse = "Textos bíblicos, lidos nas suas próprias línguas."
     [[languages.pt-pt.menus.main]]
       name = "Início"
@@ -434,6 +472,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 19
     [languages.fi.params]
+      latin = "Suomi"
+      engelsk = "Finnish"
       beskrivelse = "Raamatun tekstit omilla kielillään luettuina."
     [[languages.fi.menus.main]]
       name = "Etusivu"
@@ -454,6 +494,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 20
     [languages.da.params]
+      latin = "Dansk"
+      engelsk = "Danish"
       beskrivelse = "De bibelske tekster læst på deres egne sprog."
     [[languages.da.menus.main]]
       name = "Forside"
@@ -474,6 +516,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 21
     [languages.sk.params]
+      latin = "Slovencina"
+      engelsk = "Slovak"
       beskrivelse = "Biblické texty čítané v ich vlastných jazykoch."
     [[languages.sk.menus.main]]
       name = "Domov"
@@ -494,6 +538,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 22
     [languages.bg.params]
+      latin = "Balgarski"
+      engelsk = "Bulgarian"
       beskrivelse = "Библейските текстове, четени на собствените си езици."
     [[languages.bg.menus.main]]
       name = "Начало"
@@ -514,6 +560,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 23
     [languages.hr.params]
+      latin = "Hrvatski"
+      engelsk = "Croatian"
       beskrivelse = "Biblijski tekstovi čitani na svojim vlastitim jezicima."
     [[languages.hr.menus.main]]
       name = "Početna"
@@ -534,6 +582,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 24
     [languages.lt.params]
+      latin = "Lietuviu"
+      engelsk = "Lithuanian"
       beskrivelse = "Biblijos tekstai, skaitomi jų pačių kalbomis."
     [[languages.lt.menus.main]]
       name = "Pradžia"
@@ -555,6 +605,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 25
     [languages.sl.params]
+      latin = "Slovenscina"
+      engelsk = "Slovenian"
       beskrivelse = "Svetopisemska besedila, brana v svojih lastnih jezikih."
     [[languages.sl.menus.main]]
       name = "Domov"
@@ -576,6 +628,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 26
     [languages.lv.params]
+      latin = "Latviesu"
+      engelsk = "Latvian"
       beskrivelse = "Bībeles teksti, lasīti to pašu valodās."
     [[languages.lv.menus.main]]
       name = "Sākums"
@@ -597,6 +651,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 27
     [languages.et.params]
+      latin = "Eesti"
+      engelsk = "Estonian"
       beskrivelse = "Piibli tekstid, loetuna nende endi keeltes."
     [[languages.et.menus.main]]
       name = "Avaleht"
@@ -618,6 +674,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 28
     [languages.ga.params]
+      latin = "Gaeilge"
+      engelsk = "Irish"
       beskrivelse = "Téacsanna an Bhíobla, arna léamh ina dteangacha féin."
     [[languages.ga.menus.main]]
       name = "Baile"
@@ -638,6 +696,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 29
     [languages.mt.params]
+      latin = "Malti"
+      engelsk = "Maltese"
       beskrivelse = "It-testi tal-Bibbja, moqrija fil-lingwi tagħhom stess."
     [[languages.mt.menus.main]]
       name = "Dar"
@@ -658,6 +718,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 30
     [languages.fil.params]
+      latin = "Tagalog"
+      engelsk = "Filipino"
       beskrivelse = "Ang mga teksto ng Biblia, na binasa sa sarili nilang mga wika."
     [[languages.fil.menus.main]]
       name = "Simula"
@@ -679,6 +741,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 31
     [languages.am.params]
+      latin = "Amarinya"
+      engelsk = "Amharic"
       beskrivelse = "የመጽሐፍ ቅዱስ ጽሑፎች በራሳቸው ቋንቋዎች ሲነበቡ።"
     [[languages.am.menus.main]]
       name = "መነሻ"
@@ -700,6 +764,8 @@ enableRobotsTXT = true
     languageDirection = "ltr"
     weight = 32
     [languages.sw.params]
+      latin = "Kiswahili"
+      engelsk = "Swahili"
       beskrivelse = "Maandiko ya Biblia, yakisomwa katika lugha zao wenyewe."
     [[languages.sw.menus.main]]
       name = "Nyumbani"
@@ -720,6 +786,8 @@ enableRobotsTXT = true
     languageDirection = "rtl"
     weight = 33
     [languages.ur.params]
+      latin = "Urdu"
+      engelsk = "Urdu"
       beskrivelse = "بائبل کے متون، اپنی ہی زبانوں میں پڑھے جائیں۔"
     [[languages.ur.menus.main]]
       name = "سرورق"
@@ -739,6 +807,8 @@ enableRobotsTXT = true
     contentDir = "content/bn"
     weight = 34
     [languages.bn.params]
+      latin = "Bangla"
+      engelsk = "Bengali"
       beskrivelse = "বাইবেলের পাঠ, তাদের নিজেদের ভাষায় পড়া।"
     [[languages.bn.menus.main]]
       name = "প্রচ্ছদ"
@@ -758,6 +828,8 @@ enableRobotsTXT = true
     contentDir = "content/tr"
     weight = 35
     [languages.tr.params]
+      latin = "Turkce"
+      engelsk = "Turkish"
       beskrivelse = "Kutsal Kitap metinleri, kendi dillerinde okunmuş."
     [[languages.tr.menus.main]]
       name = "Ana\u00a0sayfa"
@@ -777,6 +849,8 @@ enableRobotsTXT = true
     contentDir = "content/ja"
     weight = 36
     [languages.ja.params]
+      latin = "Nihongo"
+      engelsk = "Japanese"
       beskrivelse = "聖書の本文を、それぞれの原語で読む。"
     [[languages.ja.menus.main]]
       name = "ホーム"
@@ -796,6 +870,8 @@ enableRobotsTXT = true
     contentDir = "content/id"
     weight = 37
     [languages.id.params]
+      latin = "Bahasa Indonesia"
+      engelsk = "Indonesian"
       beskrivelse = "Teks-teks Alkitab, dibaca dalam bahasa aslinya."
     [[languages.id.menus.main]]
       name = "Beranda"
@@ -816,6 +892,8 @@ enableRobotsTXT = true
     languageDirection = "rtl"
     weight = 38
     [languages.ar.params]
+      latin = "Arabiyya"
+      engelsk = "Arabic"
       beskrivelse = "النصوص الكتابية، مقروءةً بلغاتها هي."
     [[languages.ar.menus.main]]
       name = "الرئيسية"
@@ -835,6 +913,8 @@ enableRobotsTXT = true
     contentDir = "content/ny"
     weight = 39
     [languages.ny.params]
+      latin = "Chichewa"
+      engelsk = "Chichewa"
       beskrivelse = "Malemba a mʼBaibulo, owerengedwa mʼziyankhulo zawo zomwe."
     [[languages.ny.menus.main]]
       name = "Kunyumba"

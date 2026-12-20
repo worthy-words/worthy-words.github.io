@@ -1,5 +1,7 @@
 mainMenu = "Glavni meni"
 language = "Jezik"
+findLanguage = "Poišči jezik"
+noLanguage = "Jezika ni bilo mogoče najti"
 articles = "Članki"
 noArticles = "Tu še ni člankov."
 letters = "Odprta pisma"

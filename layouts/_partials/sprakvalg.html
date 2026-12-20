@@ -1,15 +1,20 @@
-{{- /* Språkknapp: én knapp som åpner listen over språk. Hvert språk lenker til
-       samme side på det språket, eller til språkets forside hvis siden ikke er oversatt.
-       Bruker <details>, så den virker uten JavaScript. */ -}}
+{{- /* Språkknapp: én knapp som åpner listen over språk, sortert alfabetisk (partial sprak-sortert.html).
+       Hvert språk lenker til samme side på det språket, eller til språkets forside hvis siden ikke er oversatt.
+       Bruker <details>, så den virker uten JavaScript. Søkefeltet er skjult til lesing.js viser det;
+       søket finner språknavnet, den latinske formen, det engelske navnet og språkkoden (data-sok). */ -}}
 {{- $side := . -}}
 <details class="sprak">
   <summary aria-label="{{ i18n "language" }}: {{ site.Language.LanguageName }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9M12 3C9.5 5.5 8.2 8.5 8.2 12s1.3 6.5 3.8 9"/></svg> <span class="sprak-navn">{{ site.Language.LanguageName }}</span></summary>
+  <div class="sprak-panel">
+  <label class="sprak-sok" hidden><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="sprak-hint" aria-hidden="true">{{ i18n "findLanguage" }}</span><input type="search" autocomplete="off" spellcheck="false" aria-label="{{ i18n "findLanguage" }}" title="{{ i18n "findLanguage" }}"></label>
   <ul>
-  {{- range site.Sites }}
+  {{- range partial "sprak-sortert.html" . }}
     {{- $lang := .Language.Lang }}
     {{- $mal := .Home }}
     {{- range $side.AllTranslations }}{{ if eq .Lang $lang }}{{ $mal = . }}{{ end }}{{ end }}
-    <li>{{ if eq $lang site.Language.Lang }}<span aria-current="true">{{ .Language.LanguageName }}</span>{{ else }}<a href="{{ $mal.RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.LanguageCode }}">{{ .Language.LanguageName }}</a>{{ end }}</li>
+    <li data-sok="{{ .Language.LanguageName }} {{ .Language.Params.latin }} {{ .Language.Params.engelsk }} {{ $lang }}">{{ if eq $lang site.Language.Lang }}<span aria-current="true">{{ .Language.LanguageName }}</span>{{ else }}<a href="{{ $mal.RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.LanguageCode }}">{{ .Language.LanguageName }}</a>{{ end }}</li>
   {{- end }}
+    <li class="sprak-ingen" hidden>{{ i18n "noLanguage" }}</li>
   </ul>
+  </div>
 </details>

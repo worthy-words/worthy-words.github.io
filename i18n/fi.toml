@@ -1,5 +1,7 @@
 mainMenu = "Päävalikko"
 language = "Kieli"
+findLanguage = "Etsi kieli"
+noLanguage = "Kieltä ei löytynyt"
 articles = "Artikkelit"
 noArticles = "Täällä ei ole vielä artikkeleita."
 letters = "Avoimet kirjeet"

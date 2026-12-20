@@ -1,5 +1,7 @@
 mainMenu = "Pagrindinis meniu"
 language = "Kalba"
+findLanguage = "Rasti kalbą"
+noLanguage = "Kalba nerasta"
 articles = "Straipsniai"
 noArticles = "Čia dar nėra straipsnių."
 letters = "Atviri laiškai"

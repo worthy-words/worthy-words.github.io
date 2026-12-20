@@ -1,5 +1,7 @@
 mainMenu = "Peamenüü"
 language = "Keel"
+findLanguage = "Otsi keelt"
+noLanguage = "Keelt ei leitud"
 articles = "Artiklid"
 noArticles = "Siin ei ole veel artikleid."
 letters = "Avalikud kirjad"

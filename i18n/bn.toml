@@ -1,5 +1,7 @@
 mainMenu = "প্রধান মেনু"
 language = "ভাষা"
+findLanguage = "ভাষা খুঁজুন"
+noLanguage = "কোনো ভাষা পাওয়া যায়নি"
 articles = "প্রবন্ধ"
 noArticles = "এখনও কোনো প্রবন্ধ নেই।"
 letters = "খোলা চিঠি"

@@ -1,5 +1,7 @@
 mainMenu = "Menu prinċipali"
 language = "Lingwa"
+findLanguage = "Fittex lingwa"
+noLanguage = "Ma nstabet l-ebda lingwa"
 articles = "Artikli"
 noArticles = "Għad m'hemmx artikli hawn."
 letters = "Ittri miftuħa"

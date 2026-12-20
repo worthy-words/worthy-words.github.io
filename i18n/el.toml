@@ -1,5 +1,7 @@
 mainMenu = "Κύριο μενού"
 language = "Γλώσσα"
+findLanguage = "Αναζήτηση γλώσσας"
+noLanguage = "Δεν βρέθηκε γλώσσα"
 articles = "Άρθρα"
 noArticles = "Δεν υπάρχουν ακόμη άρθρα."
 letters = "Ανοιχτές επιστολές"

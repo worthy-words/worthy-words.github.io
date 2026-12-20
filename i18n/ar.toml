@@ -1,5 +1,7 @@
 mainMenu = "القائمة الرئيسية"
 language = "اللغة"
+findLanguage = "ابحث عن لغة"
+noLanguage = "لم يتم العثور على لغة"
 articles = "مقالات"
 noArticles = "لا توجد مقالات هنا بعد."
 letters = "رسائل مفتوحة"
