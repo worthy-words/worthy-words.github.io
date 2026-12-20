@@ -105,6 +105,11 @@ Foldery zawierają też zwykły tekst (.txt) i oryginał w Markdown (.md).
 CUM SE CITEȘTE: deschide dosarul unei limbi și dă dublu clic pe fișierul .html.
 Se deschide în orice browser și funcționează fără internet.
 Dosarele conțin și textul simplu (.txt) și originalul în Markdown (.md).
+
+
+ZO LEES JE HET: open de map van een taal en dubbelklik op het .html-bestand.
+Het opent in elke browser en werkt zonder internet.
+De mappen bevatten ook de platte tekst (.txt) en het origineel in Markdown (.md).
 """
 
 

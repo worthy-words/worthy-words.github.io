@@ -297,3 +297,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Despre noi"
       pageRef = "/despre"
       weight = 30
+  [languages.nl]
+    languageCode = "nl"
+    languageName = "Nederlands"
+    contentDir = "content/nl"
+    languageDirection = "ltr"
+    weight = 13
+    [languages.nl.params]
+      beskrivelse = "De bijbelse teksten, gelezen in hun eigen talen."
+    [[languages.nl.menus.main]]
+      name = "Home"
+      pageRef = "/"
+      weight = 1
+    [[languages.nl.menus.main]]
+      name = "Artikelen"
+      pageRef = "/artikelen"
+      weight = 10
+    [[languages.nl.menus.main]]
+      name = "Over ons"
+      pageRef = "/over-ons"
+      weight = 30
