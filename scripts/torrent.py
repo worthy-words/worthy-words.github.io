@@ -175,6 +175,10 @@ Kaustades on ka lihttekst (.txt) ja algne Markdown-fail (.md).
 CONAS É A LÉAMH: oscail fillteán na teanga agus déchliceáil ar an gcomhad .html.
 Osclaíonn sé in aon bhrabhsálaí agus oibríonn sé gan idirlíon.
 Tá gnáth-théacs (.txt) agus an bunchomhad Markdown (.md) sna fillteáin freisin.
+
+KIF TAQRA: iftaħ il-folder tal-lingwa u agħfas darbtejn fuq il-fajl .html.
+Jinfetaħ fi kwalunkwe browser u jaħdem mingħajr internet.
+Fil-folders hemm ukoll test sempliċi (.txt) u l-fajl Markdown oriġinali (.md).
 """
 
 

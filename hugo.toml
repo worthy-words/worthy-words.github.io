@@ -621,3 +621,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Fúinn"
       pageRef = "/fuinn"
       weight = 30
+  [languages.mt]
+    languageCode = "mt"
+    languageName = "Malti"
+    contentDir = "content/mt"
+    languageDirection = "ltr"
+    weight = 29
+    [languages.mt.params]
+      beskrivelse = "It-testi tal-Bibbja, moqrija fil-lingwi tagħhom stess."
+    [[languages.mt.menus.main]]
+      name = "Dar"
+      pageRef = "/"
+      weight = 1
+    [[languages.mt.menus.main]]
+      name = "Artikli"
+      pageRef = "/artikli"
+      weight = 10
+    [[languages.mt.menus.main]]
+      name = "Dwarna"
+      pageRef = "/dwarna"
+      weight = 30
