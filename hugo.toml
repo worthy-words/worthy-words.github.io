@@ -641,3 +641,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Dwarna"
       pageRef = "/dwarna"
       weight = 30
+  [languages.fil]
+    languageCode = "tl"
+    languageName = "Tagalog"
+    contentDir = "content/fil"
+    languageDirection = "ltr"
+    weight = 30
+    [languages.fil.params]
+      beskrivelse = "Ang mga teksto ng Biblia, na binasa sa sarili nilang mga wika."
+    [[languages.fil.menus.main]]
+      name = "Simula"
+      pageRef = "/"
+      weight = 1
+    [[languages.fil.menus.main]]
+      name = "Mga\u00a0Artikulo"
+      pageRef = "/mga-artikulo"
+      weight = 10
+    [[languages.fil.menus.main]]
+      name = "Tungkol\u00a0sa\u00a0amin"
+      pageRef = "/tungkol-sa-amin"
+      weight = 30

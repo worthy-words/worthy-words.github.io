@@ -179,6 +179,10 @@ Tá gnáth-théacs (.txt) agus an bunchomhad Markdown (.md) sna fillteáin freis
 KIF TAQRA: iftaħ il-folder tal-lingwa u agħfas darbtejn fuq il-fajl .html.
 Jinfetaħ fi kwalunkwe browser u jaħdem mingħajr internet.
 Fil-folders hemm ukoll test sempliċi (.txt) u l-fajl Markdown oriġinali (.md).
+
+PAANO BASAHIN: buksan ang folder ng wika at i-double-click ang .html file.
+Bumubukas ito sa anumang browser at gumagana kahit walang internet.
+Nasa mga folder din ang payak na teksto (.txt) at ang orihinal na Markdown file (.md).
 """
 
 
