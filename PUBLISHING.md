@@ -34,6 +34,7 @@ This guide is for anyone who publishes on the site: a person using GitHub in a b
 | Slovak | `content/sk/` | `/sk/` | `content/sk/clanky/` | `content/sk/o-nas/index.md` |
 | Bulgarian | `content/bg/` | `/bg/` | `content/bg/statii/` | `content/bg/za-nas/index.md` |
 | Croatian | `content/hr/` | `/hr/` | `content/hr/clanci/` | `content/hr/o-nama/index.md` |
+| Lithuanian | `content/lt/` | `/lt/` | `content/lt/straipsniai/` | `content/lt/apie-mus/index.md` |
 
 - The root address `/` sends readers to the default language.
 - Every page has one language button in the top right (a globe and the current language). It opens a list of the languages. Each one goes to the same page in that language when a translation exists, and to that language's front page when it does not. The button is plain HTML (`<details>`), so it works without JavaScript, and it lists new languages automatically.

@@ -155,6 +155,10 @@ V priečinkoch je aj čistý text (.txt) a pôvodný súbor Markdown (.md).
 UPUTE ZA ČITANJE: otvorite mapu nekog jezika i dvaput kliknite na datoteku .html.
 Otvara se u bilo kojem pregledniku i radi bez interneta.
 U mapama je i čisti tekst (.txt) i izvorna datoteka Markdown (.md).
+
+SKAITYMO NURODYMAI: atidarykite kalbos aplanką ir dukart spustelėkite .html failą.
+Jis atsidaro bet kurioje naršyklėje ir veikia be interneto.
+Aplankuose taip pat yra paprastas tekstas (.txt) ir originalus Markdown failas (.md).
 """
 
 

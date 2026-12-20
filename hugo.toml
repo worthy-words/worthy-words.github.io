@@ -517,3 +517,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "O\u00a0nama"
       pageRef = "/o-nama"
       weight = 30
+  [languages.lt]
+    languageCode = "lt"
+    languageName = "Lietuvių"
+    contentDir = "content/lt"
+    languageDirection = "ltr"
+    weight = 24
+    [languages.lt.params]
+      beskrivelse = "Biblijos tekstai, skaitomi jų pačių kalbomis."
+    [[languages.lt.menus.main]]
+      name = "Pradžia"
+      pageRef = "/"
+      weight = 1
+    [[languages.lt.menus.main]]
+      name = "Straipsniai"
+      pageRef = "/straipsniai"
+      weight = 10
+    [[languages.lt.menus.main]]
+      name = "Apie\u00a0mus"
+      pageRef = "/apie-mus"
+      weight = 30
