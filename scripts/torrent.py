@@ -71,6 +71,11 @@ Las carpetas tienen también texto plano (.txt) y el original en Markdown (.md).
 阅读方法：打开一个语言文件夹，双击 .html 文件。
 任何浏览器都能打开，不上网也可以阅读。
 文件夹里还有纯文本（.txt）和 Markdown 原文（.md）。
+
+
+COMO LER: abra a pasta de um idioma e clique duas vezes no arquivo .html.
+Ele abre em qualquer navegador e funciona sem internet.
+As pastas também têm texto simples (.txt) e o original em Markdown (.md).
 """
 
 

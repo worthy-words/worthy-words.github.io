@@ -165,3 +165,24 @@ enableRobotsTXT = true
       name = "关于"
       pageRef = "/guanyu"
       weight = 30
+
+  [languages.pt-br]
+    languageCode = "pt-BR"
+    languageName = "Português (Brasil)"
+    contentDir = "content/pt-br"
+    languageDirection = "ltr"
+    weight = 6
+    [languages.pt-br.params]
+      beskrivelse = "Textos bíblicos, lidos em suas próprias línguas."
+    [[languages.pt-br.menus.main]]
+      name = "Início"
+      pageRef = "/"
+      weight = 1
+    [[languages.pt-br.menus.main]]
+      name = "Artigos"
+      pageRef = "/artigos"
+      weight = 10
+    [[languages.pt-br.menus.main]]
+      name = "Sobre"
+      pageRef = "/sobre"
+      weight = 30
