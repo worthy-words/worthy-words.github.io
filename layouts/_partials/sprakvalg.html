@@ -9,7 +9,8 @@
 {{- $koder := slice site.Language.Lang -}}
 {{- range site.Params.mestBrukte }}{{ if not (in $koder .) }}{{ $koder = $koder | append . }}{{ end }}{{ end -}}
 {{- $fest := slice -}}
-{{- range $koder }}{{ $k := . }}{{ range site.Sites }}{{ if eq .Language.Lang $k }}{{ $fest = $fest | append . }}{{ end }}{{ end }}{{ end -}}
+{{- $aktive := partial "sprak-aktive.html" . -}}
+{{- range $koder }}{{ $k := . }}{{ range $aktive }}{{ if eq .Language.Lang $k }}{{ $fest = $fest | append . }}{{ end }}{{ end }}{{ end -}}
 <details class="sprak">
   <summary aria-label="{{ i18n "language" }}: {{ site.Language.LanguageName }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9M12 3C9.5 5.5 8.2 8.5 8.2 12s1.3 6.5 3.8 9"/></svg> <span class="sprak-navn">{{ site.Language.LanguageName }}</span></summary>
   <div class="sprak-panel">
@@ -19,7 +20,7 @@
     <ul class="sprak-fest" aria-labelledby="sprak-fest">
     {{- range $fest }}{{ partial "sprak-rad.html" (dict "site" . "side" $side) }}{{ end }}
     </ul>
-    <p class="sprak-gruppe" id="sprak-alle">{{ i18n "allLanguages" }} ({{ len site.Sites }})</p>
+    <p class="sprak-gruppe" id="sprak-alle">{{ i18n "allLanguages" }} ({{ len $aktive }})</p>
     <ul class="sprak-alle" aria-labelledby="sprak-alle">
     {{- range partial "sprak-sortert.html" . }}{{ partial "sprak-rad.html" (dict "site" . "side" $side) }}{{ end }}
       <li class="sprak-ingen" hidden>{{ i18n "noLanguage" }}</li>
