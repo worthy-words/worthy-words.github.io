@@ -167,6 +167,10 @@ V mapah sta tudi navadno besedilo (.txt) in izvorna datoteka Markdown (.md).
 LASĪŠANAS NORĀDĪJUMI: atveriet valodas mapi un divreiz noklikšķiniet uz .html faila.
 Tas atveras jebkurā pārlūkprogrammā un darbojas bez interneta.
 Mapēs ir arī vienkāršs teksts (.txt) un oriģinālais Markdown fails (.md).
+
+LUGEMISJUHEND: ava keele kaust ja tee .html-failil topeltklõps.
+See avaneb igas brauseris ja töötab ilma internetita.
+Kaustades on ka lihttekst (.txt) ja algne Markdown-fail (.md).
 """
 
 

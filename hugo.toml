@@ -579,3 +579,24 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Par\u00a0mums"
       pageRef = "/par-mums"
       weight = 30
+
+  [languages.et]
+    languageCode = "et"
+    languageName = "Eesti"
+    contentDir = "content/et"
+    languageDirection = "ltr"
+    weight = 27
+    [languages.et.params]
+      beskrivelse = "Piibli tekstid, loetuna nende endi keeltes."
+    [[languages.et.menus.main]]
+      name = "Avaleht"
+      pageRef = "/"
+      weight = 1
+    [[languages.et.menus.main]]
+      name = "Artiklid"
+      pageRef = "/artiklid"
+      weight = 10
+    [[languages.et.menus.main]]
+      name = "Meist"
+      pageRef = "/meist"
+      weight = 30
