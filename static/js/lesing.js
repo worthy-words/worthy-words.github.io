@@ -10,6 +10,21 @@
   /* ---------- appearance: automatic, light, dark or high contrast (every page) ---------- */
   function lagret(k) { try { return localStorage.getItem('ww-' + k); } catch (e) { return null; } }
   function lagre(k, v) { try { localStorage.setItem('ww-' + k, v); } catch (e) {} }
+
+  /* ---------- the reader's language: remembered for the next visit ---------- */
+  // The site's root (layouts/alias.html) lists the languages in data-sprak and sends readers to the
+  // default language. A reader who once chose another language in the language button goes there instead.
+  // The choice is kept only in the reader's own browser (localStorage "ww-sprak").
+  var sprakene = doc.getAttribute('data-sprak');
+  if (sprakene) {
+    var valgt = lagret('sprak');
+    if (valgt && sprakene.split(' ').indexOf(valgt) >= 0) location.replace('./' + valgt + '/');
+    return;
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-lang]');
+    if (a) lagre('sprak', a.getAttribute('data-lang'));
+  });
   function settTema(v) {
     if (v === 'lys' || v === 'mork' || v === 'kontrast') doc.setAttribute('data-tema', v);
     else doc.removeAttribute('data-tema');

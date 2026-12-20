@@ -1,0 +1,18 @@
+{{- /* Omdirigeringsside (alias). Roten av nettstedet sender leseren til standardspråket (engelsk),
+       men lesing.js sender en leser som har valgt et annet språk i språkknappen, til det språket
+       (valget huskes bare i leserens egen nettleser, localStorage "ww-sprak"). Uten skriptet: standardspråket. */ -}}
+{{- $rot := not .Page -}}{{/* bare rotens omdirigering har ingen side */}}
+{{- $koder := slice }}{{ range site.Sites }}{{ $koder = $koder | append .Language.Lang }}{{ end -}}
+<!DOCTYPE html>
+<html lang="{{ site.Language.LanguageCode }}"{{ if $rot }} data-sprak="{{ delimit $koder " " }}"{{ end }}>
+<head>
+<title>{{ .Permalink }}</title>
+<link rel="canonical" href="{{ .Permalink }}">
+<meta charset="utf-8">
+{{- if $rot }}
+<script src="{{ "js/lesing.js" | relURL }}?v={{ substr (readFile "static/js/lesing.js" | md5) 0 8 }}"></script>
+{{- end }}
+<meta http-equiv="refresh" content="0; url={{ .Permalink }}">
+</head>
+<body><p><a href="{{ .Permalink }}">{{ .Permalink }}</a></p></body>
+</html>
