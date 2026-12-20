@@ -497,3 +497,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "За\u00a0нас"
       pageRef = "/za-nas"
       weight = 30
+  [languages.hr]
+    languageCode = "hr"
+    languageName = "Hrvatski"
+    contentDir = "content/hr"
+    languageDirection = "ltr"
+    weight = 23
+    [languages.hr.params]
+      beskrivelse = "Biblijski tekstovi čitani na svojim vlastitim jezicima."
+    [[languages.hr.menus.main]]
+      name = "Početna"
+      pageRef = "/"
+      weight = 1
+    [[languages.hr.menus.main]]
+      name = "Članci"
+      pageRef = "/clanci"
+      weight = 10
+    [[languages.hr.menus.main]]
+      name = "O\u00a0nama"
+      pageRef = "/o-nama"
+      weight = 30

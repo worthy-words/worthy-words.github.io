@@ -151,6 +151,10 @@ V priečinkoch je aj čistý text (.txt) a pôvodný súbor Markdown (.md).
 УКАЗАНИЯ ЗА ЧЕТЕНЕ: отворете папката на някой език и щракнете два пъти върху файла .html.
 Той се отваря във всеки браузър и работи без интернет.
 В папките има и чист текст (.txt) и оригиналния файл Markdown (.md).
+
+UPUTE ZA ČITANJE: otvorite mapu nekog jezika i dvaput kliknite na datoteku .html.
+Otvara se u bilo kojem pregledniku i radi bez interneta.
+U mapama je i čisti tekst (.txt) i izvorna datoteka Markdown (.md).
 """
 
 
