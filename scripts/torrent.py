@@ -187,6 +187,10 @@ Nasa mga folder din ang payak na teksto (.txt) at ang orihinal na Markdown file 
 እንዴት እንደሚነበብ፦ የቋንቋውን አቃፊ ይክፈቱና የ.html ፋይሉን ሁለት ጊዜ ይጫኑ።
 በማንኛውም አሳሽ ይከፈታል፤ ያለ ኢንተርኔትም ይሠራል።
 በአቃፊዎቹ ውስጥ ቀላል ጽሑፍ (.txt) እና የመጀመሪያው የMarkdown ፋይል (.md) ደግሞ አሉ።
+
+JINSI YA KUSOMA: fungua folda ya lugha na ubofye mara mbili faili la .html.
+Linafunguka katika kivinjari chochote na linafanya kazi hata bila intaneti.
+Katika folda kuna pia maandishi ya kawaida (.txt) na faili la asili la Markdown (.md).
 """
 
 

@@ -682,3 +682,24 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "ስለ\u00a0እኛ"
       pageRef = "/sile-egna"
       weight = 30
+
+  [languages.sw]
+    languageCode = "sw"
+    languageName = "Kiswahili"
+    contentDir = "content/sw"
+    languageDirection = "ltr"
+    weight = 32
+    [languages.sw.params]
+      beskrivelse = "Maandiko ya Biblia, yakisomwa katika lugha zao wenyewe."
+    [[languages.sw.menus.main]]
+      name = "Nyumbani"
+      pageRef = "/"
+      weight = 1
+    [[languages.sw.menus.main]]
+      name = "Makala"
+      pageRef = "/makala"
+      weight = 10
+    [[languages.sw.menus.main]]
+      name = "Kuhusu\u00a0sisi"
+      pageRef = "/kuhusu-sisi"
+      weight = 30
