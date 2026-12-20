@@ -276,8 +276,8 @@ def standalone(html, page_url, built):
     def inline_js(m):
         js = open(os.path.join(built, 'js', 'lesing.js'), encoding='utf-8').read()
         return "<script>\ndocument.addEventListener('DOMContentLoaded', function () {\n" + js + "\n});\n</script>"
-    html = re.sub(r'<link rel="stylesheet" href="[^"]*css/side\.css">', inline_css, html)
-    html = re.sub(r'<script src="[^"]*js/lesing\.js" defer></script>', inline_js, html)
+    html = re.sub(r'<link rel="stylesheet" href="[^"]*css/side\.css(?:\?v=[0-9a-f]+)?">', inline_css, html)   # ?v= is the cache-busting hash
+    html = re.sub(r'<script src="[^"]*js/lesing\.js(?:\?v=[0-9a-f]+)?" defer></script>', inline_js, html)
     def absolute(m):
         attr, url = m.group(1), m.group(2)
         if url.startswith(('#', 'http:', 'https:', 'mailto:', 'data:')):
