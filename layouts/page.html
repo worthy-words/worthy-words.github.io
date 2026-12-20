@@ -52,7 +52,7 @@
 <p class="tom">{{ i18n "scriptureHint" }}</p>
 {{ $l := site.Language.Lang }}{{ $hk := printf "html_%s" $l }}{{ $kk := printf "kilder_%s" $l }}
 {{ range .vers }}
-<section class="vers" id="{{ .id }}"><h2>{{ or (index . $l) .en }}</h2>{{ or (index . $hk) .html | safeHTML }}</section>
+<section class="vers" id="{{ .id }}"><h2>{{ or (index . (printf "navn_%s" $l)) (index . $l) .en }}</h2>{{ or (index . $hk) .html | safeHTML }}</section>
 {{ end }}
 <details class="kilder"><summary>{{ i18n "aboutTexts" }}</summary><p>{{ or (index . $kk) .kilder }}</p></details>
 </aside>
