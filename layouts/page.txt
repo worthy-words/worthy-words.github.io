@@ -13,6 +13,7 @@
 {{ end }}
 {{ with .Params.forfatter }}{{ i18n "by" }} {{ . }}
 {{ end }}{{ with .Params.versjon }}{{ i18n "version" }} {{ . }} · {{ end }}{{ .Date.Format "2006-01-02" }}
-{{ .Permalink }}
-
+{{ partial "hel-adresse.html" .RelPermalink }}
+{{ with site.Params.lisens }}{{ i18n "license" }}: {{ . }} ({{ site.Params.lisensURL }})
+{{ end }}
 {{ trim $c "\n " }}
