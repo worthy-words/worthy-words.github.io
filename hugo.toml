@@ -377,3 +377,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Rólunk"
       pageRef = "/rolunk"
       weight = 30
+  [languages.el]
+    languageCode = "el"
+    languageName = "Ελληνικά"
+    contentDir = "content/el"
+    languageDirection = "ltr"
+    weight = 17
+    [languages.el.params]
+      beskrivelse = "Βιβλικά κείμενα διαβασμένα στη δική τους γλώσσα."
+    [[languages.el.menus.main]]
+      name = "Αρχική"
+      pageRef = "/"
+      weight = 1
+    [[languages.el.menus.main]]
+      name = "Άρθρα"
+      pageRef = "/arthra"
+      weight = 10
+    [[languages.el.menus.main]]
+      name = "Σχετικά"
+      pageRef = "/schetika"
+      weight = 30
