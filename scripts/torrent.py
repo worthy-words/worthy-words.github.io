@@ -216,6 +216,10 @@ Di dalam folder juga ada teks polos (.txt) dan berkas Markdown asli (.md).
 طريقة القراءة: افتح مجلّد اللغة وانقر نقرًا مزدوجًا على ملف ‎.html.
 يفتح في أي متصفّح ويعمل بلا إنترنت.
 في المجلّدات أيضًا نص عادي (‎.txt) وملف Markdown الأصلي (‎.md).
+
+Mmene mungawerengere: tsegulani foda ya chiyankhulo ndipo dinani kawiri pa fayilo ya .html.
+Imatseguka mu msakatuli uliwonse ndipo imagwira ntchito popanda intaneti.
+Mʼmafodawo mulinso malemba okha (.txt) ndi fayilo yoyambirira ya Markdown (.md).
 """
 
 

@@ -829,3 +829,22 @@ enableRobotsTXT = true
       name = "من\u00a0نحن"
       pageRef = "/man-nahnu"
       weight = 30
+  [languages.ny]
+    languageCode = "ny"
+    languageName = "Chichewa"
+    contentDir = "content/ny"
+    weight = 39
+    [languages.ny.params]
+      beskrivelse = "Malemba a mʼBaibulo, owerengedwa mʼziyankhulo zawo zomwe."
+    [[languages.ny.menus.main]]
+      name = "Kunyumba"
+      pageRef = "/"
+      weight = 1
+    [[languages.ny.menus.main]]
+      name = "Nkhani"
+      pageRef = "/nkhani"
+      weight = 10
+    [[languages.ny.menus.main]]
+      name = "Za\u00a0ife"
+      pageRef = "/za-ife"
+      weight = 30
