@@ -191,6 +191,10 @@ Nasa mga folder din ang payak na teksto (.txt) at ang orihinal na Markdown file 
 JINSI YA KUSOMA: fungua folda ya lugha na ubofye mara mbili faili la .html.
 Linafunguka katika kivinjari chochote na linafanya kazi hata bila intaneti.
 Katika folda kuna pia maandishi ya kawaida (.txt) na faili la asili la Markdown (.md).
+
+پڑھنے کا طریقہ: زبان کا فولڈر کھولیں اور .html فائل پر دو بار کلک کریں۔
+یہ کسی بھی براؤزر میں کھلتی ہے اور انٹرنیٹ کے بغیر بھی کام کرتی ہے۔
+فولڈروں میں سادہ متن (.txt) اور اصل Markdown فائل (.md) بھی موجود ہیں۔
 """
 
 

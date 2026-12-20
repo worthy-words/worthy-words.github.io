@@ -183,7 +183,8 @@ main { padding-top: 1.4rem; }
 .om-artikkel { background: var(--flate); }
 :focus-visible { outline: 2px solid var(--lenke); outline-offset: 2px; }
 /* Scripts beyond Latin, Greek and Hebrew: the reader's own fonts, no downloads */
-:lang(ar), :lang(fa), :lang(ur) { font-family: "Noto Naskh Arabic", "Amiri", "Scheherazade New", "Segoe UI", Tahoma, var(--serif); line-height: 1.9; }
+:lang(ar), :lang(fa) { font-family: "Noto Naskh Arabic", "Amiri", "Scheherazade New", "Segoe UI", Tahoma, var(--serif); line-height: 1.9; }
+:lang(ur) { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", "Noto Naskh Arabic", Tahoma, var(--serif); line-height: 2.2; }
 :lang(syr) { font-family: "Noto Sans Syriac", "Estrangelo Edessa", var(--serif); }
 :lang(gez), :lang(am), :lang(ti) { font-family: "Noto Serif Ethiopic", "Abyssinica SIL", "Nyala", var(--serif); }
 :lang(cop) { font-family: "Noto Sans Coptic", "Antinoou", var(--serif); }

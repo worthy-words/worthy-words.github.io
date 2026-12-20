@@ -703,3 +703,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Kuhusu\u00a0sisi"
       pageRef = "/kuhusu-sisi"
       weight = 30
+  [languages.ur]
+    languageCode = "ur"
+    languageName = "اردو"
+    contentDir = "content/ur"
+    languageDirection = "rtl"
+    weight = 33
+    [languages.ur.params]
+      beskrivelse = "بائبل کے متون، اپنی ہی زبانوں میں پڑھے جائیں۔"
+    [[languages.ur.menus.main]]
+      name = "سرورق"
+      pageRef = "/"
+      weight = 1
+    [[languages.ur.menus.main]]
+      name = "مضامین"
+      pageRef = "/mazamin"
+      weight = 10
+    [[languages.ur.menus.main]]
+      name = "ہمارے\u00a0بارے\u00a0میں"
+      pageRef = "/hamare-bare-mein"
+      weight = 30
