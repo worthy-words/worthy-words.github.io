@@ -147,6 +147,10 @@ Mapperne indeholder også ren tekst (.txt) og den originale Markdown-fil (.md).
 NÁVOD NA ČÍTANIE: otvorte priečinok niektorého jazyka a dvakrát kliknite na súbor .html.
 Otvorí sa v ľubovoľnom prehliadači a funguje bez internetu.
 V priečinkoch je aj čistý text (.txt) a pôvodný súbor Markdown (.md).
+
+УКАЗАНИЯ ЗА ЧЕТЕНЕ: отворете папката на някой език и щракнете два пъти върху файла .html.
+Той се отваря във всеки браузър и работи без интернет.
+В папките има и чист текст (.txt) и оригиналния файл Markdown (.md).
 """
 
 

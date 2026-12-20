@@ -477,3 +477,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "O\u00a0nás"
       pageRef = "/o-nas"
       weight = 30
+  [languages.bg]
+    languageCode = "bg"
+    languageName = "Български"
+    contentDir = "content/bg"
+    languageDirection = "ltr"
+    weight = 22
+    [languages.bg.params]
+      beskrivelse = "Библейските текстове, четени на собствените си езици."
+    [[languages.bg.menus.main]]
+      name = "Начало"
+      pageRef = "/"
+      weight = 1
+    [[languages.bg.menus.main]]
+      name = "Статии"
+      pageRef = "/statii"
+      weight = 10
+    [[languages.bg.menus.main]]
+      name = "За\u00a0нас"
+      pageRef = "/za-nas"
+      weight = 30
