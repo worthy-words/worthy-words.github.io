@@ -14,10 +14,11 @@ disableHugoGeneratorInject = true
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
 
-# Ingen RSS, sitemap eller taksonomier: de krever absolutte adresser
-# eller gir sider vi ikke trenger ennå.
 hasCJKLanguage = true
-disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
+# Ingen taksonomier ennå. RSS, sitemap og robots.txt lages av egne maler i layouts/
+# som bygger hele adresser fra params.adresse, så speil (baseURL "/") fortsatt virker.
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
 
 [params]
   # Versjon for sider som ikke har egen «versjon» i forsiden av filen.
@@ -27,6 +28,13 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
   # Offentlig adresse og kort navn (brukes i torrent-pakker og verktøy).
   adresse = "https://worthy-words.github.io/"
   kortnavn = "worthy-words"
+  # Lisens for tekstene (Tronds valg 20. desember 2026). Navn og adresse står her;
+  # setningen rundt står i i18n/<språk>.toml (license, licenseText).
+  lisens = "CC BY-SA 4.0"
+  lisensURL = "https://creativecommons.org/licenses/by-sa/4.0/"
+  # IndexNow: offentlig nøkkel (ikke hemmelig). Fila static/<nøkkel>.txt beviser at nøkkelen hører til siden.
+  # scripts/varsle.py sender adressene til søkemotorene etter hver publisering.
+  indexnow = "73cd28449388e351262fc8f60f3d89e8"
 
 [markup.goldmark.renderer]
   # På, slik at hebraisk og gresk kan merkes med lang og dir (høyre-til-venstre)
@@ -47,6 +55,8 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
   notAlternative = true
 
 [outputs]
+  home = ["html", "rss"]
+  section = ["html"]
   page = ["html", "txt"]
 
 [markup.goldmark.parser.attribute]
