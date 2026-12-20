@@ -3,10 +3,11 @@ title: "Hvorfor skulle en kjærlig Gud tillate ondskap for en kort tid?"
 description: "En livslang bibellesers svar fra Bibelen selv"
 date: 2026-12-20
 lastmod: 2026-12-20
-versjon: "1"
+versjon: "1.01"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
+aliases: ["/no/artikler/hvorfor-en-kjaerlig-gud-tillater-det-onde-for-en-kort-tid/", "/no/artikler/hvorfor-skulle-en-kjaerlig-gud-tillate-ondskap/"]
 forfatter: "Theophilus Reader"
 ---
 
@@ -49,6 +50,3 @@ Jesus lovte sin «lille hjord» ([Lukas 12:32](#ref-Luke-12-32-12-32)) del i sin
 Ondskapen og alle som klamrer seg til den, skal fjernes for alltid — den «annen død», en fullstendig slutt, ikke endeløs pine, for «de døde vet slett ingen ting» ([Forkynneren 9:5](#ref-Ecclesiastes-9-5-9-5); [Åpenbaringen 20:14](#ref-Revelation-of-John-20-14-20-14)). «Han skal tørke bort hver tåre fra deres øyne, og døden skal ikke være mer» ([Åpenbaringen 21:4](#ref-Revelation-of-John-21-4-21-4)). Det greske kaller denne skapelsen <span lang="grc">καινός</span> — ny ikke bare i tid, men i art.
 
 Dette er altså svaret jeg har funnet. Gud skapte ikke ondskapen, bruker den ikke, og har aldri sluttet fred med den. Han har tillatt den for en begrenset tid fordi kjærlighet krevde frihet, fordi spørsmålet som ble reist i Eden — og stilt på nytt av Job og Habakkuk — krevde et ærlig, ikke-tvunget svar, og fordi en redning som er hans navn verdig, krevde en ekte løsepenge og reell forberedelse. Hver side i Skriften forteller meg at ventetiden snart er over — og at den Gud som ga seg selv navnet «Jeg vil bli det jeg vil bli», vil bli, for hele sitt skaperverk, nøyaktig det han har lovet: en Far hjemme blant sine barn, med sin Sønn regjerende inntil hver fiende, også døden selv, er gjort til intet ([1. Korinter 15:25-26](#ref-I-Corinthians-15-25-15-26)). Begge to tilkommer min dypeste respekt, og mitt håp.
-
-
-*Beslektet artikkel: [Hvorfor en kjærlig Gud tillater det onde for en kort tid](/no/artikler/hvorfor-en-kjaerlig-gud-tillater-det-onde-for-en-kort-tid/), om det samme spørsmålet.*
