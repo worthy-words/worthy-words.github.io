@@ -85,6 +85,11 @@ As pastas também têm texto simples (.txt) e o original em Markdown (.md).
 SO LESEN SIE: Öffnen Sie den Ordner einer Sprache und doppelklicken Sie auf die .html-Datei.
 Sie öffnet sich in jedem Browser und funktioniert ohne Internet.
 Die Ordner enthalten auch reinen Text (.txt) und das Original in Markdown (.md).
+
+
+COMMENT LIRE : ouvrez le dossier d’une langue et double-cliquez sur le fichier .html.
+Il s’ouvre dans n’importe quel navigateur et fonctionne sans internet.
+Les dossiers contiennent aussi le texte brut (.txt) et l’original en Markdown (.md).
 """
 
 
