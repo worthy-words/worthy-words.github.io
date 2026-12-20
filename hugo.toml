@@ -790,3 +790,22 @@ enableRobotsTXT = true
       name = "このサイトについて"
       pageRef = "/watashitachi-ni-tsuite"
       weight = 30
+  [languages.id]
+    languageCode = "id"
+    languageName = "Bahasa Indonesia"
+    contentDir = "content/id"
+    weight = 37
+    [languages.id.params]
+      beskrivelse = "Teks-teks Alkitab, dibaca dalam bahasa aslinya."
+    [[languages.id.menus.main]]
+      name = "Beranda"
+      pageRef = "/"
+      weight = 1
+    [[languages.id.menus.main]]
+      name = "Artikel"
+      pageRef = "/artikel"
+      weight = 10
+    [[languages.id.menus.main]]
+      name = "Tentang\u00a0kami"
+      pageRef = "/tentang-kami"
+      weight = 30

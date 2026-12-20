@@ -208,6 +208,10 @@ Klasörlerde düz metin (.txt) ve özgün Markdown dosyası (.md) da vardır.
 読み方：言語のフォルダーを開き、.html ファイルをダブルクリックしてください。
 どのブラウザでも開き、インターネットがなくても動きます。
 フォルダーにはプレーンテキスト（.txt）と元の Markdown ファイル（.md）もあります。
+
+Cara membaca: buka folder bahasa dan klik dua kali berkas .html.
+Berkas itu terbuka di peramban mana pun dan berfungsi tanpa internet.
+Di dalam folder juga ada teks polos (.txt) dan berkas Markdown asli (.md).
 """
 
 
