@@ -1,5 +1,7 @@
 mainMenu = "Hlavná ponuka"
 language = "Jazyk"
+findLanguage = "Nájsť jazyk"
+noLanguage = "Žiadny jazyk sa nenašiel"
 articles = "Články"
 noArticles = "Zatiaľ tu nie sú žiadne články."
 letters = "Otvorené listy"

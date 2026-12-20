@@ -1,5 +1,7 @@
 mainMenu = "Huvudmeny"
 language = "Språk"
+findLanguage = "Hitta ett språk"
+noLanguage = "Inget språk hittades"
 articles = "Artiklar"
 noArticles = "Här finns inga artiklar ännu."
 letters = "Öppna brev"

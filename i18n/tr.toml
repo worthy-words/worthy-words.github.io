@@ -1,5 +1,7 @@
 mainMenu = "Ana menü"
 language = "Dil"
+findLanguage = "Dil ara"
+noLanguage = "Dil bulunamadı"
 articles = "Makaleler"
 noArticles = "Burada henüz makale yok."
 letters = "Açık mektuplar"

@@ -1,5 +1,7 @@
 mainMenu = "主菜单"
 language = "语言"
+findLanguage = "查找语言"
+noLanguage = "未找到语言"
 articles = "文章"
 noArticles = "还没有文章。"
 letters = "公开信"

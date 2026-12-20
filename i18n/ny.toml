@@ -1,5 +1,7 @@
 mainMenu = "Menyu yaikulu"
 language = "Chiyankhulo"
+findLanguage = "Pezani chilankhulo"
+noLanguage = "Palibe chilankhulo chapezeka"
 articles = "Nkhani"
 noArticles = "Palibe nkhani pano panopa."
 letters = "Makalata otseguka"

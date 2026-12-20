@@ -1,5 +1,7 @@
 mainMenu = "ዋና ምናሌ"
 language = "ቋንቋ"
+findLanguage = "ቋንቋ ይፈልጉ"
+noLanguage = "ምንም ቋንቋ አልተገኘም"
 articles = "ጽሑፎች"
 noArticles = "እዚህ ገና ጽሑፎች የሉም።"
 letters = "ግልጽ ደብዳቤዎች"

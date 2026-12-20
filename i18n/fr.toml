@@ -1,5 +1,7 @@
 mainMenu = "Menu principal"
 language = "Langue"
+findLanguage = "Chercher une langue"
+noLanguage = "Aucune langue trouvée"
 articles = "Articles"
 noArticles = "Pas encore d’articles."
 letters = "Lettres ouvertes"

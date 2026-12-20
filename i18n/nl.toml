@@ -1,5 +1,7 @@
 mainMenu = "Hoofdmenu"
 language = "Taal"
+findLanguage = "Zoek een taal"
+noLanguage = "Geen taal gevonden"
 articles = "Artikelen"
 noArticles = "Er zijn nog geen artikelen."
 letters = "Open brieven"

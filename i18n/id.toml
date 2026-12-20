@@ -1,5 +1,7 @@
 mainMenu = "Menu utama"
 language = "Bahasa"
+findLanguage = "Cari bahasa"
+noLanguage = "Bahasa tidak ditemukan"
 articles = "Artikel"
 noArticles = "Belum ada artikel di sini."
 letters = "Surat terbuka"

@@ -1,5 +1,7 @@
 mainMenu = "Menyu kuu"
 language = "Lugha"
+findLanguage = "Tafuta lugha"
+noLanguage = "Hakuna lugha iliyopatikana"
 articles = "Makala"
 noArticles = "Bado hakuna makala hapa."
 letters = "Barua za wazi"

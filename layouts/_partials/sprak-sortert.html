@@ -1,0 +1,10 @@
+{{- /* Alle språk sortert alfabetisk etter språknavnet skrevet med latinske bokstaver (params.latin i hugo.toml),
+       slik at én liste har én rekkefølge uansett skrift. Mangler params.latin, brukes språknavnet.
+       Gir tilbake en liste med site-objekter. */ -}}
+{{- $rader := slice -}}
+{{- range site.Sites -}}
+  {{- $rader = $rader | append (dict "nokkel" (lower (.Language.Params.latin | default .Language.LanguageName)) "site" .) -}}
+{{- end -}}
+{{- $ut := slice -}}
+{{- range sort $rader "nokkel" -}}{{- $ut = $ut | append .site -}}{{- end -}}
+{{- return $ut -}}

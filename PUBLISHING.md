@@ -52,7 +52,7 @@ This guide is for anyone who publishes on the site: a person using GitHub in a b
 | Nyanja (Chichewa) | `content/ny/` | `/ny/` | `content/ny/nkhani/` | `content/ny/za-ife/index.md` |
 
 - The root address `/` sends readers to the default language.
-- Every page has one language button in the top right (a globe and the current language). It opens a list of the languages. Each one goes to the same page in that language when a translation exists, and to that language's front page when it does not. The button is plain HTML (`<details>`), so it works without JavaScript, and it lists new languages automatically.
+- Every page has one language button in the top right (a globe and the current language). It opens a list of the languages. Each one goes to the same page in that language when a translation exists, and to that language's front page when it does not. The button is plain HTML (`<details>`), so it works without JavaScript, and it lists new languages automatically. The list is sorted alphabetically by the Latin form of each language name (`params.latin` in `hugo.toml`), so one order covers every script; the footer list uses the same order. Our reading script adds a search box at the top of the list: it finds a language by its own name, its Latin form, its English name (`params.engelsk`) or its code, with or without accents, and Enter opens the first one found. Without the script the box stays hidden and the whole list can be scrolled.
 - No external code, no external fonts, no tracking. Keep it that way. The only script is our own reading script for long articles (see below); every page must still work without it.
 - Every page also gets a plain-text copy, `index.txt`, linked as "Plain text" under the title. The Markdown in `content/` stays the human-readable master, so the site can be rebuilt anywhere.
 - The site is only for the owner's Bible articles and open Bible letters (letters on biblical themes, in the manner of the apostles' letters). Publish nothing else here.
@@ -78,7 +78,7 @@ All page formatting can change without touching the articles. The articles hold 
 The goal is every language on earth, so adding one needs words only, no code:
 
 1. Copy `i18n/en.toml` to `i18n/<code>.toml` and translate every value, including `months` (twelve names, comma separated) and `dateLayout` (D = day, M = month name, Y = year, e.g. `"D. M Y"`), and the `[readingTime]` forms.
-2. Add a `[languages.<code>]` block to `hugo.toml` (languageCode, languageName in its own language, contentDir, weight, `beskrivelse`, and its menu names and section paths).
+2. Add a `[languages.<code>]` block to `hugo.toml` (languageCode, languageName in its own language, contentDir, weight, `beskrivelse`, `latin` and `engelsk` for the language list, and its menu names and section paths).
 3. Create `content/<code>/` with `_index.md`, the articles section `_index.md` (with `cascade: kategori: "artikkel"`) and the about page.
 4. Scripture panel text in that language: a public-domain Bible in that language in `data/skrift/*.json`, with links on to several Bibles in that language. Each verse entry carries `<code>` (the label), `html_<code>` (the panel text) and the file carries `kilder_<code>` (the note on sources); `layouts/page.html` picks them by the page's language and falls back to English. The keys are made outside this repository by the owner's tools (`langdata.py`).
 5. Translate the articles, then publish all languages together.
@@ -177,7 +177,7 @@ The front page shows letters automatically once one exists.
 
 ## Adding a language
 
-1. Add a `[languages.xx]` block in `hugo.toml` with `languageCode`, `languageName`, `contentDir = "content/xx"`, `weight`, `params.beskrivelse` and the menus.
+1. Add a `[languages.xx]` block in `hugo.toml` with `languageCode`, `languageName`, `contentDir = "content/xx"`, `weight`, `params.beskrivelse`, `params.latin`, `params.engelsk` and the menus.
 2. Copy `i18n/en.toml` to `i18n/xx.toml` and translate every value.
 3. Create `content/xx/` with `_index.md`, the articles section `_index.md` (same `translationKey` and `cascade` as the others) and the About page.
 4. Give each translated article the same `translationKey` as its originals.

@@ -29,6 +29,67 @@
     });
   }
 
+  /* ---------- language button: type to find a language (every page) ---------- */
+  // The list itself is plain HTML in <details> and works without this script.
+  document.querySelectorAll('details.sprak').forEach(function (d) {
+    var boks = d.querySelector('.sprak-sok');
+    var felt = boks && boks.querySelector('input');
+    if (!felt) return;
+    var rader = [].slice.call(d.querySelectorAll('li[data-sok]'));
+    var ingen = d.querySelector('.sprak-ingen');
+    // lower case, accents removed: "cestina" finds "Čeština"
+    function enkel(t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+    rader.forEach(function (li) { li._sok = enkel(li.getAttribute('data-sok')); });
+    boks.hidden = false;
+    function filtrer() {
+      var q = enkel(felt.value.trim());
+      var treff = 0;
+      rader.forEach(function (li) {
+        var vis = !q || li._sok.indexOf(q) >= 0;
+        li.hidden = !vis;
+        if (vis) treff++;
+      });
+      ingen.hidden = treff > 0;
+      boks.classList.toggle('har-tekst', felt.value !== '');
+    }
+    felt.addEventListener('input', filtrer);
+    felt.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {              // Enter opens the first language found
+        e.preventDefault();
+        var a = d.querySelector('li[data-sok]:not([hidden]) a');
+        if (a) a.click();
+      } else if (e.key === 'Escape') {
+        d.open = false;
+        d.querySelector('summary').focus();
+      } else if (e.key === 'ArrowDown') {   // arrow keys move into the list
+        e.preventDefault();
+        var f = d.querySelector('li[data-sok]:not([hidden]) a');
+        if (f) f.focus();
+      }
+    });
+    d.addEventListener('keydown', function (e) {
+      if (e.target === felt || (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' && e.key !== 'Escape')) return;
+      if (e.key === 'Escape') { d.open = false; d.querySelector('summary').focus(); return; }
+      var lenker = [].slice.call(d.querySelectorAll('li[data-sok]:not([hidden]) a'));
+      var i = lenker.indexOf(document.activeElement);
+      if (i < 0) return;
+      e.preventDefault();
+      if (e.key === 'ArrowDown' && i < lenker.length - 1) lenker[i + 1].focus();
+      else if (e.key === 'ArrowUp') (i > 0 ? lenker[i - 1] : felt).focus();
+    });
+    d.addEventListener('toggle', function () {
+      if (d.open) {
+        felt.value = ''; filtrer();
+        // focus the search box only with a real keyboard/mouse, so phones don't pop up the keyboard at once
+        if (window.matchMedia('(pointer: fine)').matches) felt.focus();
+        var naa = d.querySelector('li [aria-current]');
+        if (naa) naa.scrollIntoView({ block: 'nearest' });
+      }
+    });
+    // a click outside closes the list
+    document.addEventListener('click', function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
+  });
+
   /* ---------- reading tools: only on long articles ---------- */
   var art = document.querySelector('article.lang-artikkel');
   var bar = document.querySelector('.verktoy');
