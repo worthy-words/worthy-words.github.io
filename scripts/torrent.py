@@ -200,6 +200,10 @@ Katika folda kuna pia maandishi ya kawaida (.txt) na faili la asili la Markdown 
 কীভাবে পড়বেন: ভাষার ফোল্ডারটি খুলুন এবং .html ফাইলে দুবার ক্লিক করুন।
 এটি যেকোনো ব্রাউজারে খোলে এবং ইন্টারনেট ছাড়াও কাজ করে।
 ফোল্ডারগুলিতে সাধারণ পাঠ (.txt) এবং মূল Markdown ফাইল (.md)-ও আছে।
+
+Nasıl okunur: dil klasörünü açın ve .html dosyasına çift tıklayın.
+Herhangi bir tarayıcıda açılır ve internet olmadan da çalışır.
+Klasörlerde düz metin (.txt) ve özgün Markdown dosyası (.md) da vardır.
 """
 
 
