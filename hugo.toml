@@ -600,3 +600,24 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Meist"
       pageRef = "/meist"
       weight = 30
+
+  [languages.ga]
+    languageCode = "ga"
+    languageName = "Gaeilge"
+    contentDir = "content/ga"
+    languageDirection = "ltr"
+    weight = 28
+    [languages.ga.params]
+      beskrivelse = "Téacsanna an Bhíobla, arna léamh ina dteangacha féin."
+    [[languages.ga.menus.main]]
+      name = "Baile"
+      pageRef = "/"
+      weight = 1
+    [[languages.ga.menus.main]]
+      name = "Ailt"
+      pageRef = "/ailt"
+      weight = 10
+    [[languages.ga.menus.main]]
+      name = "Fúinn"
+      pageRef = "/fuinn"
+      weight = 30

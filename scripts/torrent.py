@@ -171,6 +171,10 @@ Mapēs ir arī vienkāršs teksts (.txt) un oriģinālais Markdown fails (.md).
 LUGEMISJUHEND: ava keele kaust ja tee .html-failil topeltklõps.
 See avaneb igas brauseris ja töötab ilma internetita.
 Kaustades on ka lihttekst (.txt) ja algne Markdown-fail (.md).
+
+CONAS É A LÉAMH: oscail fillteán na teanga agus déchliceáil ar an gcomhad .html.
+Osclaíonn sé in aon bhrabhsálaí agus oibríonn sé gan idirlíon.
+Tá gnáth-théacs (.txt) agus an bunchomhad Markdown (.md) sna fillteáin freisin.
 """
 
 
