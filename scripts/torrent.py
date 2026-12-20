@@ -143,6 +143,10 @@ Kansioissa on myös pelkkä teksti (.txt) ja alkuperäinen Markdown-tiedosto (.m
 LÆSEVEJLEDNING: åbn mappen for et sprog, og dobbeltklik på .html-filen.
 Den åbner i en hvilken som helst browser og virker uden internetforbindelse.
 Mapperne indeholder også ren tekst (.txt) og den originale Markdown-fil (.md).
+
+NÁVOD NA ČÍTANIE: otvorte priečinok niektorého jazyka a dvakrát kliknite na súbor .html.
+Otvorí sa v ľubovoľnom prehliadači a funguje bez internetu.
+V priečinkoch je aj čistý text (.txt) a pôvodný súbor Markdown (.md).
 """
 
 

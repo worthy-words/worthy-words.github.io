@@ -457,3 +457,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Om\u00a0os"
       pageRef = "/om-os"
       weight = 30
+  [languages.sk]
+    languageCode = "sk"
+    languageName = "Slovenčina"
+    contentDir = "content/sk"
+    languageDirection = "ltr"
+    weight = 21
+    [languages.sk.params]
+      beskrivelse = "Biblické texty čítané v ich vlastných jazykoch."
+    [[languages.sk.menus.main]]
+      name = "Domov"
+      pageRef = "/"
+      weight = 1
+    [[languages.sk.menus.main]]
+      name = "Články"
+      pageRef = "/clanky"
+      weight = 10
+    [[languages.sk.menus.main]]
+      name = "O\u00a0nás"
+      pageRef = "/o-nas"
+      weight = 30

@@ -31,6 +31,7 @@ This guide is for anyone who publishes on the site: a person using GitHub in a b
 | Portuguese (Portugal) | `content/pt-pt/` | `/pt-pt/` | `content/pt-pt/artigos/` | `content/pt-pt/sobre/index.md` |
 | Finnish | `content/fi/` | `/fi/` | `content/fi/artikkelit/` | `content/fi/tietoa/index.md` |
 | Danish | `content/da/` | `/da/` | `content/da/artikler/` | `content/da/om-os/index.md` |
+| Slovak | `content/sk/` | `/sk/` | `content/sk/clanky/` | `content/sk/o-nas/index.md` |
 
 - The root address `/` sends readers to the default language.
 - Every page has one language button in the top right (a globe and the current language). It opens a list of the languages. Each one goes to the same page in that language when a translation exists, and to that language's front page when it does not. The button is plain HTML (`<details>`), so it works without JavaScript, and it lists new languages automatically.
