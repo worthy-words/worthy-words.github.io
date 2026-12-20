@@ -357,3 +357,23 @@ disableKinds = ["taxonomy", "term", "rss", "sitemap", "robotstxt"]
       name = "Om oss"
       pageRef = "/om-oss"
       weight = 30
+  [languages.hu]
+    languageCode = "hu"
+    languageName = "Magyar"
+    contentDir = "content/hu"
+    languageDirection = "ltr"
+    weight = 16
+    [languages.hu.params]
+      beskrivelse = "Bibliai szövegek a saját nyelvükön olvasva."
+    [[languages.hu.menus.main]]
+      name = "Főoldal"
+      pageRef = "/"
+      weight = 1
+    [[languages.hu.menus.main]]
+      name = "Cikkek"
+      pageRef = "/cikkek"
+      weight = 10
+    [[languages.hu.menus.main]]
+      name = "Rólunk"
+      pageRef = "/rolunk"
+      weight = 30

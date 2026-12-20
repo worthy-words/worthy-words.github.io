@@ -120,6 +120,11 @@ Složky obsahují také prostý text (.txt) a originál v Markdownu (.md).
 SÅ HÄR LÄSER DU: öppna ett språks mapp och dubbelklicka på .html-filen.
 Den öppnas i vilken webbläsare som helst och fungerar utan internet.
 Mapparna innehåller också ren text (.txt) och originalet i Markdown (.md).
+
+
+ÍGY OLVASD: nyisd meg egy nyelv mappáját, és kattints duplán a .html fájlra.
+Bármely böngészőben megnyílik, és internet nélkül is működik.
+A mappákban a sima szöveg (.txt) és a Markdown eredeti (.md) is megtalálható.
 """
 
 
