@@ -1,0 +1,16 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{{- range where .Pages "Sitemap.Disable" "ne" true }}
+  <url>
+    <loc>{{ partial "hel-adresse.html" .RelPermalink }}</loc>
+    {{- if not .Lastmod.IsZero }}
+    <lastmod>{{ .Lastmod.Format "2006-01-02" }}</lastmod>
+    {{- end }}
+    {{- if gt (len .AllTranslations) 1 }}
+    {{- range .AllTranslations }}
+    <xhtml:link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ partial "hel-adresse.html" .RelPermalink }}"/>
+    {{- end }}
+    {{- end }}
+  </url>
+{{- end }}
+</urlset>
