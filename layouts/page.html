@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{- $skrift := false }}{{ with .Params.skrift }}{{ $skrift = index site.Data.skrift . }}{{ end }}
+{{- $motto := partial "motto.html" . }}
 <article{{ if .Params.innhold }} class="lang-artikkel"{{ end }}>
 <header class="artikkel-topp">
 {{ if .Params.kategori }}<p class="stikk">{{ i18n (printf "kind_%s" .Params.kategori) }}</p>{{ end }}
@@ -7,7 +8,7 @@
 {{ if .Params.kategori }}
 {{ with .Description }}<p class="ingress">{{ . }}</p>{{ end }}
 <p class="metadata">
-{{- with .Params.forfatter }}<span class="byline">{{ i18n "by" }} <strong>{{ . }}</strong></span>{{ end }}
+{{- with .Params.forfatter }}<span class="byline">{{ i18n "by" }} {{ if $motto }}<button type="button" class="navn" popovertarget="motto">{{ . }}</button>{{ else }}<strong>{{ . }}</strong>{{ end }}</span>{{ end }}
 <span>{{ i18n "published" }} {{ partial "dato.html" .Date }}</span>
 {{- if and .Lastmod (gt (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }}<span>{{ i18n "updated" }} {{ partial "dato.html" .Lastmod }}</span>{{ end }}
 {{- with .Params.versjon }}<span>{{ i18n "version" }} {{ . }}</span>{{ end }}
@@ -41,6 +42,14 @@
 {{ .Content }}
 {{ if .Params.kategori }}{{ partial "om-artikkelen.html" . }}{{ end }}
 </article>
+{{ with $motto }}
+<div id="motto" class="motto" popover role="dialog" aria-label="{{ $.Params.forfatter }}">
+<button type="button" class="lukk" popovertarget="motto" popovertargetaction="hide" aria-label="{{ i18n "close" }}">×</button>
+<blockquote><p>{{ .vers }}</p></blockquote>
+<p class="sted">{{ .sted }}</p>
+<p class="v-tag">{{ .bibel }}</p>
+</div>
+{{ end }}
 {{ if .Params.kategori }}{{ with where (where site.RegularPages "Section" .Section) "Permalink" "!=" .Permalink }}
 <nav class="flere" aria-label="{{ i18n "moreArticles" }}"><p class="panel-tittel">{{ i18n "moreArticles" }}</p><ul class="liste">
 {{ range first 3 .ByDate.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<br><span class="ingress">{{ . }}</span>{{ end }}</li>{{ end }}

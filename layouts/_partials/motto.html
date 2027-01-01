@@ -1,0 +1,6 @@
+{{- /* The author's motto: a Bible verse that opens when the reader clicks the name in the byline.
+       The words stand in data/forfatter/<name>.toml. Uses the browser's own popover, so it needs no script.
+       Returns the motto for the page's author and language, or false. */ -}}
+{{- $m := false }}{{ $l := .Language.Lang }}
+{{- with .Params.forfatter }}{{ $f := . }}{{ range site.Data.forfatter }}{{ if hasPrefix $f .navn }}{{ with index . $l }}{{ $m = . }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{- return $m }}
