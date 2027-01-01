@@ -2,13 +2,13 @@
 title: "Pourquoi un Dieu aimant permettrait-il le mal pour peu de temps ?"
 description: "La réponse d’un lecteur de toute une vie, tirée de la Bible elle-même"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/fr/articles/pourquoi-un-dieu-aimant-permet-le-mal-pour-peu-de-temps/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson"
 ---
 
 *Écrit avec un profond respect pour le Créateur, <span dir="rtl" lang="he">יהוה</span>, et pour son Fils, Jésus Christ*

@@ -2,13 +2,13 @@
 title: "Bakit Pahihintulutan ng Mapagmahal na Diyos ang Kasamaan sa Maikling Panahon?"
 description: "Ang sagot ng isang panghabambuhay na mambabasa mula mismo sa Bibliya"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/fil/mga-artikulo/bakit-pinahihintulutan-ng-mapagmahal-na-diyos-ang-kasamaan-sa-maikling-panahon/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson"
 ---
 
 *Isinulat nang may malalim na paggalang sa Maylalang, <span dir="rtl" lang="he">יהוה</span>, at sa kaniyang Anak, si Jesu-Kristo*

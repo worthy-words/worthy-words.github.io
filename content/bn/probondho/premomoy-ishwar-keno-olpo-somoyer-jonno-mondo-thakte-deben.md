@@ -2,13 +2,13 @@
 title: "প্রেমময় ঈশ্বর কেন অল্প সময়ের জন্য মন্দ থাকতে দেবেন?"
 description: "সারা জীবনের এক পাঠকের উত্তর, বাইবেল থেকেই"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/bn/probondho/premomoy-ishwar-keno-olpo-kaler-jonno-mondo-hote-den/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson (মিকা আকসেলসন)"
 ---
 
 *সৃষ্টিকর্তা, <span dir="rtl" lang="he">יהוה</span>, এবং তাঁর পুত্র, যীশু খ্রীষ্টের প্রতি গভীর শ্রদ্ধা নিয়ে লেখা*

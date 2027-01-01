@@ -2,13 +2,13 @@
 title: "愛の神はなぜしばらくの間、悪を許されるのか"
 description: "生涯聖書を読んできた者が聖書そのものから見いだした答え"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/ja/kiji/ai-no-kami-wa-naze-mijikai-aida-aku-wo-yurusu-noka/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson（ミカ・アクセルソン）"
 ---
 
 *創造者<span dir="rtl" lang="he">יהוה</span>と、そのみ子イエス・キリストへの深い敬意をもって書く*

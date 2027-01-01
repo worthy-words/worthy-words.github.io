@@ -2,13 +2,13 @@
 title: "Hvorfor skulle en kjærlig Gud tillate ondskap for en kort tid?"
 description: "En livslang bibellesers svar fra Bibelen selv"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/no/artikler/hvorfor-en-kjaerlig-gud-tillater-det-onde-for-en-kort-tid/", "/no/artikler/hvorfor-skulle-en-kjaerlig-gud-tillate-ondskap/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson"
 ---
 
 *Skrevet med dyp respekt for Skaperen, <span dir="rtl" lang="he">יהוה</span>, og for hans Sønn, Jesus Kristus*
