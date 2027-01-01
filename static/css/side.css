@@ -114,7 +114,7 @@ a[href^="#ref-"] { text-decoration: underline dotted; text-underline-offset: 3px
 .js.skuff-v .innhold-side { display: block; position: fixed; z-index: 30; top: 0; bottom: 0; inset-inline-start: 0; width: min(20rem, 88vw); overflow: auto; padding: .8rem 1rem; background: var(--bakgrunn); border-inline-end: 1px solid var(--linje); box-shadow: 6px 0 20px rgba(0,0,0,.25); font: .95rem/1.4 var(--sans); }
 .js:not(.dock-h).vis-skrift.har-vers .skrift { display: block; position: fixed; inset-inline-start: 0; inset-inline-end: 0; bottom: 0; max-height: 55vh; overflow: auto; z-index: 20; padding: .8rem 1rem 1.2rem; border-top: 2px solid var(--linje); box-shadow: 0 -6px 20px rgba(0,0,0,.25); }
 .js:not(.dock-h) .skrift .lukk { display: inline; }
-@media print { .verktoy, .innhold, .innhold-side, .skrift { display: none !important; } }
+@media print { .verktoy, .innhold, .innhold-side, .skrift, .motto { display: none !important; } }
 
 /* ===== Design: masthead, article head, contents, footer (2026-12-19) ===== */
 .hopp { position: absolute; inset-inline-start: -999px; top: .5rem; z-index: 50; padding: .4rem .8rem; background: var(--bakgrunn); border: 1px solid var(--lenke); border-radius: .3rem; font-family: var(--sans); }
@@ -138,6 +138,15 @@ main { padding: 2.2rem 0 2.5rem; }
 .metadata { display: flex; flex-wrap: wrap; gap: .25rem 0; margin: 0; padding: .7rem 0 0; border-top: 1px solid var(--linje); font: .85rem/1.5 var(--sans); color: var(--dempet); }
 .metadata > span + span::before { content: "·"; margin: 0 .55rem; color: var(--linje); }
 .metadata .byline strong { color: var(--tekst); font-weight: 600; }
+/* The author's name opens a motto (layouts/_partials/motto.html) */
+.byline .navn { font: inherit; font-weight: 600; color: var(--tekst); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline dotted; text-underline-offset: .25em; }
+.byline .navn:hover { color: var(--lenke); }
+.motto { box-sizing: border-box; width: min(30rem, calc(100vw - 2rem)); margin: auto; padding: 1.6rem 1.8rem 1.3rem; color: var(--tekst); background: var(--flate); border: 1px solid var(--linje); border-radius: .5rem; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.motto::backdrop { background: rgba(0,0,0,.25); }
+.motto blockquote { margin: 0; padding: 0; border: 0; background: none; color: inherit; font: 1.2rem/1.6 var(--serif); }
+.motto blockquote p, .motto .sted, .motto .v-tag { margin: 0; }
+.motto .sted { margin-top: .9rem; font: 600 .95rem/1.5 var(--sans); }
+.motto .lukk { position: absolute; inset-block-start: .3rem; inset-inline-end: .3rem; width: 2.2rem; height: 2.2rem; font: 1.4rem/1 var(--sans); color: var(--dempet); background: none; border: 0; cursor: pointer; }
 .verktoy { margin-top: 1.2rem; }
 
 /* Contents: label, numbers in their own column, a quiet accent bar for the current section */

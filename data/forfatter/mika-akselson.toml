@@ -1,0 +1,87 @@
+# The author's motto, shown when a reader clicks the name under the title (layouts/_partials/motto.html).
+# "navn" is how the byline (forfatter in the front matter) begins. One verse per language, copied unchanged
+# from the Bible text that language already uses in the scripture panel.
+# Japanese ends with "…" because the sentence runs on into verse 19.
+# Turkish: the free Turkish Bible (YTC) has no Micah, so the verse is translated from the Hebrew and says so.
+
+navn = "Mika Akselson"
+
+[en]
+vers = "Who is a God like You, who pardons iniquity and passes over the transgression of the remnant of His inheritance—who does not retain His anger forever, because He delights in loving devotion?"
+sted = "Micah 7:18"
+bibel = "Berean Standard Bible"
+
+[no]
+vers = "Hvem er en Gud som du, en Gud som tar bort misgjerning og går overtredelse forbi for dem som er tilbake av hans arv? Han holder ikke til evig tid fast ved sin vrede, for han har lyst til miskunnhet."
+sted = "Mika 7:18"
+bibel = "Bibelen 1930 (Det Norske Bibelselskap, fri for opphavsrett)"
+
+[es]
+vers = "¿Qué Dios como tú, que perdonas la maldad, y olvidas el pecado del resto de su heredad? No retuvo para siempre su enojo, porque es amador de misericordia."
+sted = "Miqueas 7:18"
+bibel = "Reina-Valera 1909 (dominio público)"
+
+[ru]
+vers = "Кто Бог, как Ты, прощающий беззаконие и не вменяющий преступления остатку наследия Твоего? не вечно гневается Он, потому что любит миловать."
+sted = "Михей 7:18"
+bibel = "Синодальный перевод (1876, общественное достояние)"
+
+[zh]
+vers = "神啊，有何神像你，赦免罪孽，饶恕你产业之余民的罪过，不永远怀怒，喜爱施恩？"
+sted = "弥迦书 7:18"
+bibel = "和合本（1919，公有领域）"
+
+[pt-br]
+vers = "Quem é Deus como tu, que perdoa a maldade, e ignora a transgressão do restante de sua herança? Ele não retém para sempre sua ira, porque ele tem prazer na bondade."
+sted = "Miqueias 7:18"
+bibel = "Bíblia Livre (CC BY 3.0 BR)"
+
+[hi]
+vers = "तेरे समान ऐसा परमेश्वर कहाँ है जो अधर्म को क्षमा करे और अपने निज भाग के बचे हुओं के अपराध को ढाँप दे? वह अपने क्रोध को सदा बनाए नहीं रहता, क्योंकि वह करुणा से प्रीति रखता है।"
+sted = "मीका 7:18"
+bibel = "इंडियन रिवाइज्ड वर्जन (CC BY-SA 4.0)"
+
+[bn]
+vers = "তোমার মত ঈশ্বর কে, তুমি যিনি পাপ দূর করে থাক, তুমি যিনি তোমার অবশিষ্ট লোকেদের অপরাধ এড়িয়ে যাও? তুমি চিরকাল রাগ রাখো না, কারণ তুমি আমাদের তোমার চুক্তির বিশ্বস্ততা দেখাতে ভালবাস।"
+sted = "মীখা 7:18"
+bibel = "ইন্ডিয়ান রিভাইজড ভার্সন (বাংলা, CC BY-SA 4.0)"
+
+[fr]
+vers = "Quel Dieu est semblable à vous, qui ôtez l'iniquité, et qui pardonnez la transgression au reste de votre héritage? Il ne fait pas à toujours prévaloir sa colère, car il prend plaisir, lui, à faire grâce."
+sted = "Michée 7:18"
+bibel = "Bible Crampon 1923 (domaine public)"
+
+[de]
+vers = "Wer ist ein Gott wie du, der die Ungerechtigkeit vergibt, und die Übertretung des Überrestes seines Erbteils übersieht? Er behält seinen Zorn nicht auf immer, denn er hat Gefallen an Güte."
+sted = "Micha 7:18"
+bibel = "Elberfelder 1905 (gemeinfrei)"
+
+[ja]
+vers = "だれかあなたのように不義をゆるし、その嗣業の残れる者のためにとがを見過ごされる神があろうか。神はいつくしみを喜ばれるので、その怒りをながく保たず…"
+sted = "ミカ書 7:18"
+bibel = "口語訳聖書（1955年、パブリックドメイン）"
+
+[id]
+vers = "“Siapakah Allah yang seperti Engkau, yang mengampuni dosa, yang memaafkan pelanggaran dari sisa-sisa milik pusaka-Nya? Engkau tidak menahan murka-Nya untuk seterusnya, sebab Engkau berkenan kepada kasih setia.”"
+sted = "Mikha 7:18"
+bibel = "Alkitab Yang Terbuka (AYT, 2024, CC BY-NC 4.0)"
+
+[ur]
+vers = "اے رب، تجھ جیسا خدا کہاں ہے؟ تُو ہی گناہوں کو معاف کر دیتا، تُو ہی اپنی میراث کے بچے ہوؤں کے جرائم سے درگزر کرتا ہے۔ تُو ہمیشہ تک غصے نہیں رہتا بلکہ شفقت پسند کرتا ہے۔"
+sted = "میکاہ 7:18"
+bibel = "کتابِ مقدّس، اردو جیو ورژن (2019، CC BY-NC-ND 4.0)"
+
+[sw]
+vers = "Ni nani aliye Mungu kama wewe, wewe uchukuaye dhambi, wewe upitaye juu ya kosa la mabaki ya mrithi wako? Hutunzi hasira yako milele, kwa sababu unapenda kutuonyesha agano lako la aminifu."
+sted = "Mika 7:18"
+bibel = "Biblia Takatifu, Unlocked Literal Bible (Door43 2019, CC BY-SA 4.0)"
+
+[tr]
+vers = "Suçu bağışlayan ve mirasından geriye kalanların başkaldırısını görmezden gelen senin gibi bir Tanrı kimdir? O, öfkesini sonsuza dek tutmaz, çünkü sadık sevgiden hoşlanır."
+sted = "Mika 7:18"
+bibel = "İbraniceden çeviri"
+
+[fil]
+vers = "Sino ang Dios na gaya mo, na nagpapatawad ng kasamaan, at pinalalagpas ang pagsalansang ng nalabi sa kaniyang mana? hindi niya pinipigil ang kaniyang galit ng magpakailan man, sapagka't siya'y nalulugod sa kagandahang-loob."
+sted = "Mikas 7:18"
+bibel = "Ang Biblia (1905, pampublikong domain)"
