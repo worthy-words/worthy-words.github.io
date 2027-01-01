@@ -2,13 +2,13 @@
 title: "Sevgi Dolu Bir Tanrı Neden Kötülüğe Kısa Bir Süre İzin Versin?"
 description: "Ömür boyu okuyan birinin Kutsal Kitap’ın kendisinden bulduğu cevap"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/tr/makaleler/sevgi-dolu-tanri-kotulugun-kisa-bir-sure-olmasina-neden-izin-verir/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson"
 ---
 
 *Yaratıcı'ya, <span dir="rtl" lang="he">יהוה</span>, ve O'nun Oğlu İsa Mesih'e derin saygıyla yazılmıştır*

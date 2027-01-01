@@ -2,13 +2,13 @@
 title: "Mengapa Allah yang Pengasih Mengizinkan Kejahatan untuk Waktu Singkat?"
 description: "Jawaban seorang pembaca seumur hidup dari Alkitab sendiri"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/id/artikel/mengapa-allah-yang-penuh-kasih-mengizinkan-kejahatan-untuk-waktu-singkat/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson"
 ---
 
 *Ditulis dengan rasa hormat yang dalam kepada Sang Pencipta, <span dir="rtl" lang="he">יהוה</span>, dan kepada Putra-Nya, Yesus Kristus*

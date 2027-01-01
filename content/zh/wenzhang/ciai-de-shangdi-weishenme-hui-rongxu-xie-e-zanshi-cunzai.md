@@ -2,13 +2,13 @@
 title: "慈爱的上帝为什么会容许邪恶暂时存在？"
 description: "一位终身读者从圣经本身找到的答案"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/zh/wenzhang/weishenme-ciai-de-shangdi-rongxu-xie-e-duanzan-cunzai/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson（米卡·阿克塞尔松）"
 ---
 
 *怀着对造物主<span dir="rtl" lang="he">יהוה</span>和他的儿子耶稣基督深深的敬意而写*

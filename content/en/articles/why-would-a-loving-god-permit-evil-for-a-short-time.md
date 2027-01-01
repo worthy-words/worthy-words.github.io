@@ -2,13 +2,13 @@
 title: "Why Would a Loving God Permit Evil for a Short Time?"
 description: "A Lifelong Reader's Answer from the Bible Itself"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/am/tsihufoch/lemin-afqari-amlak-kifun-leachir-gize-yifeqdal/", "/ar/maqalat/limadha-yasmah-al-ilah-al-muhibb-bil-sharr-li-waqt-qasir/", "/bg/statii/zashto-edin-lyubyasht-bog-pozvolyava-zloto-za-kratko-vreme/", "/cs/clanky/proc-milujici-buh-dopousti-zlo-na-kratky-cas/", "/da/artikler/hvorfor-en-kaerlig-gud-tillader-det-onde-for-en-kort-tid/", "/el/arthra/giati-enas-storgikos-theos-epitrepei-to-kako-gia-ligo-chrono/", "/en/articles/why-a-loving-god-allows-evil-for-a-short-time/", "/en/articles/why-would-a-loving-god-permit-evil/", "/artikler/why-would-a-loving-god-permit-evil/", "/et/artiklid/miks-armastav-jumal-lubab-kurja-luhikeseks-ajaks/", "/fi/artikkelit/miksi-rakastava-jumala-sallii-pahan-lyhyeksi-aikaa/", "/ga/ailt/cen-fath-a-ligeann-dia-gramhar-don-olc-ar-feadh-tamaill-ghearr/", "/hr/clanci/zasto-bog-pun-ljubavi-dopusta-zlo-na-kratko-vrijeme/", "/hu/cikkek/miert-engedi-meg-egy-szereto-isten-a-gonoszt-rovid-ideig/", "/it/articoli/perche-un-dio-amorevole-permette-il-male-per-poco-tempo/", "/lt/straipsniai/kodel-mylintis-dievas-trumpam-leidzia-blogi/", "/lv/raksti/kapec-milosais-dievs-uz-isu-laiku-pielauj-launumu/", "/mt/artikli/ghaliex-alla-li-jhobb-jippermetti-l-hazen-ghal-zmien-qasir/", "/nl/artikelen/waarom-een-liefdevolle-god-het-kwaad-voor-korte-tijd-toelaat/", "/ny/nkhani/chifukwa-chake-mulungu-wachikondi-amalola-zoyipa-kwa-kanthawi/", "/pl/artykuly/dlaczego-kochajacy-bog-dopuszcza-zlo-na-krotki-czas/", "/pt-pt/artigos/porque-e-que-um-deus-amoroso-permite-o-mal-por-pouco-tempo/", "/ro/articole/de-ce-un-dumnezeu-iubitor-ingaduie-raul-pentru-scurt-timp/", "/sk/clanky/preco-milujuci-boh-dovoluje-zlo-na-kratky-cas/", "/sl/clanki/zakaj-ljubeci-bog-za-kratek-cas-dopusca-zlo/", "/sv/artiklar/varfor-en-karleksfull-gud-tillater-det-onda-for-en-kort-tid/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson"
 ---
 
 *Written with deep respect for the Creator, <span dir="rtl" lang="he">יהוה</span>, and for his Son, Jesus Christ*

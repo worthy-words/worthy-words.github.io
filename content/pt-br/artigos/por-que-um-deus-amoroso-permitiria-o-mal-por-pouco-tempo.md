@@ -2,13 +2,13 @@
 title: "Por que um Deus amoroso permitiria o mal por pouco tempo?"
 description: "A resposta de um leitor de toda a vida, a partir da própria Bíblia"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/pt-br/artigos/por-que-um-deus-amoroso-permite-o-mal-por-pouco-tempo/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson"
 ---
 
 *Escrito com profundo respeito pelo Criador, <span dir="rtl" lang="he">יהוה</span>, e por seu Filho, Jesus Cristo*

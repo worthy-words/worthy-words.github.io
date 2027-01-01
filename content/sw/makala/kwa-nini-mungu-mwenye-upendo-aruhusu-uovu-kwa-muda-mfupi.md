@@ -2,13 +2,13 @@
 title: "Kwa Nini Mungu Mwenye Upendo Aruhusu Uovu kwa Muda Mfupi?"
 description: "Jibu la msomaji wa maisha yote kutoka katika Biblia yenyewe"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/sw/makala/kwa-nini-mungu-mwenye-upendo-anaruhusu-uovu-kwa-muda-mfupi/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson"
 ---
 
 *Imeandikwa kwa heshima kubwa kwa Muumba, <span dir="rtl" lang="he">יהוה</span>, na kwa Mwanawe, Yesu Kristo*

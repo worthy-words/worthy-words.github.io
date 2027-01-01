@@ -2,13 +2,13 @@
 title: "प्रेमी परमेश्‍वर बुराई को थोड़े समय के लिए क्यों रहने देगा?"
 description: "जीवन भर बाइबल पढ़नेवाले का उत्तर, खुद बाइबल से"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/hi/lekh/prem-karne-wala-parmeshwar-burai-ko-thode-samay-ke-liye-kyon-hone-deta-hai/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson (मीका अक्सेलसन)"
 ---
 
 *सृष्टिकर्ता, <span dir="rtl" lang="he">יהוה</span>, और उसके पुत्र, यीशु मसीह, के प्रति गहरे आदर के साथ लिखा गया*

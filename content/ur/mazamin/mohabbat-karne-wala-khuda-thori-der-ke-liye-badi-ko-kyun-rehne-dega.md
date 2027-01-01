@@ -2,13 +2,13 @@
 title: "محبت کرنے والا خدا تھوڑی دیر کے لیے بدی کو کیوں رہنے دے گا؟"
 description: "عمر بھر بائبل پڑھنے والے کا جواب، خود بائبل سے"
 date: 2026-12-20
-lastmod: 2026-12-20
-versjon: "1.01"
+lastmod: 2027-01-01
+versjon: "1.02"
 translationKey: "livslang-leser-ondskap"
 innhold: true
 skrift: "lifelong-reader"
 aliases: ["/ur/mazamin/mohabbat-karne-wala-khuda-thori-der-ke-liye-badi-ki-ijazat-kyun-deta-hai/"]
-forfatter: "Theophilus Reader"
+forfatter: "Mika Akselson (میکا اکسلسن)"
 ---
 
 *خالق، <span dir="rtl" lang="he">יהוה</span>، اور اُس کے بیٹے، یسوع مسیح، کے لیے گہرے احترام کے ساتھ لکھا گیا*
